@@ -1,0 +1,62 @@
+Greetings traveler.
+
+VERSION 2.2 by eqmule
+- Added a fix for a gfx glitch when using nvidia cards:
+  Thanks to Abacab for reporting this bug.
+  Thanks to sodquester2 for the solution.
+  I just looked at his work on the sodclient for this bug
+  and implemented it in our eqmac eqgfx_dx8 dll.
+  
+  File Changed: eqgfx_dx8.dll
+  the following offsets where changed:
+  changed 6F927 from 75 1b to 90 90
+  changed 41260 from 0F 84 BA 01 00 00 to 90 90 90 90 90 90
+  changed 64907 from 0F 84 0E 02 00 00 to 90 90 90 90 90 90
+
+VERSION 2.1 by eqmule
+
+This zipfile contains files needed to connect and play on the al'kabor server.
+Theese file will work for the Aug 26 2013 patch.
+
+The following modifications has been made to eqgame.exe
+1. Packet with opcode 0x1858 has been extended to 200 bytes instead of 196
+2. Packet with opcode 0x1858 has been aligned accordingly.
+3. If typing % in the chat, all macplayers will see it as PCT1;
+   This has been fixed.
+4. Bazaar Search has been Fixed.
+5. eqgame.dll is loaded by eqgame.exe through a codecave at address 0x5E23CC
+   that takes care of the problem with laoding it from wsock32.dll
+   so this means you can delete that file if its in your eqmac directory.
+
+Q: Why is eqgame.dll needed?
+A: eqgame.dll does the following:
+   1. it places a hook on the incomming packetfunction (handleworldmessage)
+      and looks for opcode 0x4052
+      that is the opcode for populating loot on a corpse
+      and it will force that population since the client wont do it cause it has the wrong opcode for it...
+      now, an alternative fix for this would to locate and change the wrong opcode in the actual eqgame.exe
+      ,and i might do that at some point in the future, but for now, this is how its done...
+   2. it places a hook on getmodulefilename and one on a function called sendexechecksum
+      thoose 2 hooks lets us know when its time to return the checksum to the server
+      and will make sure it is.
+
+Short answer, first, without this file, you will be detected as your client sends the wrong checksum.
+Second, you cannot loot stuff, and third, bazaarsearch will be broken,
+
+Note that this is the standalone version, you DO NOT need to run MQ2 for this to work.
+
+IF you are running MQ2, MQ2 will take care of theese things.
+Anyway, I would like to see you use MQ2, cause it adds alot of nice things to the game:
++ a spellmenu
++ save/load delete spellsets
++ autostand/sit on camp/cast
++ autotarget self for buffs
++ bufftimers
++ loot all button
++ a map
++ many more features that exist on live but not on alkabor.
+
+MQ2 does NOT contain any active hacks like warp and the likes, nor do we support thoose kind of hacks.
+MQ2 for eqmac is free, I do NOT charge for it and it can be downloaded from mmobugs.com, BUT you do need a forum account there as well as an active support subscription in order to run their loader.
+Best Regards
+EqMule

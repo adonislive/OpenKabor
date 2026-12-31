@@ -1,0 +1,382 @@
+address,symbol,name,size,note
+0x100c7ef0,_?mark@?3??inflateSync@@9@9,mark (inflateSync),4,"the one place in the DLL with the bytes of zlib 1.1.2's mark (inflateSync), inflate.c"
+0x100c7ef8,_deflate_copyright,deflate_copyright,53,"the one place in the DLL with the bytes of zlib 1.1.2's deflate_copyright, deflate.c"
+0x100c8638,__dist_code,_dist_code,512,"the one place in the DLL with the bytes of zlib 1.1.2's _dist_code, trees.c"
+0x100c8838,__length_code,_length_code,256,"the one place in the DLL with the bytes of zlib 1.1.2's _length_code, trees.c"
+0x100cc954,??_7type_info@@6B@,type_info vtable,4,C runtime: first word of every type record
+0x100da004,_$S7,start-up slots of CachedFont_data.cpp,8,"the two entries of the start-up table that point at 0x100706b0 and 0x10070720; the name is the compiler's, a number within the file"
+0x100f6a00,_g_fPCloudDensityMultiplier,g_fPCloudDensityMultiplier,4,"scales the number of particles of new clouds; 1.0 at the start; name as in the Mac symbols"
+0x100f6a04,_t3dEvaluateInheritedXYZ,t3dEvaluateInheritedXYZ,4,"the function that works out where an inherited place stands (0x1005af10 to start with); name as in the Mac symbols"
+0x100f6a08,_t3dComputeLinearParticleCollision,t3dComputeLinearParticleCollision,4,"the function that works out where a particle hits something (0x1005c6f0 to start with); name as in the Mac symbols"
+0x100f6a0c,_t3dUpdateSpawnMatrix,t3dUpdateSpawnMatrix,4,"the function that works out the axes new particles are spawned along (0x1005b000 to start with); name as in the Mac symbols"
+0x100f6a10,_fOneOneThousandth,fOneOneThousandth,4,"0.001, to turn milliseconds into seconds; name as in the Mac symbols"
+0x100f85b0,_rainRed,rainRed,4,name as in the Mac symbols
+0x100f85b4,_rainGreen,rainGreen,4,name as in the Mac symbols
+0x100f85b8,_rainBlue,rainBlue,4,name as in the Mac symbols
+0x100f85d4,_g_iRTDTLAlphaRef,g_iRTDTLAlphaRef,4,name as in the Mac symbols
+0x100f85d8,_sphere_points,sphere_points,144,our name
+0x100f8668,_sphere_triangles,sphere_triangles,240,our name
+0x100f8758,_iLastRef,iLastRef,4,_t3dRenderBuffer's own; name as in the Mac symbols
+0x100f891c,_g_iDesiredDepthBits,g_iDesiredDepthBits,4,"DepthBufferBits of eqclient.ini; -1: the best there is; name as in the Mac symbols"
+0x100f9238,_g_bUseTnL,g_bUseTnL,4,"UseTnL of eqclient.ini; name as in the Mac symbols"
+0x100f923c,_g_bUseUmbra,g_bUseUmbra,4,"UseUmbra of eqclient.ini; name as in the Mac symbols"
+0x100f99d8,?_initCS@@3DA,_initCS,1,1 until PackFS::PackFS has run: eqgame 0x00628ca4
+0x100f9a8c,_g_0x100f9a8c,g_0x100f9a8c,30,file name string: eqgame 0x00628d70
+0x100fafe4,?_crcTable@CRC32Generator@@2PAIA,CRC32Generator::_crcTable,1024,CRC table: eqgame 0x00628fc4; the name is the Mac client's
+0x100fb454,_?my_version@?1??deflateInit2_@@9@9,my_version (deflateInit2_),4,"the one place in the DLL with the bytes of zlib 1.1.2's my_version (deflateInit2_), deflate.c"
+0x100fb4cc,_z_errmsg,z_errmsg,40,"the one place in the DLL with the bytes of zlib 1.1.2's z_errmsg, zutil.c"
+0x100fb568,_static_l_desc,static_l_desc,20,"the one place in the DLL with the bytes of zlib 1.1.2's static_l_desc, trees.c"
+0x100fc7d8,_inflate_mask,inflate_mask,68,"the one place in the DLL with the bytes of zlib 1.1.2's inflate_mask, infutil.c"
+0x10203808,_g_DetailPaletteInfo,g_DetailPaletteInfo,20800,the finer textures; not in T3ddev's own data; name as in the Mac symbols
+0x102089c4,_Persistant,Persistant,4,the flags t3dParseReadWorld was given; the name is the Mac client's
+0x103cb834,_g_nParticlesRendered,g_nParticlesRendered,4,a counter that t3dDoFPSOverlay shows; not in T3ddev's own data; name as in the Mac symbols
+0x103cb838,?s_pParticleSystem@@3PAVCParticleSystem@@A,s_pParticleSystem,4,the particle system the t3dParticleSystem functions work on (t3dParticleSystemCreate makes it); name as in the Mac symbols
+0x103cb83c,_fLookupBy1024,fLookupBy1024,4096,n / 1024 for n = 0..1023 (t3dInitParticleCloudTables); name as in the Mac symbols
+0x103cc83c,_g_iNumPClouds,g_iNumPClouds,4,a counter that t3dDoFPSOverlay shows; not in T3ddev's own data; name as in the Mac symbols
+0x103cc840,_g_iNumPCloudSprites,g_iNumPCloudSprites,4,a counter that t3dDoFPSOverlay shows; not in T3ddev's own data; name as in the Mac symbols
+0x103cc844,_g_iNumPCloudsRendered,g_iNumPCloudsRendered,4,a counter that t3dDoFPSOverlay shows; not in T3ddev's own data; name as in the Mac symbols
+0x103cce90,_deferred_polygon_count,deferred_polygon_count,4,name as in the Mac symbols
+0x103cce94,_d3d_trans_line_vertex_count,d3d_trans_line_vertex_count,4,name as in the Mac symbols
+0x103cce98,_deferred_trans_polygon_count,deferred_trans_polygon_count,4,name as in the Mac symbols
+0x103cce9c,_d3d_render_vertex_index_count,d3d_render_vertex_index_count,4,name as in the Mac symbols
+0x103ccea0,_bmi,bmi,40,name as in the Mac symbols
+0x103cced0,_g_aDeferredOverlay,g_aDeferredOverlay,44000,name as in the Mac symbols
+0x103d7ab0,_g_aOpaqueTnLPolys,g_aOpaqueTnLPolys,80000,name as in the Mac symbols
+0x103eb330,_paActiveFonts,paActiveFonts,128,name as in the Mac symbols
+0x103eb3b0,_s_firstDeferredOverlay,s_firstDeferredOverlay,4,the first text on an overlay; name as in the Mac symbols
+0x103eb3b4,_d3d_vertex_index_count,d3d_vertex_index_count,4,name as in the Mac symbols
+0x103eb3b8,_d3d_trans_point_vertex_table,d3d_trans_point_vertex_table,160000,name as in the Mac symbols
+0x104124b8,_deferred_polygon_table,deferred_polygon_table,420000,name as in the Mac symbols
+0x10478d58,_d3d_additive_point_vertex_count,d3d_additive_point_vertex_count,4,name as in the Mac symbols
+0x10478d60,_d3d_opaque_line_vertex_table,d3d_opaque_line_vertex_table,160000,name as in the Mac symbols
+0x1049fe60,_d3d_additive_line_vertex_table,d3d_additive_line_vertex_table,160000,name as in the Mac symbols
+0x104c6f60,_d3d_trans_vertex_count,d3d_trans_vertex_count,4,name as in the Mac symbols
+0x104c6f68,_d3d_opaque_point_vertex_table,d3d_opaque_point_vertex_table,160000,name as in the Mac symbols
+0x104ee068,_s_aDeferredOverlays,s_aDeferredOverlays,41600,our name
+0x104f9be8,_s_aDeferredText,s_aDeferredText,41600,name as in the Mac symbols
+0x10503e68,_d3d_trans_vertex_index_table,d3d_trans_vertex_index_table,120000,name as in the Mac symbols
+0x10521328,_d3d_additive_line_vertex_count,d3d_additive_line_vertex_count,4,name as in the Mac symbols
+0x10521330,_g_aWorldAlphaTnLPolys,g_aWorldAlphaTnLPolys,160000,name as in the Mac symbols
+0x10548430,_d3d_opaque_line_vertex_count,d3d_opaque_line_vertex_count,4,name as in the Mac symbols
+0x10548434,_d3d_opaque_point_vertex_count,d3d_opaque_point_vertex_count,4,name as in the Mac symbols
+0x10548438,_deferred_trans_polygon_table,deferred_trans_polygon_table,420000,name as in the Mac symbols
+0x105aecd8,_d3d_trans_vertex_index_count,d3d_trans_vertex_index_count,4,name as in the Mac symbols
+0x105aece0,_d3d_trans_line_vertex_table,d3d_trans_line_vertex_table,160000,name as in the Mac symbols
+0x105d5de0,_g_aChromaTnLPolys,g_aChromaTnLPolys,80000,name as in the Mac symbols
+0x105e9660,_d3d_vertex_count,d3d_vertex_count,4,name as in the Mac symbols
+0x105e9668,_d3d_additive_point_vertex_table,d3d_additive_point_vertex_table,160000,name as in the Mac symbols
+0x10610768,_d3d_trans_point_vertex_count,d3d_trans_point_vertex_count,4,name as in the Mac symbols
+0x1061076c,_d3d_vertex_index_table,d3d_vertex_index_table,120000,name as in the Mac symbols
+0x1062dc30,_g_aDeferred2DItems,g_aDeferred2DItems,40000,name as in the Mac symbols
+0x10637870,_g_iNumDeferred2DItems,g_iNumDeferred2DItems,4,name as in the Mac symbols
+0x10637874,_g_bForceClear,g_bForceClear,4,name as in the Mac symbols
+0x10637878,_g_bRenderSceneCalled,g_bRenderSceneCalled,4,the 2D items of this frame are drawn already; name as in the Mac symbols
+0x1063787c,_g_iNumTnLtriangles,g_iNumTnLtriangles,4,name as in the Mac symbols
+0x10637880,_g_iNumTnLtrianglesOpaque,g_iNumTnLtrianglesOpaque,4,name as in the Mac symbols
+0x10637884,_g_iNumTnLtrianglesChroma,g_iNumTnLtrianglesChroma,4,name as in the Mac symbols
+0x10637888,_g_iNumTnLtrianglesAlpha,g_iNumTnLtrianglesAlpha,4,name as in the Mac symbols
+0x1063788c,_g_iNumTnLtrianglesFlora,g_iNumTnLtrianglesFlora,4,name as in the Mac symbols
+0x10637890,_pFPSOverlay,pFPSOverlay,4,name as in the Mac symbols
+0x10637898,_g_pIndexBuffer,g_pIndexBuffer,4,name as in the Mac symbols
+0x106378a0,_g_pOpaqueVertexBuffer,g_pOpaqueVertexBuffer,4,name as in the Mac symbols
+0x106378a4,_g_pOpaqueVertexBufferData,g_pOpaqueVertexBufferData,4,name as in the Mac symbols
+0x106378a8,_g_bOpaqueVertexBufferLocked,g_bOpaqueVertexBufferLocked,1,name as in the Mac symbols
+0x106378ac,_g_iNumOpaqueVertices,g_iNumOpaqueVertices,4,name as in the Mac symbols
+0x106378b0,_g_pChromaVertexBuffer,g_pChromaVertexBuffer,4,name as in the Mac symbols
+0x106378b4,_g_pChromaVertexBufferData,g_pChromaVertexBufferData,4,name as in the Mac symbols
+0x106378b8,_g_bChromaVertexBufferLocked,g_bChromaVertexBufferLocked,1,name as in the Mac symbols
+0x106378bc,_g_iNumChromaVertices,g_iNumChromaVertices,4,name as in the Mac symbols
+0x106378c0,_g_pWorldAlphaVertexBuffer,g_pWorldAlphaVertexBuffer,4,name as in the Mac symbols
+0x106378c4,_g_pWorldAlphaVertexBufferData,g_pWorldAlphaVertexBufferData,4,name as in the Mac symbols
+0x106378c8,_g_bWorldAlphaVertexBufferLocked,g_bWorldAlphaVertexBufferLocked,1,name as in the Mac symbols
+0x106378cc,_g_iNumWorldAlphaVertices,g_iNumWorldAlphaVertices,4,name as in the Mac symbols
+0x106378d4,_g_iNumChrAlphaVertices,g_iNumChrAlphaVertices,4,name as in the Mac symbols
+0x106378d8,_g_iNumDeferredOpaquePolys,g_iNumDeferredOpaquePolys,4,name as in the Mac symbols
+0x106378dc,_g_iNumDeferredChromaPolys,g_iNumDeferredChromaPolys,4,name as in the Mac symbols
+0x106378e0,_g_iNumDeferredWorldAlphaPolys,g_iNumDeferredWorldAlphaPolys,4,name as in the Mac symbols
+0x106378e8,_g_pD3DIndexBuffer,g_pD3DIndexBuffer,4,name as in the Mac symbols
+0x106378ec,_g_iNumD3DIndices,g_iNumD3DIndices,4,name as in the Mac symbols
+0x106378f0,_g_pD3DVertexBuffer,g_pD3DVertexBuffer,4,name as in the Mac symbols
+0x106378fc,_g_iNumD3DVertices,g_iNumD3DVertices,4,name as in the Mac symbols
+0x10637900,_g_pD3DTransIndexBuffer,g_pD3DTransIndexBuffer,4,name as in the Mac symbols
+0x10637904,_g_iNumD3DTransIndices,g_iNumD3DTransIndices,4,name as in the Mac symbols
+0x10637908,_g_pD3DTransVertexBuffer,g_pD3DTransVertexBuffer,4,name as in the Mac symbols
+0x10637914,_g_iNumD3DTransVertices,g_iNumD3DTransVertices,4,name as in the Mac symbols
+0x10637918,_g_bDoDetailNow,g_bDoDetailNow,4,name as in the Mac symbols
+0x1063791c,_g_bDoSingleDetailNow,g_bDoSingleDetailNow,4,name as in the Mac symbols
+0x10637920,_g_bTintSecondLayer,g_bTintSecondLayer,4,name as in the Mac symbols
+0x10637924,_g_fCurrSingleDetailScale,g_fCurrSingleDetailScale,4,name as in the Mac symbols
+0x10637928,_d3d_fog_enabled_mode,d3d_fog_enabled_mode,4,name as in the Mac symbols
+0x10637944,_g_iMemoryUsedForGlobalTextures,g_iMemoryUsedForGlobalTextures,4,"a texture counter; name as in the Mac symbols"
+0x10637948,_g_iMemoryUsedForZoneTextures,g_iMemoryUsedForZoneTextures,4,"a texture counter; name as in the Mac symbols"
+0x1063794c,_g_iMemoryUsedForUITextures,g_iMemoryUsedForUITextures,4,"a texture counter; name as in the Mac symbols"
+0x10637950,_g_iNumberOfTexturesGlobal,g_iNumberOfTexturesGlobal,4,"a texture counter; name as in the Mac symbols"
+0x10637954,_g_iNumberOfTexturesZone,g_iNumberOfTexturesZone,4,"a texture counter; name as in the Mac symbols"
+0x10637958,_g_iNumberOfTexturesUI,g_iNumberOfTexturesUI,4,"a texture counter; name as in the Mac symbols"
+0x10637960,_szFrameRate,szFrameRate,128,name as in the Mac symbols
+0x106379e0,_szCounter,szCounter,128,name as in the Mac symbols
+0x10637a60,_szCounter2,szCounter2,128,name as in the Mac symbols
+0x10637ae0,_szTex,szTex,128,name as in the Mac symbols
+0x10637b60,_szTex1,szTex1,128,name as in the Mac symbols
+0x10637be0,_szTex2,szTex2,128,name as in the Mac symbols
+0x10637c60,_szTex3,szTex3,128,name as in the Mac symbols
+0x10637ce0,_szPolyTable0,szPolyTable0,128,name as in the Mac symbols
+0x10637d60,_szPolyTable1,szPolyTable1,128,name as in the Mac symbols
+0x10637de0,_szPolyTable2,szPolyTable2,128,name as in the Mac symbols
+0x10637e60,_szPolyTable3,szPolyTable3,128,name as in the Mac symbols
+0x10637ee0,_szPolyTable4,szPolyTable4,128,name as in the Mac symbols
+0x10637f60,_szPolyTable5,szPolyTable5,128,name as in the Mac symbols
+0x10637fe0,_unFrameCounter,unFrameCounter,4,name as in the Mac symbols
+0x10637fec,_timeStart,timeStart,4,name as in the Mac symbols
+0x10637ff0,_g_iNumDeferredOverlays,g_iNumDeferredOverlays,4,name as in the Mac symbols
+0x10637ff4,_s_iNumDeferredText,s_iNumDeferredText,4,name as in the Mac symbols
+0x10637ff8,_s_iNumDeferredOverlays,s_iNumDeferredOverlays,4,name as in the Mac symbols
+0x10637ffc,_scratchDC,scratchDC,4,name as in the Mac symbols
+0x10638000,_scratchBitmap,scratchBitmap,4,name as in the Mac symbols
+0x10638004,_pBitmapBits,pBitmapBits,4,name as in the Mac symbols
+0x1063800c,_iNumActiveFonts,iNumActiveFonts,4,name as in the Mac symbols
+0x10638010,_g_aDeviceInfo,g_aDeviceInfo,240,"what each video card can do; name as in the Mac symbols"
+0x10638100,_device_table,device_table,4,"the list t3dEnumDevices was given; name as in the Mac symbols"
+0x10638104,_g_bUseSVP,g_bUseSVP,4,"software vertex processing, chosen from what the card can do; name as in the Mac symbols"
+0x10638108,_s_bAllowATISVPChange,s_bAllowATISVPChange,1,"set for ATI and Matrox cards; name as in the Mac symbols"
+0x1063810c,_g_bSoftwareTnL,g_bSoftwareTnL,4,"the device could only be made with software vertex processing; name as in the Mac symbols"
+0x10638110,_g_bDoProperTinting,g_bDoProperTinting,4,"DoProperTinting of eqclient.ini; name as in the Mac symbols"
+0x1063811c,_g_bUseD3DCompressedTextures,g_bUseD3DCompressedTextures,4,"what t3dInitializeDevice was given; name as in the Mac symbols"
+0x10638124,_device_count,device_count,4,"entries in device_table; name as in the Mac symbols"
+0x10646808,??_B?6??FindFontChar@CCachedFont@@QBEABUCCachedFontGlyphTextureInfo@@G@Z@56,guard of gti (FindFontChar),4,made by the compiler: set once gti is constructed
+0x10646810,?gti@?6??FindFontChar@CCachedFont@@QBEABUCCachedFontGlyphTextureInfo@@G@Z@4U3@A,gti (FindFontChar),28,the empty record FindFontChar gives for a character without a texture; name as in the Mac symbols
+0x10646830,_HInt,HInt,4,a counter that t3dDoFPSOverlay shows; not in T3ddev's own data; name as in the Mac symbols
+0x10a47ed0,_t3dgnNullDataType,t3dgnNullDataType,4,an object of type 0 that stands for no sprite and for no volume; name as in the Mac symbols
+0x10a4fa88,__packfsCS,_packfsCS,24,critical section: eqgame 0x00809930
+0x10a4faa0,__pfsMap,_pfsMap,16,eqgame 0x00809948
+0x10a4fab0,?_fourCC@@3HA,_fourCC,4,eqgame 0x00809958
+0x10a4fab4,__pfsList,_pfsList,4,eqgame 0x0080995c
+0x10a4fab8,__pfsMap_Nil,_pfsMap_Nil,4,map nil node: eqgame 0x00809960
+0x10a4fabc,?_pfsMap_Nilrefs@@3HA,_pfsMap_Nilrefs,4,eqgame 0x00809964
+0x10a4fac0,?_FileMap_Nilrefs@@3HA,_FileMap_Nilrefs,4,eqgame 0x00809968
+0x10a4fac4,__FileMap_Nil,_FileMap_Nil,4,map nil node: eqgame 0x0080996c
+0x10a4fac8,___vflStack,__vflStack,512,the check stack: eqgame 0x00809520
+0x10a4fccc,?_traceFile@@3PADA,_traceFile,512,log file name: eqgame 0x00809724
+0x10a4fecc,___vflStackTop,__vflStackTop,4,entries on the check stack: eqgame 0x00809924
+0x10a4fed0,?_exitFunc@@3P6AXXZA,_exitFunc,4,eqgame 0x00809928
+0x10a4fed4,?seqnum@?1??fdebug@@YAHPBDZZ@4GA,seqnum,2,fdebug message counter: eqgame 0x0080992c
+0x103cc84c,_bPreSkyFogEnabled,bPreSkyFogEnabled,4,whether there was fog before t3dPaintSky turned it off; name as in the Mac symbols
+0x103cc848,_g_pRenderMethodAssignment,g_pRenderMethodAssignment,4,the render method list of the last render context made (t3dCreateRenderContext); name as in the Mac symbols
+0x10a50f60,_brownian_table,brownian_table,384,32 points on a circle of radius 0.5 (t3dInitParticleCloudTables); name as in the Mac symbols
+0x10209b70,_s_aDeferred2DItemA,s_aDeferred2DItemA,96000,what t3dDefer2DQuadA 0x100410a0 notes (6000 of 16 bytes); nothing else in the DLL uses it
+0x10221270,_s_aD3DVert,s_aD3DVert,768000,the points of what the t3dDefer... functions of 2dpoly note (24000); name as in the Mac symbols (2dpoly.c)
+0x102dca70,_s_aDeferred2DItem,s_aDeferred2DItem,48000,what those functions note (4000 of 12 bytes); name as in the Mac symbols (2dpoly.c)
+0x102e85f0,_s_aD3DVertA,s_aD3DVertA,768000,the points of what t3dDefer2DQuadA notes (24000); nothing else in the DLL uses it
+0x103a3df0,_s_iNumD3DVerts,s_iNumD3DVerts,4,how many of s_aD3DVert are used; name as in the Mac symbols (2dpoly.c)
+0x103a3df4,_s_iNumDeferred2DItems,s_iNumDeferred2DItems,4,how many of s_aDeferred2DItem are used; name as in the Mac symbols (2dpoly.c)
+0x103a3df8,_s_pLast2DPrimTex,s_pLast2DPrimTex,4,the texture _t3dRenderDeferred2DPrim gave the device last; name as in the Mac symbols (2dpoly.c)
+0x100f59d0,_g_hTextureCacheFile,g_hTextureCacheFile,4,the open cache file; the name is ours
+0x100f59d4,_g_iTextureCacheFlags,g_iTextureCacheFlags,4,flags of the texture cache; the name is ours
+0x100f59d8,_g_bTextureCacheFirstTime,g_bTextureCacheFirstTime,4,1 until the settings have been compared; the name is ours
+0x100f59e0,_g_TextureCacheSettings,g_TextureCacheSettings,592,the 36 settings of eqclient.ini that decide what is in the texture cache and an empty one; _TC_WriteCacheSettings and InitCacheSystem go over all 37; the name is ours
+0x10a510e0,_g_szTextureCachePath,g_szTextureCachePath,260,"the folder of the cache files, TextureCachePath of eqclient.ini; the name is ours, after that setting"
+0x10a51200,_g_szTextureCacheName,g_szTextureCacheName,260,the name of the open cache file; the name is ours; the linker orders it and g_szTextureCachePath by their names
+0x10103808,_s_aLoadedD3DT8,s_aLoadedD3DT8,1048576,"the textures on the card, by file name; a name in the Mac symbols (Bminfo.cpp), taken for this one by its meaning; the Mac code was not compared"
+0x10208948,_g_iDetailPaletteInfo,g_iDetailPaletteInfo,4,"how many of g_DetailPaletteInfo are used; a name in the Mac symbols, taken for this one by its meaning; the Mac code was not compared"
+0x1020894c,_s_iMaxLoadedD3DT8s,s_iMaxLoadedD3DT8s,4,"how many of s_aLoadedD3DT8 are used, free places among them; a name in the Mac symbols (Bminfo.cpp), taken for this one by its meaning; the Mac code was not compared"
+0x100f5f8c,_s_iLast2DPrimVS,s_iLast2DPrimVS,4,the kind of points it gave the device last; -1 at first; name as in the Mac symbols (2dpoly.c)
+0x100f5f90,_grassTags,grassTags,496,the tags of the 124 grass textures; name as in the Mac symbols (2dpoly.c; 0x1F0 bytes there too)
+0x103a3dfc,_g_fFloraCenterX,g_fFloraCenterX,4,t3dSetRadialFloraCenter; name as in the Mac symbols (2dpoly.c)
+0x103a3e00,_g_fFloraCenterY,g_fFloraCenterY,4,t3dSetRadialFloraCenter; name as in the Mac symbols (2dpoly.c)
+0x103a3e04,_g_fFloraCenterZ,g_fFloraCenterZ,4,t3dSetRadialFloraCenter; name as in the Mac symbols (2dpoly.c)
+0x103a3e08,_g_fFloraRadiusSquared,g_fFloraRadiusSquared,4,t3dSetRadialFloraRadius; name as in the Mac symbols (2dpoly.c)
+0x103a3e0c,_g_pFloraObjects,g_pFloraObjects,4,t3dSetRadialFloraObjectList; name as in the Mac symbols (2dpoly.c)
+0x103a3e10,_g_iFloraCount,g_iFloraCount,4,how many of them; name as in the Mac symbols (2dpoly.c)
+0x103a3e14,_s_iNumD3DVertsA,s_iNumD3DVertsA,4,how many of s_aD3DVertA are used; only t3dDefer2DQuadA uses it
+0x103a3e18,_s_iNumDeferred2DItemsA,s_iNumDeferred2DItemsA,4,how many of s_aDeferred2DItemA are used; only t3dDefer2DQuadA uses it
+0x100c7410,__t3dWldFileBinarySignature,_t3dWldFileBinarySignature,6,"how a binary world file starts; _t3dScanBinaryFormatOK 0x10036400 compares it; name as in the Mac symbols, the bytes are the same there"
+0x100c7418,__t3dWldFileStringMask,_t3dWldFileStringMask,8,"the key of the strings in a binary world file; _t3dScanBinaryAsciiData 0x10036b60 uses it; name as in the Mac symbols, the bytes are the same there"
+0x100f9320,_t3dgpszSearchPathEnvVar,t3dgpszSearchPathEnvVar,4,"""WLDPATH"", the environment variable _t3dLexCreateContext 0x10036d80 reads; the name is the Mac client's"
+0x10209a04,_szFoundFile,szFoundFile,261,"the full name of the last include file; _t3dLexOpenIncludeFile 0x10036fc0; a name in the Mac symbols (a static of _t3dLexSearchIncludePath), taken for this one by its meaning and its place; the Mac code was not compared"
+0x100da1a8,_g_iTextureQuality,g_iTextureQuality,4,"TextureQuality from eqclient.ini, set by t3dDefineBMInfoMIPMapped 0x1000edd0 on its first call, as the Mac body 0x2fcbd0 stores its atoi to _g_iTextureQuality 0x4e09a0"
+0x100db630,_yy_la_act,yy_la_act,11580,"a table of the text scanner 0x10030500, which MKS lex made; named as in the Mac symbols, by its place in the machine"
+0x100de36c,_yy_final,yy_final,13268,as yy_la_act
+0x100e1740,_yy_begin,yy_begin,44,as yy_la_act
+0x100e176c,_yy_next,yy_next,19980,as yy_la_act
+0x100e6578,_yy_check,yy_check,19980,as yy_la_act
+0x100eb384,_yy_default,yy_default,13268,as yy_la_act
+0x100ee758,_yy_base,yy_base,13268,as yy_la_act
+0x100f1b30,_yylineno,yylineno,4,the text scanner's count of lines; named as in the Mac symbols
+0x10100410,__iob,_iob,640,"the C library's table of streams: __initstdio, __lock_file, __flsbuf and __stbuf use it; the text scanner takes stdin and stdout from it"
+0x102099e0,_yy_look,yy_look,1,"as yy_la_act; empty, because no rule looks ahead"
+0x102099f0,_yyin,yyin,4,as yylineno: stdin unless set
+0x102099f4,_yyout,yyout,4,as yylineno: stdout unless set
+0x100c74d0,?defaultDuration@@3MB,defaultDuration,4,"the first of ParticleSystem_data.cpp's constants, which are one block up to 0x100c7577"
+0x100c74a0,?defaultName@@3QBDB,defaultName,25,a blank emitter definition: name; name ours
+0x100c74bc,?defaultTextureFile@@3QBDB,defaultTextureFile,20,a blank emitter definition: textureFile; name ours
+0x100c74d4,?defaultParticleLife@@3MB,defaultParticleLife,4,a blank emitter definition: particleLife; name ours
+0x100c74d8,?defaultStepRate@@3MB,defaultStepRate,4,a blank emitter definition: stepRate; name ours
+0x100c74dc,?defaultStartDelay@@3MB,defaultStartDelay,4,a blank emitter definition: startDelay; name ours
+0x100c74e0,?defaultFadeInTime@@3MB,defaultFadeInTime,4,a blank emitter definition: fadeInTime; name ours
+0x100c74e4,?defaultFadeOutTime@@3MB,defaultFadeOutTime,4,a blank emitter definition: fadeOutTime; name ours
+0x100c74e8,?defaultGrowTime@@3MB,defaultGrowTime,4,a blank emitter definition: growTime; name ours
+0x100c74ec,?defaultShrinkTime@@3MB,defaultShrinkTime,4,a blank emitter definition: shrinkTime; name ours
+0x100c74f0,?defaultFullCountDistance@@3MB,defaultFullCountDistance,4,a blank emitter definition: fullCountDistance; name ours
+0x100c74f4,?defaultMaxAlpha@@3MB,defaultMaxAlpha,4,a blank emitter definition: maxAlpha; name ours
+0x100c74f8,?defaultRadius@@3MB,defaultRadius,4,a blank emitter definition: radius; name ours
+0x100c74fc,?defaultRadius2@@3MB,defaultRadius2,4,a blank emitter definition: radius2; name ours
+0x100c7500,?defaultHeight@@3MB,defaultHeight,4,a blank emitter definition: height; name ours
+0x100c7504,?defaultOffsetZ@@3MB,defaultOffsetZ,4,a blank emitter definition: offsetZ; name ours
+0x100c7508,?defaultOffsetX@@3MB,defaultOffsetX,4,a blank emitter definition: offsetX; name ours
+0x100c750c,?defaultOffsetY@@3MB,defaultOffsetY,4,a blank emitter definition: offsetY; name ours
+0x100c7510,?defaultTiltX@@3MB,defaultTiltX,4,a blank emitter definition: tiltX; name ours
+0x100c7514,?defaultTiltY@@3MB,defaultTiltY,4,a blank emitter definition: tiltY; name ours
+0x100c7518,?defaultSize@@3MB,defaultSize,4,a blank emitter definition: size; name ours
+0x100c751c,?defaultDepthOffset@@3MB,defaultDepthOffset,4,a blank emitter definition: depthOffset; name ours
+0x100c7520,?defaultSpeedZMin@@3MB,defaultSpeedZMin,4,a blank emitter definition: speedZMin; name ours
+0x100c7524,?defaultSpeedZMax@@3MB,defaultSpeedZMax,4,a blank emitter definition: speedZMax; name ours
+0x100c7528,?defaultAccelZ@@3MB,defaultAccelZ,4,a blank emitter definition: accelZ; name ours
+0x100c752c,?defaultSpeedXMin@@3MB,defaultSpeedXMin,4,a blank emitter definition: speedXMin; name ours
+0x100c7530,?defaultSpeedXMax@@3MB,defaultSpeedXMax,4,a blank emitter definition: speedXMax; name ours
+0x100c7534,?defaultAccelX@@3MB,defaultAccelX,4,a blank emitter definition: accelX; name ours
+0x100c7538,?defaultSpeedYMin@@3MB,defaultSpeedYMin,4,a blank emitter definition: speedYMin; name ours
+0x100c753c,?defaultSpeedYMax@@3MB,defaultSpeedYMax,4,a blank emitter definition: speedYMax; name ours
+0x100c7540,?defaultAccelY@@3MB,defaultAccelY,4,a blank emitter definition: accelY; name ours
+0x100c7544,?defaultSpeedOutMin@@3MB,defaultSpeedOutMin,4,a blank emitter definition: speedOutMin; name ours
+0x100c7548,?defaultSpeedOutMax@@3MB,defaultSpeedOutMax,4,a blank emitter definition: speedOutMax; name ours
+0x100c754c,?defaultAccelOut@@3MB,defaultAccelOut,4,a blank emitter definition: accelOut; name ours
+0x100c7550,?defaultSpeedAroundMin@@3MB,defaultSpeedAroundMin,4,a blank emitter definition: speedAroundMin; name ours
+0x100c7554,?defaultSpeedAroundMax@@3MB,defaultSpeedAroundMax,4,a blank emitter definition: speedAroundMax; name ours
+0x100c7558,?defaultAccelAround@@3MB,defaultAccelAround,4,a blank emitter definition: accelAround; name ours
+0x100c755c,?defaultGravity@@3MB,defaultGravity,4,a blank emitter definition: gravity; name ours
+0x100c7560,?defaultDrift@@3MB,defaultDrift,4,a blank emitter definition: drift; name ours
+0x100c7564,?defaultFrameRate@@3MB,defaultFrameRate,4,a blank emitter definition: frameRate; name ours
+0x100c7568,?defaultSpinSpeed@@3MB,defaultSpinSpeed,4,a blank emitter definition: spinSpeed; name ours
+0x100c756c,?longestFrameTime@@3MB,longestFrameTime,4,the longest time a frame counts for (CParticleSystem::ProcessFrame 0x10055ef0); name ours
+0x100c7570,?FILE_IDENTIFICATION@@3QBDB,FILE_IDENTIFICATION,4,name as in the Mac symbols of ParticleSystem.cpp; the Mac client has the same two texts next to each other
+0x100c7574,?FILE_CURRENT_VERSION@@3QBDB,FILE_CURRENT_VERSION,4,name as in the Mac symbols of ParticleSystem.cpp; the Mac client has the same two texts next to each other
+0x100f90b0,?emptyStr@@3PADA,emptyStr,4,"a pointer to an empty string in CXStr's data; nothing in the DLL uses it; named as in the Mac symbols"
+0x100c7820,_directDrawErrors,directDrawErrors,1744,"four tables of DirectX error names and their four counts (DirectXErrors_data.c); nothing in the DLL reads them"
+0x100c72d4,?g_0x100c72d4@@3HB,g_0x100c72d4,4,"the first of the values of a blank emitter definition, 272 bytes (EmitterDef_data.cpp); nothing reads them"
+0x100c75b8,?g_0x100c75b8@@3HB,g_0x100c75b8,4,"the first of the second copy of those values (EmitterDef_data2.cpp)"
+0x100f1ce4,_yydef,yydef,528,"a table of the parser of text world files 0x100371e0, which MKS yacc made; named as in the Mac symbols, by its place in the machine"
+0x100f1ef4,_yyex,yyex,1456,as yydef
+0x100f24a4,_yyact,yyact,1856,as yydef
+0x100f2be4,_yypact,yypact,1538,as yydef
+0x100f31e8,_yygo,yygo,2720,as yydef
+0x100f3c88,_yypgo,yypgo,1212,as yydef
+0x100f4144,_yyrlen,yyrlen,1208,as yydef
+0x100f4600,_yyssize,yyssize,4,the room of the two stacks of that parser; named as in the Mac symbols
+0x100da080,_unCollisionKey,unCollisionKey,4,"where the variables of s3dcoll_data.c stand; named as in the Mac symbols"
+0x100da114,__t3dgnInitInstanceMessage,_t3dgnInitInstanceMessage,4,"the message an actor's callback gets when it has been made (0x3e); name as in the Mac symbols; the variables of Actor_data.c begin here, 0x10 bytes"
+0x100da118,_nInitDefinitionMessage,nInitDefinitionMessage,4,"the message the callback gets when an actor's definition has been made (0x3d); in the Mac symbols it is a static of _t3dDefineActor"
+0x100da11c,_nFreeDefinitionMessage,nFreeDefinitionMessage,4,"the message the callback gets when an actor's definition goes away (0x41); in the Mac symbols it is a static of t3dUndefineActor"
+0x100da120,_nFreeInstanceMessage,nFreeInstanceMessage,4,"the message an actor's callback gets when it goes away (0x40); in the Mac symbols it is a static of t3dDestroyActor"
+0x100da2f0,_copyrightNotice,copyrightNotice,4,"where the variables of Diction_data.c begin: 0x5ec bytes; our name"
+0x100db104,_systemColorElements,systemColorElements,4,"where the variables of Palette_data.c begin: 0x98 bytes; our name"
+0x100db1a8,_s3d_gfFontToWorldSpaceScale,s3d_gfFontToWorldSpaceScale,4,the scale of a new string sprite (0.05); name as in the Mac symbols (s3dfontt.cpp)
+0x100db378,_nActiveAIMessage,nActiveAIMessage,4,"the message t3dExecuteWorldActiveAIs 0x10025c90 gives the callbacks (0x3f); name ours"
+0x100db470,_szStringMask,szStringMask,4,"where the variables of loadbin_data.c begin: 8 bytes, the key of the strings; a name in the Mac symbols (a static of _t3dParseBinaryCopyAndDecode, with the same first four bytes)"
+0x100db5d8,?szMsgFNF@@3PADA,szMsgFNF,36,"where the variables of Newparse_data.cpp stand; a name in the Mac symbols (a static of t3dParseReadWorld, whose text begins the same)"
+0x100f63ec,_bSetSpriteClipFlags,bSetSpriteClipFlags,4,"1: _t3dSetSpriteClipFlags is asked before a sprite is drawn; name as in the Mac symbols"
+0x100f63e0,_fStartLODDistance,fStartLODDistance,4,"the distance where the detail starts to go down (s3dSetDynamicLOD); name as in the Mac symbols; the variables of PaintDMs_data.cpp begin here, 0x10 bytes"
+0x100f63e4,_fLODMetricMultiplier,fLODMetricMultiplier,4,"what the detail's measure is multiplied by (s3dSetDynamicLOD); name as in the Mac symbols"
+0x100f63e8,_bPrecalcLightingOn,bPrecalcLightingOn,4,"use the precalculated colors even without the flags (s3dSetPrecalcLighting); name as in the Mac symbols"
+0x103a3e20,_pvoidDominantLightSources,pvoidDominantLightSources,256,"the lights kept for this frame, the strongest first; name as in the Mac symbols"
+0x103a3f20,_s_aTempVerts,s_aTempVerts,160000,"the points s3dPaintDMSprite2b 0x10052320 works out; name as in the Mac symbols"
+0x103cb020,_fDominantLightPowers,fDominantLightPowers,256,"the strengths of the lights kept; name as in the Mac symbols"
+0x103cb120,_ObjLights,ObjLights,1792,"the lights that shine on the sprite, in its own space; name as in the Mac symbols"
+0x103cb820,_unNumDominantLightSources,unNumDominantLightSources,4,"how many lights are kept; name as in the Mac symbols"
+0x103cb824,_bDynamicLODOn,bDynamicLODOn,4,"the detail is set by the distance (s3dSetDynamicLOD); name as in the Mac symbols"
+0x100f9134,_g_pColorToFloat,g_pColorToFloat,4,"where the variables of RenderFunctions_data.c stand; the name is ours"
+0x100f9148,_szNegativeDivideOverflow,szNegativeDivideOverflow,37,"a warning of the fixed-point division; name ours; the variables of Fix16_data.c begin here, 0xf0 bytes"
+0x100f9170,_szDenominatorOverflow,szDenominatorOverflow,45,"a warning of the fixed-point division; name ours"
+0x100f91a0,_szNumeratorOverflow,szNumeratorOverflow,43,"a warning of the fixed-point division; name ours"
+0x100f91cc,_szPositiveDivideOverflow,szPositiveDivideOverflow,37,"a warning of the fixed-point division; name ours"
+0x100f91f4,_szDivideByZero,szDivideByZero,30,"a warning of the fixed-point division; name ours"
+0x1064682c,_t3dg_pMathVars,t3dg_pMathVars,4,"the table _t3dFreeMathGlobals 0x1007bde0 frees; name as in the Mac symbols"
+0x100f9268,_s_pOpaqueMeshSubsetList,s_pOpaqueMeshSubsetList,16,"where the variables of DPVS_data2.cpp begin: 0x30 bytes; named as in the Mac symbols"
+0x100f92ec,_szPName,szPName,6,"the processor's name (t3dGetCPUName); name as in the Mac symbols; the variables of T3dinit_data.c begin here, 0x34 bytes"
+0x100f92f4,_szIntelName,szIntelName,6,"INTEL; name ours"
+0x100f92fc,_szPOName,szPOName,6,"OTHER; name as in the Mac symbols"
+0x100f9304,_szAMDName,szAMDName,6,"AMD; name ours"
+0x100f930c,_szCName,szCName,6,"CYRIX; name as in the Mac symbols"
+0x100f9314,_t3dgnSpriteVolumeOnlyDataType,t3dgnSpriteVolumeOnlyDataType,4,"stands for the volume of the sprite an actor shows (0x2e); name as in the Mac symbols"
+0x100f9318,_t3dgnSpriteDefPolyhedronDataType,t3dgnSpriteDefPolyhedronDataType,4,"stands for the mesh of the sprite an actor shows (0x52); name as in the Mac symbols"
+0x100f931c,_t3dgnDAGCollisionsDataType,t3dgnDAGCollisionsDataType,4,"stands for the parts of the hierarchical sprite an actor shows (0x54); name as in the Mac symbols"
+0x10a47ea8,_bMMX,bMMX,4,"1 with MMX; name as in the Mac symbols"
+0x10a47eac,_bSSE,bSSE,4,"1 with feature bit 25; name ours"
+0x10a47eb0,_bSSE2,bSSE2,4,"1 with feature bit 26; name ours"
+0x10a47eb8,_bIntel,bIntel,4,"1 on an Intel processor of family 5 or later and on AMD without 3DNow!; name as in the Mac symbols"
+0x10a47ec0,_bAMDK3D,bAMDK3D,4,"1 on AMD with 3DNow!; name as in the Mac symbols"
+0x10a47ec4,_bCyrixX,bCyrixX,4,"t3dInitializeLibrary sets it to 0; name as in the Mac symbols, by its place between bAMDK3D and nSpeed"
+0x10a47ec8,_nSpeed,nSpeed,4,"the processor's speed in MHz (t3dGetCPUSpeed); name as in the Mac symbols"
+0x10a4fa74,_bCensorship,bCensorship,4,"censorship on (t3dSetCensorship); name ours, after that export"
+0x10a4fa7c,_debugRenderFlags,debugRenderFlags,4,"what t3dSetDebugRenderFlags was given; name ours, after that export"
+0x10a4fa80,_seqnum,seqnum,2,"the number of the next line stfdebug writes; in the Mac symbols it is a static of stfdebug"
+0x10a50f24,_cpuFeatures,cpuFeatures,4,"the processor's feature bits (Intel); name ours"
+0x100f1b2c,_g_0x100f1b2c,g_0x100f1b2c,4,"a pointer to the text buffer 0x10a51320 in Scanasc_data.c; nothing reads it; the name is the address"
+0x100c7450,?g_longestLife@@3MB,g_longestLife,4,how long an emitter may last (CEmitterDef::CreateEmitter 0x10043840); name ours
+0x10a50f28,_s3dCulledScaledDirectionalLightSourceEffect,s3dCulledScaledDirectionalLightSourceEffect,4,pointer to the loop in use (s3dSetJumpTable 0x1007a3d0); name as in the Mac symbols; the twelve names give the DLL's order
+0x10a50f2c,_s3dTransformDMSpriteToD3DScreenSpaceText1,s3dTransformDMSpriteToD3DScreenSpaceText1,4,the same
+0x10a50f30,_s3dTransformDMSpriteToD3DScreenSpaceText2,s3dTransformDMSpriteToD3DScreenSpaceText2,4,the same
+0x10a50f34,_s3dTransform4x3,s3dTransform4x3,4,the same
+0x10a50f38,_s3dTransformDMSpriteToD3DScreenSpaceSolid2,s3dTransformDMSpriteToD3DScreenSpaceSolid2,4,the same
+0x10a50f3c,_s3dTransformDMSpriteToD3DScreenSpaceSolid1,s3dTransformDMSpriteToD3DScreenSpaceSolid1,4,the same
+0x10a50f40,_s3dCulledDirectionalLightSourceEffect,s3dCulledDirectionalLightSourceEffect,4,the same
+0x10a50f44,_s3dCulledColorConvert,s3dCulledColorConvert,4,the same
+0x10a50f48,_s3dCulledPointLightSourceEffect,s3dCulledPointLightSourceEffect,4,the same
+0x10a50f4c,_s3dCulledColorConvertWithTint,s3dCulledColorConvertWithTint,4,the same
+0x10a50f50,_t3dFloatInvSqrt,t3dFloatInvSqrt,4,the same
+0x10a50f54,_s3dCulledTransform4x3,s3dCulledTransform4x3,4,the same
+0x102089b4,?_Nilrefs@?$_Tree@US3D_ACTOR_DUP@@U1@U_Kfn@?$set@US3D_ACTOR_DUP@@U?$less@US3D_ACTOR_DUP@@@std@@V?$allocator@US3D_ACTOR_DUP@@@3@@std@@U?$less@US3D_ACTOR_DUP@@@4@V?$allocator@US3D_ACTOR_DUP@@@4@@std@@1IA,_Nilrefs,4,how many sets of locations use the end node
+0x102089b8,?_Nil@?$_Tree@US3D_ACTOR_DUP@@U1@U_Kfn@?$set@US3D_ACTOR_DUP@@U?$less@US3D_ACTOR_DUP@@@std@@V?$allocator@US3D_ACTOR_DUP@@@3@@std@@U?$less@US3D_ACTOR_DUP@@@4@V?$allocator@US3D_ACTOR_DUP@@@4@@std@@1PAU_Node@12@A,_Nil,4,the end node all sets of locations share
+0x100c77ec,?g_0x100c77ec@@3HB,g_0x100c77ec,4,"a constant no code of the DLL uses, in front of the vtables of the pack-file classes; the name is the address"
+0x102089bc,_g_unSkipFrames,g_unSkipFrames,4,"how many frames of a track to leave out after each one; a name in the Mac symbols (loadbin.c), taken for this one by its meaning and its place; the Mac code was not compared"
+0x102089c0,_g_unWorldLoadOptimizationFlags,g_unWorldLoadOptimizationFlags,4,"what the loader leaves out, set by t3dWorldLoadOptimization 0x1002b4c0; a name in the Mac symbols (loadbin.c), taken for this one by its meaning and its place; the Mac code was not compared"
+0x102089c8,_t3dgn_NumObseleteObjects,t3dgn_NumObseleteObjects,4,"obsolete objects found since the last s3dGetNumObsoleteObjects 0x10030170; a name in the Mac symbols (Newparse.c; the spelling is theirs), taken for this one by its meaning and its place; the Mac code was not compared"
+0x102089cc,_s3dgn_PatchLighting,s3dgn_PatchLighting,4,"the switch of s3dParsePatchLighting 0x10030180; a name in the Mac symbols (Newparse.c), taken for this one by its meaning and its place; the Mac code was not compared"
+0x102089d0,_s3dg_LitPatchFile,s3dg_LitPatchFile,4,"and its file; a name in the Mac symbols (Newparse.c), taken for this one by its meaning and its place; the Mac code was not compared"
+0x10209b30,_DefActorRenderVolume,DefActorRenderVolume,12,"the render volume of every actor definition read from text; a name in the Mac symbols (T3dparse.c), taken for this one by its meaning and its place; the Mac code was not compared"
+0x10209b40,_DefActorLocation,DefActorLocation,28,"the place of an actor definition that gives none; a name in the Mac symbols (T3dparse.c), where it has the same length, taken for this one by its meaning and its place; the Mac code was not compared"
+0x10209b60,_InvalidPlanarEquation,InvalidPlanarEquation,16,"the plane of a polygon that gives none; a name in the Mac symbols (T3dparse.c), taken for this one by its meaning and its place; the Mac code was not compared"
+0x10638128,?s_aDeferredCachedText@@3PAU_deferredCachedText@@A,s_aDeferredCachedText,52000,the texts that wait to be drawn; named as in the Mac symbols
+0x10644c48,?s_aDeferredCachedNameTagText@@3PAU_deferredCachedNameTagText@@A,s_aDeferredCachedNameTagText,6400,the name tags that wait to be drawn; named as in the Mac symbols
+0x10646548,?s_iNumDeferredCachedText@@3HA,s_iNumDeferredCachedText,4,how many texts wait; named as in the Mac symbols
+0x1064654c,?s_iNumDeferredCachedNameTagText@@3HA,s_iNumDeferredCachedNameTagText,4,how many name tags wait; named as in the Mac symbols
+0x10646550,?g_pFontManager@@3PAVCFontManager@@A,g_pFontManager,4,the font manager; named as in the Mac symbols
+0x10646560,?gCXStrAccess@@3VCMutexSyncCounted@@A,gCXStrAccess,32,the lock of the string lists; named as in the Mac symbols
+0x100f9088,?gFreeLists@@3PAUCXStrCacheEntry@@A,gFreeLists,40,the lists of unused strings; named as in the Mac symbols
+0x10646834,?CMutexSync_isValid@@3HA,CMutexSync_isValid,4,how many critical sections there are; CMutexSync::isValid in the Mac symbols
+0x10646580,?gInErrorState@@3HA,gInErrorState,4,1 when memory has run out; named as in the Mac symbols
+0x10646584,?active@CXStrSingleton@@2HA,CXStrSingleton::active,4,1 while the string lists may be used; named as in the Mac symbols
+0x10646588,?emptyUnicode@@3PAGA,emptyUnicode,2,the empty wide text; named as in the Mac symbols
+0x1064658c,_emptyText,emptyText,1,the empty text; the name is ours
+0x102089ac,_pDupSet,pDupSet,4,the actor locations so far; named as in the Mac symbols
+0x102089b0,_DupCount,DupCount,4,how many duplicates were left out; named as in the Mac symbols
+0x10208954,_t3d_unNumBoundPointLights,t3d_unNumBoundPointLights,4,how many point lights are bound; a name in the Mac symbols; the Mac's t3dRenderPartialScene tests it at the same place
+0x100da4dc,_crc_32_tab,crc_32_tab,1024,the CRC table the tags of the dictionary are hashed with; named as in the Mac symbols
+0x100db150,_replacementColors,replacementColors,76,the colors t3dReplaceSystemColors puts in place of the system colors; the name is ours
+0x100f9240,_s_bResetData,s_bResetData,4,not 0: the last world's entries are still there; named as in the Mac symbols
+0x100f9244,?fLastYon@@3MA,fLastYon,4,named as in the Mac symbols
+0x100f9248,?fLastViewAngle@@3MA,fLastViewAngle,4,named as in the Mac symbols
+0x100f9278,_s_pChromaMeshSubsetList,s_pChromaMeshSubsetList,16,the mesh subsets with holes; named as in the Mac symbols
+0x100f9288,_s_pAlphaMeshSubsetList,s_pAlphaMeshSubsetList,16,the see-through mesh subsets; named as in the Mac symbols
+0x10103720,_ActorSphereInfo,ActorSphereInfo,104,the moving sphere in the space of the actor being tested; named as in the Mac symbols
+0x10103788,_unExcludeKey,unExcludeKey,4,the collision search under way: what unCollisionKey was when it began; named as in the Mac symbols
+0x10103790,_ActorRayInfo,ActorRayInfo,100,the ray in the space of the actor being tested; named as in the Mac symbols
+0x101037f8,_xyzNoCenterOffset,xyzNoCenterOffset,12,named as in the Mac symbols
+0x10208958,_savedSystemColors,savedSystemColors,76,what the system colors were before t3dReplaceSystemColors; the name is ours
+0x102089a4,_systemColorsReplaced,systemColorsReplaced,4,1: the system colors are replaced now; the name is ours
+0x102089a8,_systemColorsSaved,systemColorsSaved,4,1: savedSystemColors is filled; the name is ours
+0x10646838,_s_aDPVSObjects,s_aDPVSObjects,2280000,the actors' entries for the visibility library; named as in the Mac symbols
+0x10873278,_s_aSavedDMActors,s_aSavedDMActors,80000,the visible actors with a DM sprite; named as in the Mac symbols
+0x10886af8,_s_aDPVSObjectsR,s_aDPVSObjectsR,1520000,the regions' entries for the visibility library; named as in the Mac symbols
+0x109f9c78,_s_aSavedActors,s_aSavedActors,240000,the other visible actors; named as in the Mac symbols
+0x10a345f8,_s_aSavedRegions,s_aSavedRegions,80000,the visible regions; named as in the Mac symbols
+0x10a47e78,_s_iNumDPVSObjects,s_iNumDPVSObjects,4,how many of the actors' entries are used; named as in the Mac symbols
+0x10a47e7c,_s_iNumDPVSObjectsR,s_iNumDPVSObjectsR,4,how many of the regions' entries are used; named as in the Mac symbols
+0x10a47e80,_s_iNumDPVSObjectsVisible,s_iNumDPVSObjectsVisible,4,how many objects were visible; named as in the Mac symbols
+0x10a47e84,_s_pCurrWorld,s_pCurrWorld,4,the world being drawn; named as in the Mac symbols
+0x10a47e88,_s_pCurrRenderContext,s_pCurrRenderContext,4,the render context it is drawn with; named as in the Mac symbols
+0x10a47e8c,_s_pCurrCamera,s_pCurrCamera,4,the camera it is drawn from; named as in the Mac symbols
+0x10a47e90,_s_iNumSavedRegions,s_iNumSavedRegions,4,how many regions s_aSavedRegions has; named as in the Mac symbols
+0x10a47e94,_s_iNumSavedActors,s_iNumSavedActors,4,how many actors s_aSavedActors has; named as in the Mac symbols
+0x10a47e98,_s_iNumSavedDMActors,s_iNumSavedDMActors,4,how many actors s_aSavedDMActors has; named as in the Mac symbols
+0x10a47e9c,?nLastRenderWidth@@3HA,nLastRenderWidth,4,named as in the Mac symbols
+0x10a47ea0,?nLastRenderHeight@@3HA,nLastRenderHeight,4,named as in the Mac symbols

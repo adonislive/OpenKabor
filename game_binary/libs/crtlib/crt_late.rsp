@@ -1,0 +1,5 @@
+/NOLOGO /OUT:"crt_late.lib"
+"members\libcmt__access.obj"
+"members\libcmt__strupr.obj"
+"members\libcmt__mkdir.obj"
+"members\libcmt__memicmp.obj"

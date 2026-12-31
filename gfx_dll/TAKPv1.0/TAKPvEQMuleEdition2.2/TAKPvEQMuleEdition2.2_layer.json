@@ -1,0 +1,59 @@
+{
+ "layer": "eqgfx_dx8.dll: TAKPv0.1 -> TAKPvEQMuleEdition2.2",
+ "base": {
+  "name": "TAKPv0.1 (= Secrets v1.1 = EQMule 2.1)",
+  "md5": "1a7aaf2c5451119a482b15af0883a737",
+  "size": 1134592
+ },
+ "result": {
+  "name": "EQMule 2.2",
+  "md5": "f7292bb51b540c0b77ac49c2694f2526",
+  "size": 1134592
+ },
+ "rule": "apply only to a file whose md5 equals base.md5; each patch entry: the bytes at file_offset must equal from_hex, then write to_hex; the result must have result.md5",
+ "notes": [
+  "EQMule's note calls this a fix for a gfx glitch with nvidia cards, reported by Abacab, solution by sodquester2; it lists the same three offsets and bytes as below",
+  "function names without a t3d export come from TAKP-Client-Underthehood's list and are hints only",
+  "the 'what' texts are read from the code, not tested in game; no other byte differs between the two files"
+ ],
+ "decided": "edition change record",
+ "entries": [
+  {
+   "id": "E22-1",
+   "kind": "patch",
+   "file_offset": "0x041260",
+   "va": "0x10041260",
+   "length": 6,
+   "bytes_changed": 6,
+   "from_hex": "0f84ba010000",
+   "to_hex": "909090909090",
+   "what": "je 0x10041420 -> 6 NOPs: the flora draw no longer returns early when TnL is off (in 0x10041250, listed as renderLightSources; its object list is set by the export t3dSetRadialFloraObjectList)",
+   "evidence": "EQMule 2.2 Technical Info.txt (\"changed 41260\"); measured"
+  },
+  {
+   "id": "E22-2",
+   "kind": "patch",
+   "file_offset": "0x064907",
+   "va": "0x10064907",
+   "length": 6,
+   "bytes_changed": 6,
+   "from_hex": "0f840e020000",
+   "to_hex": "909090909090",
+   "what": "je 0x10064b1b -> 6 NOPs: the view and world matrices are set even when TnL is off (in 0x10064880, listed as setupCameraTransformations)",
+   "evidence": "EQMule 2.2 Technical Info.txt (\"changed 64907\"); measured"
+  },
+  {
+   "id": "E22-3",
+   "kind": "patch",
+   "file_offset": "0x06f927",
+   "va": "0x1006f927",
+   "length": 2,
+   "bytes_changed": 2,
+   "from_hex": "751b",
+   "to_hex": "9090",
+   "what": "jne 0x1006f944 -> 2 NOPs after the D3DDEVCAPS_HWTRANSFORMANDLIGHT test: every card is marked as having no hardware TnL, so t3dInitializeDevice uses software vertex processing and turns the UseTnL flag (0x100f9238) off (in t3dEnumDevices)",
+   "evidence": "EQMule 2.2 Technical Info.txt (\"changed 6F927\"); the DLL's strings \"UseTnL\", \"TnL on?\" and \"Using Software Vertex processing. (forced)\"; measured"
+  }
+ ],
+ "total_bytes_changed": 14
+}

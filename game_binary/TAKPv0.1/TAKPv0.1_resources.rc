@@ -1,0 +1,50 @@
+LANGUAGE 9, 1
+
+104 DIALOG 0, 0, 225, 145
+STYLE 0x80c800c0
+CAPTION "EverQuest Server Login"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL "OK", 1, "Button", 0x50010001, 165, 5, 50, 14
+    CONTROL "Cancel", 2, "Button", 0x50010000, 165, 25, 50, 14
+    CONTROL "Login:", -1, "Static", 0x50020000, 21, 10, 20, 8
+    CONTROL "Password:", -1, "Static", 0x50020000, 8, 27, 34, 8
+    CONTROL "", 1005, "Edit", 0x50810080, 44, 8, 107, 12
+    CONTROL "", 1006, "Edit", 0x508100a0, 44, 26, 107, 12
+    CONTROL "Server:", -1, "Static", 0x50020000, 17, 48, 24, 8
+    CONTROL "", 1007, "Edit", 0x50810080, 43, 46, 169, 12
+    CONTROL "", 1001, "ComboBox", 0x50210002, 60, 94, 155, 60
+    CONTROL "Display Device:", -1, "Static", 0x50020000, 9, 94, 50, 8
+    CONTROL "Processor :", -1, "Static", 0x50020000, 11, 115, 36, 8
+    CONTROL "", 1010, "Edit", 0x50812000, 50, 113, 25, 12
+    CONTROL "Running At :", -1, "Static", 0x50020000, 10, 129, 35, 8
+    CONTROL "", 1009, "Edit", 0x50812000, 50, 127, 25, 12
+    CONTROL "Mhz ", -1, "Static", 0x50020000, 80, 129, 20, 8
+    CONTROL "Options", -1, "Button", 0x50000007, 7, 65, 211, 47
+    CONTROL "", 1002, "Edit", 0x50810080, 60, 76, 154, 12
+    CONTROL "Account Key:", -1, "Static", 0x50020000, 10, 77, 44, 8
+END
+
+108 DIALOG 0, 0, 186, 95
+STYLE 0x80c800c0
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL "OK", 1, "Button", 0x50010001, 129, 7, 50, 14
+    CONTROL "x", 1003, "Static", 0x50020000, 17, 28, 147, 54
+    CONTROL "Static", 1004, "Static", 0x50020000, 23, 7, 96, 12
+END
+
+109 DIALOG 0, 0, 225, 98
+STYLE 0x80c800c0
+CAPTION "EverQuest Tutorial"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL "OK", 1, "Button", 0x50010001, 50, 81, 50, 14
+    CONTROL "Exit Tutorial", 2, "Button", 0x50010000, 127, 81, 50, 14
+    CONTROL "", 1001, "ComboBox", 0x50210002, 63, 56, 155, 60
+    CONTROL "Display Device:", -1, "Static", 0x50020000, 13, 58, 50, 8
+    CONTROL "Options", -1, "Button", 0x50000007, 7, 45, 211, 31
+    CONTROL "Please select your Display Device and click OK.", -1, "Static", 0x50020001, 7, 21, 211, 8
+END
+
+107 ICON "TAKPv0.1_icon1.ico"

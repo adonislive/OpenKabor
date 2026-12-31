@@ -1,0 +1,52 @@
+TAKPv2.1 -- what changed from TAKPv2.0 (= v2.2 = TAKPv22/eqgame.exe)
+====================================================================
+
+Before: TAKPv2.0 (= v2.2 = TAKPv22/eqgame.exe) 2,863,104 bytes, md5 bbf3b339c65dc494f5f9b6a5648ba098
+After:  TAKPv2.1                       2,863,104 bytes, md5 b86646f1a48990a9355644b6e146e70c
+Made by: tools/apply_layer.py with TAKPv2.1_layer.json (build.py --edition v2.1 does it in order).
+Patches: 5, 72 bytes changed.
+
+In short:
+  1. The large-address-aware flag is set in the PE header (Characteristics 0x010f -> 0x012f), so the game can
+     use more than 2 GB of address space.
+  2. DPI awareness: WinMain's start now jumps first to a new prelude in .text's padding. It loads user32.dll,
+     looks up SetProcessDPIAware, calls it when it exists, and then continues with TAKPv2.0's jump to the loader.
+     New strings "user32.dll" and "SetProcessDPIAware".
+The CheckSum (0x2bd025) and the file size do not change.
+
+Every change, in the order it is applied
+----------------------------------------
+
+L21-1  PE file header
+    file offset 0x000146, 1 bytes, 1 of them change
+    what: PE header Characteristics low byte: 0x010f -> 0x012f, sets IMAGE_FILE_LARGE_ADDRESS_AWARE (0x0020)
+    from: 0f
+    to:   2f
+
+L21-2  WinMain (0x00559c87), its first 10 bytes
+    file offset 0x159c87, address 0x00559c87, 10 bytes, 7 of them change
+    what: code, v2.0: jmp 0x5e23d8; nop ; nop ; nop ; nop ; nop   ->  v2.1: jmp 0x5e26aa; jmp 0x5e23d8
+    from: e94c8708009090909090
+    to:   e91e8a0800e947870800
+
+L21-3  .text padding
+    file offset 0x1e25f2, address 0x005e25f2, 10 bytes, 10 of them change
+    what: string "user32.dll" (terminating 0 already present)
+    from: 00000000000000000000
+    to:   7573657233322e646c6c
+
+L21-4  .text padding
+    file offset 0x1e2622, address 0x005e2622, 18 bytes, 18 of them change
+    what: string "SetProcessDPIAware" (terminating 0 already present)
+    from: 000000000000000000000000000000000000
+    to:   53657450726f636573734450494177617265
+
+L21-5  .text padding
+    file offset 0x1e26aa, address 0x005e26aa, 40 bytes, 36 of them change
+    what: code (DPI-aware prelude), v2.0: 40 zero bytes  ->  v2.1: push 0x5e25f2; call dword ptr [0x5e3120]; test eax, eax; je 0x5e26cd; mov esi, dword ptr [0x5e3124]; push 0x5e2622; push eax; call esi; test eax, eax; je 0x5e26cd; call eax; jmp 0x559c8c
+    from: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    to:   68f2255e00ff1520315e0085c074148b3524315e006822265e0050ffd685c07402ffd0e9ba75f7ff
+
+Note: the stored PE CheckSum 0x2bd025 is the same in both files and is not recomputed by this layer
+
+Note: no other byte differs between the two files

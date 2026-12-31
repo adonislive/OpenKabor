@@ -1,0 +1,21 @@
+# eqmain.dll's build record: what link 8447 cannot produce for our set of objects (one function per file).
+# Read by tools/post_link_manifest.py (entry kind "build_record"), as eqgfx's and eqgame's. Values read from the DLL's header.
+#
+timestamp 0x3d8a424a   # the export directory has the same
+pe_header 0x110        # the Rich block 0x80..0x108 and 8 zero bytes
+#
+# rich <product id> <build> <count>, in the DLL's order
+rich 12 7291 5      # OLDNAMES
+rich 11 8047 13     # C++, libcmt / libcpmt
+rich 14 7299 23     # MASM, libcmt
+rich 10 8047 177    # C, libcmt
+rich 28 9178 1      # dinput8
+rich 25 9210 4      # ddraw and dinput8
+rich 1 0 192        # imports, short kind
+rich 19 8034 14     # the system's import libraries
+rich 0 0 22         # objects without a stamp: smackw32 and libdes (VC5) are of this kind
+rich 10 8799 30     # C, a compiler build we do not have; whose files: not known (zlib 1.1.2 is the likely part)
+rich 10 8966 15     # C, the original's own files
+rich 11 8966 48     # C++, the original's own files
+rich 6 1735 1       # cvtres, the resources
+rich 4 8447 1       # the linker: the export table

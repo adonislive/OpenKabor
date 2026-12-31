@@ -1,0 +1,78 @@
+address,symbol,object,evidence
+0x1003f495,_malloc,malloc.obj,"calls __nh_malloc; the first of malloc.obj's functions, in front of its __nh_malloc (0x1003f4a7) and __heap_alloc (0x1003f4d3); our code calls it as _malloc"
+0x1003f53a,,,"no function: a __finally block (push 9; call __unlock) inside __heap_alloc 0x1003f4d3, whose section in malloc.obj is 252 bytes (to 0x1003f5cf)"
+0x1003f599,,,"no function: a __finally block (push 9; call __unlock) inside __heap_alloc 0x1003f4d3, whose section in malloc.obj is 252 bytes (to 0x1003f5cf)"
+0x1003f639,,,"no function: inside _free 0x1003f5cf, whose section in free.obj is 233 bytes (to 0x1003f6b8)"
+0x1003f691,,,"no function: inside _free 0x1003f5cf, whose section in free.obj is 233 bytes (to 0x1003f6b8)"
+0x1003f88e,?_CallMemberFunction0@@YGXPAX0@Z,trnsctrl.obj,"frame.obj's _DestructExceptionObject calls it as _CallMemberFunction0 and its BuildCatchObject as _CallMemberFunction1: the two identical 7-byte functions are folded into one, the first of trnsctrl.obj's three"
+0x1003f895,?_CallMemberFunction2@@YGXPAX00H@Z,trnsctrl.obj,frame.obj's BuildCatchObject calls it as _CallMemberFunction2
+0x1003fccd,??3@YAXPAX@Z,delete.obj,"calls _free; stands among libcmt's objects (wcschr.obj in front of it); libcpmt's delop.obj has the same 11 bytes, but libcpmt's only member in eqmain (xlock.obj, 0x1004d1e0) comes after libcmt's, so libcmt was searched first"
+0x1003fcd8,_iswdigit,_wctype.obj,"the only library function with these 14 bytes; in front of _wctype.obj's _iswspace, in the object's order"
+0x1003fce6,_iswspace,_wctype.obj,winput.obj's __winput and __whiteout call it as _iswspace
+0x1003fcf4,??2@YAPAXI@Z,new.obj,calls __nh_malloc (_mktime and _iswupper have the same masked bytes but call other functions); our 0x10009fc0 and 0x1002b8c0 call it as operator new
+0x1003fd8d,_atoi,atox.obj,"calls _atol (0x1003fd02), atox.obj's other function"
+0x1003ff42,__fpmath,fpinit.obj,the only library function with these 23 bytes
+0x1003ff59,__fpclear,fpinit.obj,"a single ret between fpinit.obj's __fpmath and __cfltcvt_init, in the object's order"
+0x1003ff5a,__cfltcvt_init,fpinit.obj,the only library function with these bytes
+0x1004002e,__purecall,purevirt.obj,"push 0x19; call __amsg_exit, the bytes of purevirt.obj's only function; the vtables of our objects point to it"
+0x10040229,_fprintf,fprintf.obj,calls __output (fwprintf.obj's twin calls __woutput)
+0x1004031c,__errno,dosmap.obj,23 matched library functions call it as __errno
+0x10040325,___doserrno,dosmap.obj,11 matched library functions call it as ___doserrno
+0x1004032e,_fwrite,fwrite.obj,"calls __fwrite_lk (fread.obj's twin calls __fread_lk); our 0x1002b5d0 and 0x1002b6a0 call it with (text, 1, size, file)"
+0x10040467,_fread,fread.obj,calls __fread_lk
+0x10040917,,,"no function: inside _calloc 0x1004087e, whose section in calloc.obj is 317 bytes (to 0x100409bb)"
+0x100409a0,,,"no function: inside _calloc 0x1004087e, whose section in calloc.obj is 317 bytes (to 0x100409bb)"
+0x10040a8b,__read,read.obj,"_filbuf.obj, _filwbuf.obj and fread.obj call it as __read"
+0x10040da9,__lseek,lseek.obj,"tell, _flsbuf, _flswbuf, fseek, ftell and rewind call it as __lseek"
+0x1004159e,_fwprintf,fwprintf.obj,calls __woutput (fprintf.obj's twin calls __output)
+0x1004174f,_remove,unlink.obj,"calls DeleteFileA (rmdir.obj's twin calls RemoveDirectoryA, the wide ones DeleteFileW / RemoveDirectoryW)"
+0x100417ab,__wremove,wunlink.obj,calls DeleteFileW
+0x100417d5,__cinit,crt0dat.obj,dllcrt0.obj's __CRT_INIT@12 calls it as __cinit
+0x10041824,__cexit,crt0dat.obj,dllcrt0.obj's __CRT_INIT@12 calls it as __cexit
+0x100418d8,__lockexit,crt0dat.obj,onexit.obj's __onexit and crt0dat.obj's _doexit call it as __lockexit
+0x100418e1,__unlockexit,crt0dat.obj,onexit.obj's __onexit and crt0dat.obj's _doexit call it as __unlockexit
+0x10041b70,_wcstombs,wcstombs.obj,winput.obj and wcsftime.obj call it as _wcstombs
+0x10041dab,_mbstowcs,mbstowcs.obj,wcsftime.obj calls it as _mbstowcs
+0x10042074,_srand,rand.obj,the only library function with these 13 bytes
+0x10042160,_memmove,memmove.obj,"_fptostr, frame, sbheap, w_str and cvt call it as _memmove; memcpy.obj has the same 821 bytes"
+0x100427c9,,,"no function: inside _realloc 0x1004263e, whose section in realloc.obj is 815 bytes (to 0x1004296d)"
+0x10042917,,,"no function: inside _realloc 0x1004263e, whose section in realloc.obj is 815 bytes (to 0x1004296d)"
+0x10044021,__mtinitlocks,mlock.obj,tidtable.obj's __mtinit calls it as __mtinitlocks
+0x100449b1,_write_multi_char,woutput.obj,woutput.obj's __woutput calls it (3 times); output.obj's copy is 0x100451ae
+0x10044a1b,_get_int_arg,woutput.obj,"__woutput and __output both call it (10 times each): the identical copies of woutput.obj and output.obj are folded into one; it stands in woutput.obj's part, before output.obj's __output (0x10044a38)"
+0x100451ae,_write_multi_char,output.obj,output.obj's __output calls it (3 times)
+0x10045217,_get_short_arg,output.obj,output.obj's __output calls it
+0x10045776,,,"no function: inside CallCatchBlock 0x100456a9, whose section in frame.obj is 283 bytes (to 0x100457c4)"
+0x100463c0,__lock_file,_file.obj,10 matched library functions call it as __lock_file
+0x100463ef,__lock_file2,_file.obj,fflush.obj's _flsall and stream.obj's __getstream call it as __lock_file2
+0x10046412,__unlock_file,_file.obj,11 matched library functions call it as __unlock_file
+0x10046441,__unlock_file2,_file.obj,fflush.obj's _flsall and stream.obj's __getstream call it as __unlock_file2
+0x10046963,__write,write.obj,"_flsbuf, _flswbuf, fflush and fwrite call it as __write"
+0x10046b60,_memcpy,memcpy.obj,"realloc, a_env, fread and fwrite call it as _memcpy"
+0x100470f2,,,"no function: inside __msize 0x10047088, whose section in msize.obj is 238 bytes (to 0x10047176)"
+0x1004716d,,,"no function: inside __msize 0x10047088, whose section in msize.obj is 238 bytes (to 0x10047176)"
+0x100475f5,___tzset,tzset.obj,"dtoxtime, localtim and strftime call it as ___tzset"
+0x100478aa,__isindst,tzset.obj,dtoxtime.obj and localtim.obj call it as __isindst
+0x100487ea,__inc,winput.obj,winput.obj's __winput (15 times) and __whiteout call it
+0x10049984,_DllMain@12,dllmain.obj,dllcrt0.obj's __DllMainCRTStartup@12 calls it as _DllMain@12: the C library's own DllMain (return TRUE)
+0x10049f17,_mbtowc,mbtowc.obj,"fgetwc.obj, winput.obj and woutput.obj call it as _mbtowc"
+0x1004a25c,?_ValidateRead@@YAHPBXI@Z,validate.obj,frame.obj's FindHandler and BuildCatchObject call it as _ValidateRead
+0x1004a278,?_ValidateWrite@@YAHPAXI@Z,validate.obj,frame.obj's BuildCatchObject calls it as _ValidateWrite
+0x1004a2ac,_abort,abort.obj,hooks.obj's terminate calls it as _abort
+0x1004a9b7,__FillZeroMan,intrncvt.obj,intrncvt.obj's __ld12cvt calls it (3 times)
+0x1004abd7,__ld12tod,intrncvt.obj,"__atodbl (0x1004ac03) calls it; in front of __ld12tof, in the object's order"
+0x1004abed,__ld12tof,intrncvt.obj,__atoflt (0x1004ac30) calls it
+0x1004ac03,__atodbl,intrncvt.obj,cvt.obj's __fassign calls it as __atodbl
+0x1004ac30,__atoflt,intrncvt.obj,cvt.obj's __fassign calls it as __atoflt
+0x1004aee0,__fptrap,crt0fp.obj,the only library function with these 9 bytes
+0x1004b632,_setSBCS,mbctype.obj,mbctype.obj's __setmbcp calls it
+0x1004b7e0,___initmbctable,mbctype.obj,stdargv.obj's __setargv and stdenvp.obj's __setenvp call it as ___initmbctable
+0x1004d27c,??1_Lockit@std@@QAE@XZ,xlock.obj,the only library function with these bytes; after xlock.obj's constructor 0x1004d1e0
+0x10041f08,_fwscanf,fwscanf.obj,"fscanf's twin: it calls 0x10047cc1 __winput, not __input, and its only caller 0x1002bb60 passes the wide format L""%d"" at 0x10058c54"
+0x10040012,??_Gtype_info@@UAEPAXI@Z,typinfo.obj,"type_info's deleting destructor: the one entry of type_info's class table 0x10052874, calls ??1type_info@@UAE@XZ 0x1003ffe9; rtti.obj's ??_G__non_rtti_object@@UAEPAXI@Z has the same bytes, but no dynamic_cast needs it"
+0x1004beca,_strncnt,a_map.obj,twin of a_cmp.obj's copy (same code; the linker kept one): it directly follows a_map's __crtLCMapStringA (0x1004bca6+548) in a_map.obj's section order; called from __crtLCMapStringA and __crtCompareStringA
+0x100493b0,_wcsncnt,w_map.obj,"twin of w_cmp.obj's copy: directly follows w_map's __crtLCMapStringW (0x100491a7+521), its only caller"
+0x10044a28,_get_int64_arg,woutput.obj,"twin of output.obj's / cprintf.obj's: closes woutput's run (write_char, write_multi_char, write_string, get_int_arg, get_int64_arg), before output.obj's __output, whose own run has only get_short_arg; cprintf.obj is not linked"
+0x1004adf0,_strcpy,strcat.obj,"strcat.obj and mbscat.obj are the same 240 bytes; every caller (cvt, tzset, stdenvp, crt0msg, cfout, x10fout, setenv, strdup) names _strcpy in its relocations, none __mbscpy"
+0x1004ae00,_strcat,strcat.obj,"as _strcpy 0x1004adf0: strcat.obj, not mbscat.obj"
+0x1004d1a7,__strdup,strdup.obj,"strdup.obj and mbsdup.obj are identical; its one caller, setenv.obj's copy_environ, names __strdup"

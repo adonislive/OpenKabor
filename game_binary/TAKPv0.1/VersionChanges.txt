@@ -1,0 +1,20 @@
+TAKPv0.1 (= Secrets v1.1) -- what changed from the previous version
+====================================================================
+
+Previous version: none. TAKPv0.1 is the first version; TAKPv1.0, TAKPv2.0 and TAKPv2.1 are each built on the one
+before it, starting from this one.
+
+After:  TAKPv0.1 (= Secrets v1.1)    2,297,856 bytes, md5 407c65c30fa4e1791d8fbebb8422d5f3
+
+How it is made (build.py, always the first step):
+  1. Compile every file in src/functions/ with the matched VC6 compiler (toolchain_matched/: cl 8804 / c2 8966,
+     /O1 /MT /Gy /GX plus each file's own // COMPILE_FLAGS), one object per function.
+  2. Link with link 8447 (toolchain_matched/link.exe) and the libraries in toolchain_matched/libs/ and libs/crtlib/,
+     in eqgame's order (the order file, data placement, the C runtime load order, the import order in src/).
+     Resources: TAKPv0.1_resources.rc + TAKPv0.1_icon1.ico, compiled by toolchain_matched/RC.EXE.
+  3. The post-link manifest (TAKPv0.1_header_manifest_record.json + eqgame_build_record.txt): the Rich header
+     computed from the build record's 17 entries, the PE header moved from 0x118 to 0x130, and the timestamp
+     0x3dee5e79 -- 164 bytes written, 412 header bytes of the link's own moved.
+No byte of eqgame.exe is copied; the result is checked only against the md5 above.
+
+Next version: TAKPv1.0 -- see TAKPv1.0/VersionChanges.txt.

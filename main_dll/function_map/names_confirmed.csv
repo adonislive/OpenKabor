@@ -1,0 +1,803 @@
+address,symbol,name,evidence
+0x10001d90,?isDriverAccepted@@YA_NPAG000@Z,isDriverAccepted,"our name: true when the player needn't be warned of the driver"
+0x10002190,?needsLuclinWarning@@YA_NH@Z,needsLuclinWarning,"our name: true when the warning about Luclin's models is due"
+0x10009fa0,?decrementReferenceCount@ShareBase@@QAEXXZ,ShareBase::decrementReferenceCount,"eqgfx's name (its 0x1002a3d0, the same code)"
+0x1000a0a0,??4SharedString@@QAEAAU0@ABU0@@Z,SharedString::operator=,"eqgfx's name (its 0x1002a850, the same code)"
+0x1000a2b0,?getStringLength@SharedString@@QBEHXZ,SharedString::getStringLength,"eqgfx's class; the inline body of SharedString.h, written out"
+0x1000a2d0,??4FilePath@@QAEAAU0@ABU0@@Z,FilePath::operator=,"made by the compiler for FilePath: SharedString::operator= 0x1000a0a0, then *this"
+0x1000a940,??_GSharedT@?$SharedArray@D@@UAEPAXI@Z,SharedArray<char>::SharedT::`scalar deleting destructor',made by the compiler with the destructor 0x1000a960
+0x1000a960,??1SharedT@?$SharedArray@D@@UAE@XZ,SharedArray<char>::SharedT::~SharedT,"eqgfx's name (its 0x1002a5c0, the same code)"
+0x1000aa60,??1?$Share@U_PackFSData@@@@QAE@XZ ??1FilePath@@QAE@XZ ??1PackName@@QAE@XZ,Share<_PackFSData>::~Share,"eqgfx's name (its 0x10085270, the same code)"
+0x1000aa80,??4?$SharedArray@D@@QAEAAV0@V0@@Z,SharedArray<char>::operator=,"eqgfx's name (its 0x1002a710, the same code)"
+0x1000ab20,?getStringLength@?$SharedArray@D@@QBEIXZ,SharedArray<char>::getStringLength,"eqgfx's name (its 0x1002abd0, the same code)"
+0x1000ab30,??0SharedT@?$SharedArray@D@@QAE@PADH@Z,SharedArray<char>::SharedT::SharedT,"eqgfx's name (its 0x1002abe0, the same code)"
+0x1000c820,_adler32,adler32,same bytes as zlib 1.1.2's adler32 (adler32.c) at /O2
+0x1000c950,_flush_pending,flush_pending,same bytes as zlib 1.1.2's flush_pending (deflate.c) at /O2
+0x1000c9d0,_deflate_stored,deflate_stored,same bytes as zlib 1.1.2's deflate_stored (deflate.c) at /O2
+0x1000cb30,_fill_window,fill_window,same bytes as zlib 1.1.2's fill_window (deflate.c) at /O2
+0x1000cc60,_read_buf,read_buf,same bytes as zlib 1.1.2's read_buf (deflate.c) at /O2
+0x1000cce0,_deflate_fast,deflate_fast,same bytes as zlib 1.1.2's deflate_fast (deflate.c) at /O2
+0x1000d010,_longest_match,longest_match,same bytes as zlib 1.1.2's longest_match (deflate.c) at /O2
+0x1000d180,_deflate_slow,deflate_slow,same bytes as zlib 1.1.2's deflate_slow (deflate.c) at /O2
+0x1000d5b0,_inflate_blocks_reset,inflate_blocks_reset,same bytes as zlib 1.1.2's inflate_blocks_reset (infblock.c) at /O2
+0x1000d630,_inflate_blocks_new,inflate_blocks_new,same bytes as zlib 1.1.2's inflate_blocks_new (infblock.c) at /O2
+0x1000d6d0,_inflate_blocks,inflate_blocks,same bytes as zlib 1.1.2's inflate_blocks (infblock.c) at plain /O2 (8 bytes off with /Za)
+0x1000e3e0,_inflate_blocks_free,inflate_blocks_free,same bytes as zlib 1.1.2's inflate_blocks_free (infblock.c) at /O2
+0x1000e420,_inflate_codes_new,inflate_codes_new,same bytes as zlib 1.1.2's inflate_codes_new (infcodes.c) at /O2
+0x1000e460,_inflate_codes,inflate_codes,same bytes as zlib 1.1.2's inflate_codes (infcodes.c) at /O2
+0x1000ec00,_inflate_codes_free,inflate_codes_free,same bytes as zlib 1.1.2's inflate_codes_free (infcodes.c) at /O2
+0x1000ec20,_inflate_fast,inflate_fast,same bytes as zlib 1.1.2's inflate_fast (inffast.c) at /O2
+0x1000efb0,_inflateReset,inflateReset,same bytes as zlib 1.1.2's inflateReset (inflate.c) at /O2
+0x1000f000,_inflateEnd,inflateEnd,same bytes as zlib 1.1.2's inflateEnd (inflate.c) at /O2
+0x1000f050,_inflateInit2_,inflateInit2_,same bytes as zlib 1.1.2's inflateInit2_ (inflate.c) at /O2
+0x1000f160,_inflateInit_,inflateInit_,same bytes as zlib 1.1.2's inflateInit_ (inflate.c) at /O2
+0x1000f180,_inflate,inflate,same bytes as zlib 1.1.2's inflate (inflate.c) at /O2
+0x1000f5b0,_inflate_trees_bits,inflate_trees_bits,same bytes as zlib 1.1.2's inflate_trees_bits (inftrees.c) at /O2
+0x1000f660,_huft_build,huft_build,same bytes as zlib 1.1.2's huft_build (inftrees.c) at /O2
+0x1000fb30,_inflate_trees_dynamic,inflate_trees_dynamic,same bytes as zlib 1.1.2's inflate_trees_dynamic (inftrees.c) at /O2
+0x1000fcc0,_inflate_trees_fixed,inflate_trees_fixed,same bytes as zlib 1.1.2's inflate_trees_fixed (inftrees.c) at /O2
+0x1000fcf0,_inflate_flush,inflate_flush,same bytes as zlib 1.1.2's inflate_flush (infutil.c) at /O2
+0x1000fe30,_init_block,init_block,same bytes as zlib 1.1.2's init_block (trees.c) at /O2
+0x1000fea0,__tr_stored_block,_tr_stored_block,same bytes as zlib 1.1.2's _tr_stored_block (trees.c) at /O2
+0x1000ff60,__tr_flush_block,_tr_flush_block,same bytes as zlib 1.1.2's _tr_flush_block (trees.c) at /O2
+0x10010190,_build_tree,build_tree,same bytes as zlib 1.1.2's build_tree (trees.c) at /O2
+0x100103d0,_pqdownheap,pqdownheap,same bytes as zlib 1.1.2's pqdownheap (trees.c) at /O2
+0x100104b0,_gen_bitlen,gen_bitlen,same bytes as zlib 1.1.2's gen_bitlen (trees.c) at /O2
+0x100106e0,_gen_codes,gen_codes,same bytes as zlib 1.1.2's gen_codes (trees.c) at /O2
+0x10010760,_build_bl_tree,build_bl_tree,same bytes as zlib 1.1.2's build_bl_tree (trees.c) at /O2
+0x100107d0,_scan_tree,scan_tree,same bytes as zlib 1.1.2's scan_tree (trees.c) at /O2
+0x100108c0,_send_all_trees,send_all_trees,same bytes as zlib 1.1.2's send_all_trees (trees.c) at /O2
+0x10010b30,_send_tree,send_tree,same bytes as zlib 1.1.2's send_tree (trees.c) at /O2
+0x100110b0,_compress_block,compress_block,same bytes as zlib 1.1.2's compress_block (trees.c) at /O2
+0x100114f0,_set_data_type,set_data_type,same bytes as zlib 1.1.2's set_data_type (trees.c) at /O2
+0x10011570,_bi_reverse,bi_reverse,same bytes as zlib 1.1.2's bi_reverse (trees.c) at /O2
+0x10011590,_bi_windup,bi_windup,same bytes as zlib 1.1.2's bi_windup (trees.c) at /O2
+0x10011610,_copy_block,copy_block,same bytes as zlib 1.1.2's copy_block (trees.c) at /O2
+0x100116b0,_uncompress,uncompress,same bytes as zlib 1.1.2's uncompress (uncompr.c) at /O2
+0x10011750,_zcalloc,zcalloc,same bytes as zlib 1.1.2's zcalloc (zutil.c) at /O2
+0x10011770,_zcfree,zcfree,same bytes as zlib 1.1.2's zcfree (zutil.c) at /O2
+0x10014a90,?createLabeledInputField@@YAXHHHHHPBGPAPAUUIInputField@@H0@Z,createLabeledInputField,"our name: as createFormInputField beside it"
+0x100184b0,?getBrowserPath@@YA_NPAGK@Z,getBrowserPath,"our name: reads the browser's path from the registry; nothing attests the capital G"
+0x1001a9a0,?openChatLogFile@@YAXXZ,openChatLogFile,"our name: opens chatLogFile"
+0x1001ad70,?clearTypedLines@@YAXXZ,clearTypedLines,"our name: empties typedLines"
+0x1001b880,?addTypedLine@@YAXPBG@Z,addTypedLine,"our name: adds a line to typedLines, as addReplyName does to replyNames"
+0x1001bb30,?enterChatServer@@YA_NPAF@Z,enterChatServer,"our name: the counterpart of leaveChatServer 0x1001bbf0"
+0x1001c640,?showChatMessage@@YAXPAGHG@Z,showChatMessage,"our name: a message, not a screen"
+0x1001c6c0,?copyAdapterDescriptions@@YAXPAUGraphicsAdapters@@@Z,copyAdapterDescriptions,"our name: copies them from eqgame's record; it loads nothing"
+0x1001cb30,?getLanguageFromName@@YAHPBG@Z,getLanguageFromName,"our name: returns a LANGUAGE_ word, as GetLanguageFromNumber does"
+0x10020d90,?displayGuildListScreen@@YAFXZ,displayGuildListScreen,"our name: SCREEN_GUILDS: the guild applications; as fillGuildList and processGuildList"
+0x10022570,?loadLastLoginName@@YA_NPAD@Z,loadLastLoginName,"our name: equname.txt has the name of the last login"
+0x1002b490,??0ConfigFile@@QAE@PBDH@Z,ConfigFile::ConfigFile,the class name is the DLL's own (type record 0x10059058)
+0x1002b5b0,??_GConfigFile@@UAEPAXI@Z,ConfigFile::`scalar deleting destructor',made by the compiler with the destructor 0x1002b5d0
+0x1002b5d0,??1ConfigFile@@UAE@XZ,ConfigFile::~ConfigFile,the class name is the DLL's own (type record 0x10059058)
+0x1002b620,?getConfigText@ConfigFile@@QAEPBGPBD@Z,ConfigFile::getConfigText,"our name: the text behind a key; the pair of getConfigValue"
+0x1002b670,?getConfigValue@ConfigFile@@QAEHPBD@Z,ConfigFile::getConfigValue,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b6a0,?updateConfigValue@ConfigFile@@QAEHPBDH@Z,ConfigFile::updateConfigValue,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b910,?findConfigKeyValue@ConfigFile@@QAEPADPBD@Z,ConfigFile::findConfigKeyValue,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b960,?parseConfigValue@ConfigFile@@QAEHPBD@Z,ConfigFile::parseConfigValue,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b9b0,?ExtractConfigString@ConfigFile@@QAEPBDPBDPAD@Z ?ExtractConfigString@HostList@@QAEPBDPBDPAD@Z,ConfigFile::ExtractConfigString,"two functions with the same code, the linker kept one: ConfigFile::ExtractConfigString (our name, after the other) and HostList::ExtractConfigString (the PPC client's name), which 0x10030320 calls"
+0x1002ba20,?cleanupConfigBuffer@ConfigFile@@QAEXXZ,ConfigFile::cleanupConfigBuffer,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1003fb40,__alloca_probe __chkstk,__alloca_probe,libcmt's chkstk.obj has __chkstk and __alloca_probe at one place; 0x10002390 and 0x10002680 call it as __chkstk
+0x10009fc0,??0SharedString@@QAE@PBD@Z,SharedString::SharedString,"eqgfx's SharedString(const char*) (its 0x1002a410), without the checks"
+0x1000a9f0,??0?$SharedArray@D@@QAE@I@Z,SharedArray<char>::SharedArray,"eqgfx's SharedArray(unsigned int) (its 0x1002aaf0), without the checks"
+0x1000a2f0,??0FilePath@@QAE@ABUSharedString@@@Z,FilePath::FilePath,eqgfx's FilePath(const SharedString&) (its 0x1002a8a0)
+0x100380f0,?connection_send@@YAIPAUconnection_t@@PBDIII@Z,connection_send,the Mac client's name; eqgame has it at 0x0055fcf0
+0x10036f10,?rdp_receive@@YAPAUmsg_arrival_t@@PAUrdp_t@@I@Z,rdp_receive,the Mac client's name; eqgame has it at 0x0055def0
+0x10039c30,?connection_close@@YAIPAUconnection_t@@IPAIPAUuevent_t@@@Z,connection_close,the Mac client's name; eqgame has it at 0x0055eac0
+0x10039fb0,?list_add_head@@YAXPAUlist_t@@PAX@Z,list_add_head,the Mac client's name; eqgame has it at 0x00561d90
+0x1003a000,?list_add_tail@@YAXPAUlist_t@@PAX@Z,list_add_tail,the Mac client's name; eqgame has it at 0x00561dd0
+0x1003a050,?list_insert@@YAXPAUlist_t@@PAX@Z,list_insert,the Mac client's name; eqgame has it at 0x00561e50
+0x1003a200,?list_peek_head@@YAPAXPAUlist_t@@@Z,list_peek_head,"our name: gives the list's first item or 0; as the Mac client's pqueue_peek_head"
+0x1003a210,?list_remove_head@@YAPAXPAUlist_t@@@Z,list_remove_head,the Mac client's name; eqgame has it at 0x00561e10
+0x1003a250,?list_remove_by_link@@YAPAXPAUlist_t@@PAX@Z,list_remove_by_link,the Mac client's name; eqgame has it at 0x00561f80
+0x10031430,??_GRegisterEntry@@UAEPAXI@Z,RegisterEntry::`scalar deleting destructor',made by the compiler with the destructor 0x10031520
+0x10031450,??0RegisterEntry@@QAE@PBGH@Z,RegisterEntry::RegisterEntry,the class name is the DLL's own (type record 0x10059730)
+0x100314b0,?addItemToList@RegisterEntry@@QAEHPBG@Z,RegisterEntry::addItemToList,the TAKP list's name; the class name is the DLL's own (type record 0x10059730)
+0x100314f0,?getItemByIndex@RegisterEntry@@QAEPAGH@Z,RegisterEntry::getItemByIndex,the TAKP list's name; the class name is the DLL's own (type record 0x10059730)
+0x10031500,?getName@RegisterEntry@@QAEPAGXZ,RegisterEntry::getName,"our name: gives RegisterEntry.name"
+0x10031510,?getNextItem@RegisterEntry@@QAEPAGXZ,RegisterEntry::getNextItem,"our name: the next choice"
+0x10031520,??1RegisterEntry@@UAE@XZ,RegisterEntry::~RegisterEntry,the class name is the DLL's own (type record 0x10059730)
+0x10031570,??0RegStrings@@QAE@XZ,RegStrings::RegStrings,the class name is the DLL's own (type record 0x10059750)
+0x10031590,??_GRegStrings@@UAEPAXI@Z,RegStrings::`scalar deleting destructor',made by the compiler with the destructor 0x100315b0
+0x100315b0,??1RegStrings@@UAE@XZ,RegStrings::~RegStrings,the class name is the DLL's own (type record 0x10059750)
+0x100315f0,?readTextFile@RegStrings@@QAEHPAPAGPAH@Z,RegStrings::readTextFile,"our name: reads s989reg.txt; no registry in it"
+0x100316b0,?loadEntries@RegStrings@@QAEHXZ,RegStrings::loadEntries,"our name: reads the entries of s989reg.txt"
+0x100317b0,?getEntry@RegStrings@@QAEPAVRegisterEntry@@H@Z,RegStrings::getEntry,"our name: the entry with a number"
+0x10030320,?ReadConfigFile@HostList@@QAEXXZ,HostList::ReadConfigFile,"the Mac client's name, same code"
+0x10030560,?releaseConfigFileContent@HostList@@QAEXXZ,HostList::releaseConfigFileContent,the TAKP list's name; the class name is the DLL's own (type record 0x10059718)
+0x10030580,?findSectionContentStart@HostList@@QAEPBDPBD@Z,HostList::findSectionContentStart,the TAKP list's name; the class name is the DLL's own (type record 0x10059718)
+0x100305e0,??0HostList@@QAE@XZ,HostList::HostList,the class name is the DLL's own (type record 0x10059718)
+0x10030640,??_GHostList@@UAEPAXI@Z,HostList::`scalar deleting destructor',made by the compiler with the destructor 0x10030660
+0x10030660,??1HostList@@UAE@XZ,HostList::~HostList,the class name is the DLL's own (type record 0x10059718)
+0x100306d0,?SetLoginHost@HostList@@QAEHH@Z,HostList::SetLoginHost,"the Mac client's name, same code"
+0x10030740,?SetRegistrationHost@HostList@@QAEHH@Z,HostList::SetRegistrationHost,"the Mac client's name, same code"
+0x10033970,??0CachedFont@@QAE@XZ,CachedFont::CachedFont,the class name is ours
+0x10033980,??1CachedFont@@QAE@XZ,CachedFont::~CachedFont,the class name is ours
+0x100339a0,?create@CachedFont@@QAE_NPBUtagLOGFONTA@@@Z,CachedFont::create,"our name: CreateFontIndirect; Windows has a macro CreateFont"
+0x100339d0,?matches@CachedFont@@QAE_NPBUtagLOGFONTA@@@Z,CachedFont::matches,"our name: compares the settings"
+0x10033ac0,?fontmanager_get@@YAPAVFontManager@@XZ,fontmanager_get,"our name: gives the only one, makes it the first time"
+0x10033b40,?fontmanager_destroy@@YAXXZ,fontmanager_destroy,"our name: frees it"
+0x10033b70,??0FontManager@@QAE@XZ,FontManager::FontManager,"the class name is from the DLL's own text ""Could not create the font manager object."""
+0x10033b90,??1FontManager@@QAE@XZ,FontManager::~FontManager,"the class name is from the DLL's own text ""Could not create the font manager object."""
+0x10033bf0,?getFont@FontManager@@QAEPAUHFONT__@@HHHHHHHHHHHHHPBD@Z,FontManager::getFont,"our name: fills a LOGFONT and calls 0x10033ca0"
+0x10033ca0,?getFontFor@FontManager@@QAEPAUHFONT__@@PBUtagLOGFONTA@@@Z,FontManager::getFontFor,"our name: finds the font with these settings or makes it"
+0x10033d40,?getFontSettings@FontManager@@QAEHPAUHFONT__@@PAUtagLOGFONTA@@@Z,FontManager::getFontSettings,"our name; the class name is from the DLL's own text ""Could not create the font manager object."""
+0x10034110,?getKeyEvent@UIKeyboard@@QAE_NPAUUIKeyEvent@@@Z,UIKeyboard::getKeyEvent,"our name: gives a UIKeyEvent"
+0x1003a2e0,?pqueue_create@@YAIPAUpqueue_t@@IP6AHPAX1@Z@Z,pqueue_create,the Mac client's name; eqgame has it at 0x005615c0
+0x1003a320,?pqueue_destroy@@YAXPAUpqueue_t@@@Z,pqueue_destroy,"the Mac and PPC clients' name, same code"
+0x1003a340,?pqueue_insert@@YAIPAUpqueue_t@@PAUqlink@@@Z,pqueue_insert,the Mac client's name; eqgame has it at 0x00561600
+0x1003a3f0,?pqueue_remove_by_link@@YAPAXPAUpqueue_t@@PAUqlink@@@Z,pqueue_remove_by_link,the Mac client's name; eqgame has it at 0x005616b0
+0x1003a480,?pqueue_siftdown@@YAXPAUpqueue_t@@I@Z,pqueue_siftdown,the Mac client's name; eqgame has it at 0x00561740
+0x1003a560,?pqueue_resort_by_link@@YAXPAUpqueue_t@@PAUqlink@@@Z,pqueue_resort_by_link,the Mac client's name; eqgame has it at 0x00561820
+0x1003a5d0,?pqueue_remove_head@@YAPAXPAUpqueue_t@@@Z,pqueue_remove_head,the Mac client's name; eqgame has it at 0x00561890
+0x1003a610,?pqueue_peek_head@@YAPAXPAUpqueue_t@@@Z,pqueue_peek_head,the Mac client's name; eqgame has it at 0x005618d0
+0x1003a970,?usemaphore_destroy@@YAXPAUusemaphore_t@@@Z,usemaphore_destroy,the Mac client's name; eqgame has it at 0x00561cb0
+0x1003a990,?usemaphore_create@@YAIPAUusemaphore_t@@@Z,usemaphore_create,the Mac client's name; eqgame has it at 0x00561cd0
+0x1003a9c0,?usemaphore_decrement@@YAIPAUusemaphore_t@@I@Z,usemaphore_decrement,the Mac client's name; eqgame has it at 0x00561d00
+0x1003a9f0,?usemaphore_increment@@YAXPAUusemaphore_t@@@Z,usemaphore_increment,the Mac client's name; eqgame has it at 0x00561d30
+0x1003a650,?sockaddr_cmp@@YAHPAX0@Z,sockaddr_cmp,the Mac client's name; eqgame has it at 0x00561910
+0x100317c0,?clearChatData@ChatList@@QAEXXZ,ChatList::clearChatData,the TAKP list's name; the class name is ours
+0x10031840,??0ChatList@@QAE@XZ,ChatList::ChatList,the class name is ours
+0x10031850,?addChatEntry@ChatList@@QAEGPBG0HHH@Z,ChatList::addChatEntry,the TAKP list's name; the class name is ours
+0x10031900,?updateChatEntry@ChatList@@QAEXFPBG0HHH@Z,ChatList::updateChatEntry,the TAKP list's name; the class name is ours
+0x10031970,?updateChatEntry@ChatList@@QAEXFPBG0H@Z,ChatList::updateChatEntry,the TAKP list's name; the class name is ours
+0x100319e0,?removeChatEntry@ChatList@@QAEXF@Z,ChatList::removeChatEntry,the TAKP list's name; the class name is ours
+0x10031ae0,?findChatEntryIndex@ChatList@@QAEFPBG@Z,ChatList::findChatEntryIndex,"our name: the class's other methods say ChatEntry"
+0x10034750,?getVersionString@@YAPADXZ,getVersionString,the TAKP list's name
+0x10034780,??0DelayedMessage@@QAE@XZ,DelayedMessage::DelayedMessage,the class name is the DLL's own (type record 0x10059c40)
+0x100347b0,??_GDelayedMessage@@UAEPAXI@Z,DelayedMessage::`scalar deleting destructor',made by the compiler with the destructor 0x100347d0
+0x100347d0,??1DelayedMessage@@UAE@XZ,DelayedMessage::~DelayedMessage,the class name is the DLL's own (type record 0x10059c40)
+0x100347e0,?Insert@DelayedMessage@@QAEXPBGJ@Z,DelayedMessage::Insert,"the Mac client's name, same code"
+0x10034820,?Get@DelayedMessage@@QAEPBGXZ,DelayedMessage::Get,"the Mac client's name, same code"
+0x10033ec0,?open@UIKeyboard@@QAEHPAUHINSTANCE__@@PAUHWND__@@@Z,UIKeyboard::open,"our name: starts reading; the Release is in close"
+0x100340d0,?close@UIKeyboard@@QAEXXZ,UIKeyboard::close,"our name: lets go of the keyboard"
+0x10034310,?getCharacter@UIKeyboard@@QAEDPBUUIKeyEvent@@@Z,UIKeyboard::getCharacter,"our name: takes a UIKeyEvent, not a key code"
+0x100338e0,?showErrorMessageAndExit@@YAXPBGZZ,showErrorMessageAndExit,"our name: a message box, not a screen"
+0x10034510,_lzo1x_decompress,lzo1x_decompress,the library's name
+0x1002c6a0,?UTF8_charSize@@YAHPBE@Z,UTF8_charSize,"the Mac client's name: its function uses the same table"
+0x1002c6c0,?UTF8_charValid@@YAHPBE@Z,UTF8_charValid,"the PPC client's name"
+0x1002c720,?UTF8_valid@@YAHPAE@Z,UTF8_valid,"the Mac client's name"
+0x1002c750,?IncommingConvert@@YAPAGPBD@Z,IncommingConvert,"the Mac client's name, same code"
+0x1002c820,?UTF8_encodeChar@@YAHGPAD@Z,UTF8_encodeChar,"our name: writes one letter as UTF-8"
+0x1002c890,?OutgoingConvert@@YAPADPBG@Z,OutgoingConvert,"the Mac client's name, same code"
+0x1002cb20,?sendNetworkCommand@@YAXH@Z,sendNetworkCommand,the TAKP list's name
+0x1002cb40,?sendPackedMessage@@YAXXZ,sendPackedMessage,"our name: sends what was put together since pack_begin; it answers nothing"
+0x1002cb60,?hasActiveConnection@@YA_NXZ,hasActiveConnection,the TAKP list's name
+0x1002cb70,?receiveMessage@@YAPAUmsg_arrival_t@@PAUrdp_t@@I@Z,receiveMessage,"our name: the next message of the connection"
+0x1002cb90,?closeNetworkConnection@@YAXXZ,closeNetworkConnection,the TAKP list's name
+0x1002ed90,?freeMemoryIfNotNull@@YAXPAX@Z,freeMemoryIfNotNull,the TAKP list's name
+0x1002ee80,?sendNewRoomRequest@@YAXPBG0@Z,sendNewRoomRequest,"our name: sends the request for a new room; no login in it"
+0x1002eef0,?sendPasswordChangeToServer@@YAXPBG0@Z,sendPasswordChangeToServer,the TAKP list's name
+0x1002ef40,?SisaRequestPlayGame@@YAXXZ,SisaRequestPlayGame,"the Mac client's name, same code"
+0x1002ef90,?SisaIsPlayerInGame@@YAXXZ,SisaIsPlayerInGame,"the Mac client's name, same code"
+0x1002efe0,?resetNewRoomKind@@YAXXZ,resetNewRoomKind,"our name: sets newRoomKind to 0"
+0x1002eff0,?clearIfOnlySpaces@@YA_NPAD@Z,clearIfOnlySpaces,"our name: empties a text of nothing but spaces; trims nothing"
+0x1002f020,?clearIfOnlySpaces@@YA_NPAG@Z,clearIfOnlySpaces,"our name: the same for a wide text"
+0x1002f530,?requestCharacterTransfer@@YAXH@Z,requestCharacterTransfer,"our name: asks to move the characters from one server to another"
+0x10030af0,?parseIntegerFromBuffer@@YAHPAPAG@Z,parseIntegerFromBuffer,the TAKP list's name
+0x10030b80,?extractNextLine@@YAPAGPAPAG@Z,extractNextLine,the TAKP list's name
+0x10031340,?requestCouponValue@@YAXPBD@Z,requestCouponValue,"our name: the answer is SISAMSG_COUPON_VALUE"
+0x10031360,?sendEndBilling@@YAXXZ,sendEndBilling,"our name: SISAMSG_END_BILLING"
+0x10031370,?requestAccountHistory@@YAXHH@Z,requestAccountHistory,"our name: SISAMSG_REQUEST_HISTORY"
+0x100313a0,?requestPlans@@YAXXZ,requestPlans,"our name: asks for prices and plans; registers nothing"
+0x100313b0,?requestRegistrationReport@@YAXXZ,requestRegistrationReport,"our name: SISAMSG_REQUEST_REPORT_REGISTER"
+0x100313c0,?requestGameServerList@@YAXH@Z,requestGameServerList,"our name: the answer goes to processGameServerList"
+0x100313f0,?requestTransferServerList@@YAXH@Z,requestTransferServerList,"our name: SISAMSG_LIST_TRANSFER_SERVERS"
+0x1002bb40,?convertWideStringToBytes@@YAPADPBGPADH@Z,convertWideStringToBytes,"our name: no code page is used"
+0x10034360,?initializeLinkedList@@YAXPAULinkedList@@@Z,initializeLinkedList,the TAKP list's name
+0x10034370,?insertLinkedListNodeAfter@@YAPAULinkedListNode@@PAULinkedList@@PAU1@PAX@Z,insertLinkedListNodeAfter,"our name: behind a node, or at the end"
+0x100343e0,?insertLinkedListNodeBefore@@YAPAULinkedListNode@@PAULinkedList@@PAU1@PAX@Z,insertLinkedListNodeBefore,"our name: before a node, or at the start"
+0x10034460,?removeLinkedListNode@@YAPAXPAULinkedList@@PAULinkedListNode@@@Z,removeLinkedListNode,our name: like the other two
+0x100344b0,?clearLinkedList@@YAXPAULinkedList@@@Z,clearLinkedList,the TAKP list's name
+0x100307b0,?pack_begin@@YAXH@Z,pack_begin,"the Mac client's name, same code"
+0x100307d0,?pack_byte@@YAXD@Z,pack_byte,"our name: adds a byte"
+0x100307f0,?pack_long@@YAXH@Z,pack_long,"the Mac client's name, same code"
+0x10030810,?pack_string@@YAXPBD@Z,pack_string,"the Mac client's name, same code"
+0x10030880,?pack_bytes@@YAXPBXH@Z,pack_bytes,"our name: adds bytes as they are"
+0x100308c0,?unpack_begin@@YAXPAX@Z,unpack_begin,"the Mac client's name, same code"
+0x100308e0,?unpack_byte@@YADXZ,unpack_byte,"our name: the next byte"
+0x10030910,?unpack_word@@YAGXZ,unpack_word,"our name: the next 2 bytes"
+0x10030940,?unpack_long@@YAIXZ,unpack_long,"the Mac client's name, same code"
+0x10030970,?unpack_string@@YAPADXZ,unpack_string,"the Mac client's name, same code"
+0x100309e0,?unpack_compressed_string@@YAPADXZ,unpack_compressed_string,"our name: the next text that may be compressed"
+0x10030a80,?unpack_bytes@@YAXPAXH@Z,unpack_bytes,"our name: copies the next bytes"
+0x10039e20,?msg_arrival_init@@YAXPAUmsg_arrival_t@@G@Z,msg_arrival_init,the Mac client's name; eqgame has it at 0x00561410
+0x10039e40,?msg_arrival_assemble@@YAIPAUmsg_arrival_t@@PAUconnection_t@@PAUrdp_header_t@@PAD@Z,msg_arrival_assemble,the Mac client's name; eqgame has it at 0x00561460
+0x10039ef0,?msg_arrival_init_disconnect_msg@@YAXPAUmsg_arrival_t@@PAUconnection_t@@@Z,msg_arrival_init_disconnect_msg,the Mac client's name; eqgame has it at 0x00561510
+0x10039f10,?msg_arrival_validate_fragment_arrival@@YAIPAUmsg_arrival_t@@PAUrdp_header_t@@@Z,msg_arrival_validate_fragment_arrival,the Mac client's name; eqgame has it at 0x00561530
+0x10039f50,?msg_arrival_get_data@@YAPADPBUmsg_arrival_t@@@Z,msg_arrival_get_data,the Mac client's name; eqgame has it at 0x00561580
+0x10039f70,?msg_arrival_get_sender@@YAPAUconnection_t@@PBUmsg_arrival_t@@@Z,msg_arrival_get_sender,the Mac client's name; eqgame has it at 0x005615a0
+0x10034830,?fast_malloc_init@@YAXI@Z,fast_malloc_init,the Mac client's name; eqgame has it at 0x00561030
+0x10034930,?fast_malloc_destroy@@YAXXZ,fast_malloc_destroy,the Mac client's name; eqgame has it at 0x00561150
+0x10034990,?fast_malloc@@YAPAXI@Z,fast_malloc,the Mac client's name; eqgame has it at 0x005611b0
+0x10034a00,?fast_malloc_raw@@YAPADI@Z,fast_malloc_raw,the Mac client's name; eqgame has it at 0x00561220
+0x10034b70,?fast_free@@YAXPAX@Z,fast_free,the Mac client's name; eqgame has it at 0x005613b0
+0x10039f80,?list_init@@YAXPAUlist_t@@IIP6AHPAX1@Z@Z,list_init,the Mac client's name; eqgame's list_init (0x00561d50) and list_create (0x00561d70) in one
+0x10036540,?rdp_create@@YAIPAPAUrdp_t@@GII@Z,rdp_create,the Mac client's name; eqgame has it at 0x0055d560
+0x10036a30,?rdp_destroy@@YAXPAUrdp_t@@H@Z,rdp_destroy,the Mac client's name; eqgame has it at 0x0055da50
+0x10036d60,?rdp_connect@@YAIPAUrdp_t@@PAPAUconnection_t@@PADII@Z,rdp_connect,the Mac client's name; eqgame has it at 0x0055dd50
+0x10039e10,?connection_connected@@YAIPAUconnection_t@@@Z,connection_connected,the Mac client's name; eqgame has it at 0x0055eca0
+0x1002c930,?SisaOpenCommsDomain@@YA_NPBG@Z,SisaOpenCommsDomain,the DLL's own log texts
+0x1002ca30,?SisaOpenComms@@YA_NPBG@Z,SisaOpenComms,the DLL's own log texts
+0x1002d110,?SisaTransparentLogin@@YA_NPBG00@Z,SisaTransparentLogin,the DLL's own log text
+0x1003a6b0,?connhash_create@@YAIPAUconnhash_t@@G@Z,connhash_create,the Mac client's name; eqgame has it at 0x00561990
+0x1003a760,?connhash_destroy@@YAXPAUconnhash_t@@@Z,connhash_destroy,the Mac client's name; eqgame has it at 0x00561a50
+0x1003a7c0,?connhash_lock@@YAPAUconnection_t@@PAUconnhash_t@@PAX@Z,connhash_lock,the Mac client's name; eqgame has it at 0x00561ab0
+0x1003a850,?connhash_insert@@YAXPAUconnhash_t@@PAUconnection_t@@@Z,connhash_insert,the Mac client's name; eqgame has it at 0x00561bc0
+0x1003a8e0,?connhash_subref@@YAPAUconnection_t@@PAUconnhash_t@@PAU1@@Z,connhash_subref,the Mac client's name; eqgame has it at 0x00561c20
+0x10033960,?list_destroy@@YAXPAUlist_t@@@Z ?logMessage@@YAXPBDZZ,logMessage,"our name: Comms, DllMain and Fonts give it their log texts; empty in this DLL"
+0x1003a1a0,?list_find_link_by_key@@YAPAXPAUlist_t@@PAX@Z,list_find_link_by_key,the Mac client's name; eqgame has it at 0x00561f40
+0x1002cbf0,?SisaServerConnect@@YA_NPBGHPAH@Z,SisaServerConnect,"the Mac client's name, same code"
+0x1002cde0,?closeNetworkLibrary@@YAXXZ,closeNetworkLibrary,"our name: closes the connection and stops the library; closeNetworkConnection only closes the connection"
+0x1002ce20,?SisaConnectToServer@@YA_NPAG@Z,SisaConnectToServer,"the Mac client's name, same code"
+0x1002cec0,?SisaSendLoginRequest@@YAXPBG00H@Z,SisaSendLoginRequest,"the Mac client's name, by its place: SisaTransparentLogin calls it"
+0x1002d050,?sendNextCodeToServer@@YAXPBG@Z,sendNextCodeToServer,the TAKP list's name
+0x1002d0b0,?sendNewPINToServer@@YAXPBG@Z,sendNewPINToServer,"our name: as sendNextCodeToServer 0x1002d050 does with the code"
+0x1002d210,?attemptLoginWithCredentials@@YA_NPBG00@Z,attemptLoginWithCredentials,the TAKP list's name
+0x1002d250,?attemptLoginWithSession@@YA_NPBD@Z,attemptLoginWithSession,"our name: gets the session of the login record and gives back false; the pair of attemptLoginWithCredentials"
+0x1002d260,?enterChatRoom@@YAXH@Z,enterChatRoom,"our name: asks for the room at a place of the list"
+0x1002d300,?sendRoomPassword@@YA_NPBG@Z,sendRoomPassword,"our name: the password for passwordRoomName"
+0x1002d360,?SisaLoginMsgLoop@@YAHXZ,SisaLoginMsgLoop,"the Mac client's name, same code"
+0x1002d870,?SisaServerMsgLoop@@YAHXZ,SisaServerMsgLoop,"the Mac client's name, same code"
+0x1002dd70,?SisaChatText@@YAXPAGHG@Z,SisaChatText,"the Mac client's name, same code"
+0x1002df30,?GetLanguageFromNumber@@YAHH@Z,GetLanguageFromNumber,"the Mac client's name, same code"
+0x1002df80,?sendChatMessage@@YAXPBG@Z,sendChatMessage,the TAKP list's name
+0x1002e050,?initializeChatSystem@@YAXXZ,initializeChatSystem,the TAKP list's name
+0x1002e140,?cleanupChatSystem@@YAXXZ,cleanupChatSystem,the TAKP list's name
+0x1002e1d0,?handleTracertCompletion@@YAXHPBD0@Z,handleTracertCompletion,the TAKP list's name
+0x1002eda0,?loadTextFileAsWideString@@YAPAGPBD@Z,loadTextFileAsWideString,the TAKP list's name
+0x1002f050,?sendRequestedFile@@YAXPAX@Z,sendRequestedFile,"our name: sends the server the end of a file that it names"
+0x1002f200,?executeTracertCommand@@YAXPAX@Z,executeTracertCommand,the TAKP list's name
+0x1003a630,?connhash_init@@YAXPAUconnhash_t@@@Z,connhash_init,the Mac client's name; eqgame has it at 0x005618f0
+0x1003bad0,?time_get_ms@@YAIXZ,time_get_ms,the Mac client's name; eqgame has it at 0x00562fe0
+0x1003bae0,?sleep_ms@@YAXI@Z,sleep_ms,the Mac client's name; eqgame has it at 0x00562ff0
+0x1003c580,?uthread_wait_exit_code@@YAIPAUuthread_t@@PAI@Z,uthread_wait_exit_code,the Mac client's name; eqgame has it at 0x00563b00
+0x1003c5e0,?uthread_init@@YAXPAUuthread_t@@@Z,uthread_init,the Mac client's name; eqgame has it at 0x00563b60
+0x1003c5f0,?start_routine@@YGIPAX@Z,start_routine,the Mac client's name; eqgame has it at 0x00563b70
+0x1003c610,?uthread_create@@YAIPAUuthread_t@@P6AXPAX@Z1@Z,uthread_create,the Mac client's name; eqgame has it at 0x00563b90
+0x1003c660,?eventq_create@@YAIPAUeventq_t@@I@Z,eventq_create,the Mac client's name; eqgame has it at 0x00563be0
+0x1003c690,?ascending_timeout_data_cmp@@YAHPAX0@Z,ascending_timeout_data_cmp,the Mac client's name; eqgame has it at 0x00563c10
+0x1003c6d0,?eventq_get_event_timeout@@YAPAUtimeval@@PAUeventq_t@@PAU1@@Z,eventq_get_event_timeout,the Mac client's name; eqgame has it at 0x00563c50
+0x1003cab0,?disable_blocking@@YAIH@Z,disable_blocking,the Mac client's name; eqgame has it at 0x00564030
+0x1003cae0,?uevent_signal@@YAXPAUuevent_t@@@Z,uevent_signal,the Mac client's name; eqgame has it at 0x005641a0
+0x100147f0,?checkRegisterAccountInput@@YA_NXZ,checkRegisterAccountInput,"our name: as checkNewRoomInput: looks at what was typed"
+0x10015e30,?displayRegisterComputerScreen@@YAFXZ,displayRegisterComputerScreen,"our name: SCREEN_REGISTER_COMPUTER"
+0x1003ce30,?bitarray_clear@@YAXPAUbitarray_t@@@Z,bitarray_clear,the Mac client's name; eqgame has it at 0x00564560
+0x1003ce50,?bitarray_copy@@YAXPAUbitarray_t@@PAEII@Z,bitarray_copy,the Mac client's name; eqgame has it at 0x00564580
+0x1003cf10,?bitarray_setbit@@YAEPAUbitarray_t@@I@Z,bitarray_setbit,the Mac client's name; eqgame has it at 0x00564640
+0x1003cf50,?bitarray_clearbit@@YAEPAUbitarray_t@@I@Z,bitarray_clearbit,the Mac client's name; eqgame has it at 0x00564680
+0x1003cf90,?getbit@@YAEPAEI@Z,getbit,the Mac client's name; eqgame has it at 0x005646c0
+0x1003d120,?uint16_cmp@@YAHPAX0@Z,uint16_cmp,the Mac client's name; eqgame has it at 0x00564870
+0x1003d150,?uint8_cmp@@YAHPAX0@Z,uint8_cmp,the Mac client's name; eqgame has it at 0x005648a0
+0x10030de0,?processRegistrationMessages@@YAHXZ,processRegistrationMessages,"our name: the message loop of the account pages, called by 0x10014c20 and 0x10019ce0"
+0x1003ccf0,?bandwidth_init@@YAXPAUbandwidth_t@@@Z,bandwidth_init,the Mac client's name; eqgame has it at 0x00564420
+0x1003cd10,?bandwidth_enqueue_bytes@@YAXPAUbandwidth_t@@I@Z,bandwidth_enqueue_bytes,the Mac client's name; eqgame has it at 0x00564440
+0x1003cd90,?bandwidth_get_queue_size@@YAIPAUbandwidth_t@@@Z,bandwidth_get_queue_size,the Mac client's name; eqgame has it at 0x005644c0
+0x1003ce10,?bandwidth_get_time_empty@@YAIPAUbandwidth_t@@@Z,bandwidth_get_time_empty,the Mac client's name; eqgame has it at 0x00564540
+0x1003d170,?serial_rx_init@@YAXPAUserial_rx_t@@@Z,serial_rx_init,the Mac client's name; eqgame has it at 0x005648c0
+0x1003d190,?serial_rx_create@@YAIPAUserial_rx_t@@I@Z,serial_rx_create,the Mac client's name; eqgame has it at 0x005648e0
+0x1003d1d0,?serial_rx_fill@@YAXPAUserial_rx_t@@PAX@Z,serial_rx_fill,the Mac client's name; eqgame has it at 0x00564940
+0x1003d2a0,?serial_rx_read@@YAXPAUserial_rx_t@@PAXI@Z,serial_rx_read,the Mac client's name; eqgame has it at 0x00564a10
+0x1003d330,?serial_rx_peek@@YAXPAUserial_rx_t@@PAXI@Z,serial_rx_peek,the Mac client's name; eqgame has it at 0x00564aa0
+0x10030c30,?freeRegStrings@@YAXXZ,freeRegStrings,"our name: deletes regStrings"
+0x10030c50,?beginRegistration@@YA_NXZ,beginRegistration,"our name: SISAMSG_REGISTER: empties accountRegistration, loads s989reg.txt, reads the plans; no servers in it"
+0x10031110,?trimAndEncodeSpaces@@YAXPAD@Z,trimAndEncodeSpaces,"our name: inner spaces become one '+'"
+0x100311b0,?sendRegistration@@YA_NXZ,sendRegistration,"our name: SISAMSG_SEND_REGISTRATION"
+0x10031280,?sendBilling@@YA_NXZ,sendBilling,"our name: SISAMSG_SEND_BILLING"
+0x100312e0,?sendCouponBilling@@YA_NXZ,sendCouponBilling,"our name: SISAMSG_SEND_COUPON_BILLING"
+0x10039de0,?connection_linger_expired@@YAIPAUconnection_t@@@Z,connection_linger_expired,the Mac client's name; eqgame has it at 0x0055ec60
+0x100389e0,?tx_set_delayed_ack@@YAXPAUconnection_t@@@Z,tx_set_delayed_ack,the Mac client's name; eqgame has it at 0x00560700
+0x100392d0,?connection_create@@YAIPAUconnection_t@@@Z,connection_create,the Mac client's name; eqgame has it at 0x0055e160
+0x100392f0,?connection_destroy@@YAXPAUconnection_t@@@Z,connection_destroy,the Mac client's name; eqgame has it at 0x0055e180
+0x1003ab40,?rx_create@@YAIPAUconnection_t@@@Z ?tx_create@@YAIPAUconnection_t@@@Z,rx_create,the Mac client's name; eqgame has it at 0x00562130
+0x10036ef0,?rdp_connection_mark_for_delete@@YAXPAUrdp_t@@PAUconnection_t@@@Z,rdp_connection_mark_for_delete,the Mac client's name; eqgame has it at 0x0055de70
+0x100372f0,?tx_destroy@@YAXPAUconnection_t@@@Z,tx_destroy,the Mac client's name
+0x1003ab50,?rx_destroy@@YAXPAUconnection_t@@@Z,rx_destroy,the Mac client's name
+0x10038130,?connection_sendv@@YAIPAUconnection_t@@PAUiov_t@@III@Z,connection_sendv,the Mac client's name; eqgame has it at 0x0055fe60
+0x1003aca0,?rx_record_packet_arrival@@YAXPAUconnection_t@@@Z,rx_record_packet_arrival,the Mac client's name; eqgame has it at 0x005622d0
+0x1003b490,?rx_sort_into_sequence@@YAXPAUconnection_t@@PAUmsg_arrival_t@@@Z,rx_sort_into_sequence,the Mac client's name; eqgame has it at 0x00562ac0
+0x1003b4c0,?rx_get_next_in_sequence@@YAPAUmsg_arrival_t@@PAUconnection_t@@E@Z,rx_get_next_in_sequence,the Mac client's name; eqgame has it at 0x00562af0
+0x1003b520,?rx_in_sequence@@YAIPAUconnection_t@@PAUmsg_arrival_t@@@Z,rx_in_sequence,the Mac client's name; eqgame has it at 0x00562b50
+0x1003b610,?rx_load_fin_arrival@@YAPAUmsg_arrival_t@@PAUconnection_t@@@Z,rx_load_fin_arrival,the Mac client's name; eqgame has it at 0x00562c40
+0x1003b630,?rx_save_fin_arrival@@YAXPAUconnection_t@@PAUmsg_arrival_t@@@Z,rx_save_fin_arrival,the Mac client's name; eqgame has it at 0x00562c60
+0x1003bbc0,?serial_init@@YAXPAUserial_t@@@Z,serial_init,the Mac client's name; eqgame has it at 0x005630d0
+0x1003c4b0,?serial_set_time_next_recv@@YAXPAUserial_t@@I@Z,serial_set_time_next_recv,the Mac client's name; eqgame has it at 0x005639c0
+0x1003c4d0,?serial_get_time_next_recv@@YAIPAUserial_t@@@Z,serial_get_time_next_recv,the Mac client's name; eqgame has it at 0x005639e0
+0x1003c4f0,?serial_tx_ready@@YAIPAUserial_t@@@Z,serial_tx_ready,the Mac client's name; eqgame has it at 0x00563a00
+0x1003c520,?serial_get_time_empty@@YAIPAUserial_t@@@Z,serial_get_time_empty,the Mac client's name; eqgame has it at 0x00563a30
+0x100370a0,?rdp_serial_tx_ready@@YAIPAUrdp_t@@@Z,rdp_serial_tx_ready,the Mac client's name; eqgame has it at 0x0055e090
+0x100370c0,?rdp_serial_get_time_empty@@YAIPAUrdp_t@@@Z,rdp_serial_get_time_empty,the Mac client's name; eqgame has it at 0x0055e0b0
+0x1003cfb0,?txq_remove_msgid@@YAPAUmsg_outgoing_t@@PAUtxq_t@@G@Z,txq_remove_msgid,the Mac client's name; eqgame has it at 0x005646e0
+0x1003d0d0,?rxq_flush_all_messages@@YAIPAUrxq_t@@PAUconnection_t@@@Z,rxq_flush_all_messages,the Mac client's name; eqgame has it at 0x005641d0
+0x1003caf0,?timeout_init@@YAXPAUtimeout_t@@IG@Z,timeout_init,the Mac client's name; eqgame has it at 0x00564220
+0x10039260,?connection_init@@YAXPAUconnection_t@@PAUrdp_t@@PAUsockaddr@@I@Z,connection_init,the Mac client's name; eqgame has it at 0x0055e0f0
+0x10039bc0,?connection_event_process@@YAXPAUconnection_t@@IPAUtimeout_data@@@Z,connection_event_process,the Mac client's name; eqgame has it at 0x0055ea50
+0x100370e0,?tx_init@@YAXPAUconnection_t@@PAUrdp_t@@PAUsockaddr@@@Z,tx_init,the Mac client's name; eqgame has it at 0x0055edc0
+0x1003aa10,?rx_init@@YAXPAUconnection_t@@@Z,rx_init,the Mac client's name
+0x10038a10,?tx_tx@@YAXPAUconnection_t@@@Z,tx_tx,the Mac client's name; eqgame has it at 0x00560730
+0x10037ef0,?tx_send_alive@@YAIPAUconnection_t@@@Z,tx_send_alive,the Mac client's name
+0x10037fa0,?trace_send@@YAIPAUconnection_t@@@Z,trace_send,the Mac client's name; eqgame has it at 0x0055fcd0
+0x10039310,?connection_recalc_event_timeout@@YAXPAUconnection_t@@PAUtimeout_data@@@Z,connection_recalc_event_timeout,the Mac client's name
+0x1001b190,?updatePeopleList@@YAXXZ,updatePeopleList,"our name: the people"
+0x1003b910,?rdp_encode@@YAXPAXH@Z,rdp_encode,the Mac client's name; eqgame has it at 0x00562f40
+0x1003b960,?rdp_decode@@YAXPAXH@Z,rdp_decode,the Mac client's name; eqgame has it at 0x00562f90
+0x1003ac20,?rx_flush_input_buffers@@YAXPAUconnection_t@@@Z,rx_flush_input_buffers,the Mac client's name; eqgame has it at 0x00562250
+0x1003b7a0,?rdp_cypher@@YAXPAI0@Z,rdp_cypher,the Mac client's name
+0x1003b550,?rx_assemble@@YAPAUmsg_arrival_t@@PAUconnection_t@@PAUrdp_header_t@@PAD@Z,rx_assemble,the Mac client's name; eqgame has it at 0x00562b80
+0x1003d010,?msg_outgoing_init@@YAXPAUmsg_outgoing_t@@@Z,msg_outgoing_init,the Mac client's name; eqgame has it at 0x005647a0
+0x1003b1d0,?rx_validate_stream_arrival@@YAIPAUconnection_t@@PAUrdp_header_t@@@Z,rx_validate_stream_arrival,the Mac client's name; eqgame has it at 0x00562800
+0x1003ae80,?rx_validate_seqnum_arrival@@YAIPAUconnection_t@@G@Z,rx_validate_seqnum_arrival,the Mac client's name; eqgame has it at 0x005624b0
+0x10036b00,?format_sockaddr@@YAXPADPAUsockaddr@@@Z,format_sockaddr,the Mac client's name
+0x1003baf0,?discard_log_append@@YAXPADZZ,discard_log_append,the Mac client's name
+0x1003acb0,?rx_record_seqnum_arrival@@YAXPAUconnection_t@@PAUrdp_header_t@@@Z,rx_record_seqnum_arrival,the Mac client's name; eqgame has it at 0x005622e0
+0x1003af50,?rx_validate_msgid_arrival@@YAIPAUconnection_t@@PAUrdp_header_t@@@Z,rx_validate_msgid_arrival,the Mac client's name; eqgame has it at 0x00562580
+0x1003b050,?rx_validate_fragment_arrival@@YAIPAUconnection_t@@PAUrdp_header_t@@@Z,rx_validate_fragment_arrival,the Mac client's name; eqgame has it at 0x00562680
+0x1003b250,?rx_record_msgid_arrival@@YAIPAUconnection_t@@G@Z,rx_record_msgid_arrival,the Mac client's name; eqgame has it at 0x00562880
+0x1003b380,?rx_append_ack@@YAIPAUconnection_t@@PAG1@Z,rx_append_ack,the Mac client's name; eqgame has it at 0x005629b0
+0x1003d420,_des_string_to_key,des_string_to_key,libdes 3.23's name
+0x1003d530,_des_ncbc_encrypt,des_ncbc_encrypt,"libdes 3.23's name (ncbc_enc.c): it writes the IV back through the 5th argument, as des_ncbc_encrypt does and des_cbc_encrypt does not"
+0x1003d8e0,_des_set_odd_parity,des_set_odd_parity,libdes 3.23's name
+0x1003d900,_des_is_weak_key,des_is_weak_key,libdes 3.23's name
+0x1003d940,_des_set_key,des_set_key,libdes 3.23's name
+0x1003dbf0,_check_parity,check_parity,libdes 3.23's name
+0x1003dc20,_des_cbc_cksum,des_cbc_cksum,libdes 3.23's name
+0x1003ddc0,_des_encrypt,des_encrypt,libdes 3.23's name
+0x1003b660,?rdp_crc@@YAIIPBDI@Z,rdp_crc,the Mac client's name; eqgame has it at 0x00562c90
+0x1003cb60,?timeout_add_sample@@YAXPAUtimeout_t@@IG@Z,timeout_add_sample,the Mac client's name; eqgame has it at 0x00564290
+0x1003b9b0,?usend@@YAIHPAUiov_t@@IPBUsockaddr@@II@Z,usend,the Mac client's name; eqgame has it at 0x00564060
+0x10037e20,?tx_send_fin@@YAIPAUconnection_t@@@Z,tx_send_fin,the Mac client's name; eqgame has it at 0x0055fb50
+0x10038580,?tx_get_event_time@@YAXPAUconnection_t@@PAUtimeout_data@@@Z,tx_get_event_time,the Mac client's name; eqgame has it at 0x005602b0
+0x10038910,?tx_received_stopped@@YAXPAUconnection_t@@@Z,tx_received_stopped,the Mac client's name; eqgame has it at 0x00560630
+0x10037bc0,?tx_enqueue_outgoing@@YAXPAUconnection_t@@PAUmsg_outgoing_t@@@Z,tx_enqueue_outgoing,the Mac client's name; eqgame has it at 0x0055f8f0
+0x10026c40,?clearServerMessage@@YAXXZ,clearServerMessage,"our name: empties serverMessageLine"
+0x10026cc0,?showExpansionStatus@@YAXXZ,showExpansionStatus,"our name: KUNARK_ENABLED and the others, from accountExpansions"
+0x10026df0,?showServerMessage@@YAXPBG_N@Z,showServerMessage,"our name: text into serverMessageLine"
+0x10026e50,?findServerByAddress@@YAPAUServerInfo@@PBG@Z,findServerByAddress,"our name: compares ServerInfo.address"
+0x10026eb0,?updateServerLists@@YAXXZ,updateServerLists,the TAKP list's name
+0x10027110,?sortServersByName@@YAXXZ,sortServersByName,"our name: serverSort 0"
+0x10027250,?sortServersByPlayers@@YAXXZ,sortServersByPlayers,"our name: serverSort 1"
+0x100273a0,?sortServers@@YAXXZ,sortServers,"our name: one of the two by serverSort"
+0x100273d0,?saveLoadServerOptions@@YAX_N@Z,saveLoadServerOptions,the TAKP list's name
+0x100274b0,?getExpansionFlags@@YAHH@Z,getExpansionFlags,"our name: always called with accountExpansions"
+0x100274c0,?getExpansionColor@@YAHH@Z,getExpansionColor,"our name: the same"
+0x10027540,?getExpansionText@@YAPBGH@Z,getExpansionText,"our name: the same"
+0x100275b0,?getExpansionScreen@@YAHH@Z,getExpansionScreen,"our name: gives SCREEN_EXPANSION_KEY"
+0x100275c0,?getExpansionButtonText@@YAPBGH@Z,getExpansionButtonText,"our name: gives SISATEXT_CHANGERBUTTON, ""REGISTER EXPANSION"""
+0x100289a0,?processTransferServerList@@YAXPAX@Z,processTransferServerList,"our name: SISAMSG_LIST_TRANSFER_SERVERS"
+0x10028b50,?processGameServerList@@YAXPAX@Z,processGameServerList,"our name: SISAMSG_LIST_EQSERVERS"
+0x10028d50,?displayVoteScreen@@YA_NXZ,displayVoteScreen,"our name: voteText, SISAMSG_VOTE"
+0x10028fa0,?countExpansions@@YAHPAHH@Z,countExpansions,"our name: counts bits of accountExpansions; no servers in it"
+0x10028fe0,?createTwoExpansionButtons@@YAHPAPAUUIButton@@0PBG111@Z,createTwoExpansionButtons,"our name: called only by 0x10029170"
+0x10029040,?createThreeExpansionButtons@@YAHPAPAUUIButton@@00PBG11111@Z,createThreeExpansionButtons,"our name: the same"
+0x100290c0,?createFourExpansionButtons@@YAHPAPAUUIButton@@000PBG1111111@Z,createFourExpansionButtons,"our name: the same"
+0x10029170,?createExpansionUpgradeButtons@@YAFPAPAUUIButton@@00000H@Z,createExpansionUpgradeButtons,the TAKP list's name
+0x10029350,?displayExpansionChoiceScreen@@YAFXZ,displayExpansionChoiceScreen,"our name: SCREEN_EXPANSIONS"
+0x10029510,?displayKunarkUpgradeScreen@@YAFXZ,displayKunarkUpgradeScreen,"our name: SCREEN_KUNARK; a key, no news"
+0x10029ac0,?displayVeliousUpgradeScreen@@YAFXZ,displayVeliousUpgradeScreen,the TAKP list's name
+0x1002a010,?displayLuclinUpgradeScreen@@YAFXZ,displayLuclinUpgradeScreen,the TAKP list's name
+0x1002a5c0,?displayTrilogyUpgradeScreen@@YAFXZ,displayTrilogyUpgradeScreen,"our name: SCREEN_TRILOGY; as the other three"
+0x1002aaf0,?displayExpansionKeyScreen@@YAFXZ,displayExpansionKeyScreen,"our name: SCREEN_EXPANSION_KEY"
+0x1002b390,?showWaitScreen@@YAXPBG@Z,showWaitScreen,"our name: a text and PLEASE_WAIT on the start picture; for chat too"
+0x1002bb60,?isLanguageAvailable@@YA_NH@Z,isLanguageAvailable,"our name: returns whether the language's files are there; countAvailableLanguages counts with it"
+0x1002c470,?getLocalizedImageName@@YAPBGPBG@Z,getLocalizedImageName,"our name: a picture's name with the language in front"
+0x1002c550,?getLocalizedFileName@@YAPBDPBD@Z,getLocalizedFileName,"our name: the same for a file; no path in it"
+0x10030ad0,_$E1,$E1,"the compiler's start-up function for premiumInfo 0x10294168: its constructor, with {0, -1, true, false}; made by Registration_data.cpp"
+0x10030ac0,_$E2,$E2,the compiler's start-up function for premiumInfo 0x10294168: the start-up table's jump to 0x10030ad0; made by Registration_data.cpp
+0x10031b20,??0LocalizedText@@QAE@XZ,LocalizedText::LocalizedText,the class name is ours
+0x10032ff0,?reloadTexts@LocalizedText@@QAEXXZ,LocalizedText::reloadTexts,"our name: loads the texts anew after the language has changed; the constructor does it the first time"
+0x10033260,?convertTextBufferToWideStrings@LocalizedText@@QAEXXZ,LocalizedText::convertTextBufferToWideStrings,the TAKP list's name; the class name is ours
+0x100344e0,?decompressData@@YAHPBDGPAD@Z,decompressData,"our name: calls lzo1x_decompress"
+0x10028230,?displayCharacterTransferScreen@@YAFXZ,displayCharacterTransferScreen,"our name: SCREEN_CHARACTER_TRANSFER"
+0x100275d0,?displayServerSelectionScreen@@YAFXZ,displayServerSelectionScreen,the TAKP list's name
+0x1002bb10,_$E1,$E1,the compiler's start-up function for host 0x101eb1f0: its constructor; made by HostList_data.cpp
+0x1002bb30,_$E2,$E2,the compiler's start-up function for host 0x101eb1f0: its destructor; made by HostList_data.cpp
+0x1002bb20,_$E3,$E3,the compiler's start-up function for host 0x101eb1f0: registers 0x1002bb30 with atexit; made by HostList_data.cpp
+0x1002bb00,_$E4,$E4,"the compiler's start-up function for host 0x101eb1f0: the start-up table's entry, calls 0x1002bb10 and 0x1002bb20; made by HostList_data.cpp"
+0x1003e370,_sendto@24,sendto,"jmp [0x1004f2b0]; the DLL's import table has that slot as WSOCK32.dll ordinal 20 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 20 as _sendto@24"
+0x1003e376,_htonl@4,htonl,"jmp [0x1004f264]; the DLL's import table has that slot as WSOCK32.dll ordinal 8 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 8 as _htonl@4"
+0x1003e37c,_setsockopt@20,setsockopt,"jmp [0x1004f260]; the DLL's import table has that slot as WSOCK32.dll ordinal 21 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 21 as _setsockopt@20"
+0x1003e382,_getsockopt@20,getsockopt,"jmp [0x1004f25c]; the DLL's import table has that slot as WSOCK32.dll ordinal 7 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 7 as _getsockopt@20"
+0x1003e388,_ntohl@4,ntohl,"jmp [0x1004f2a4]; the DLL's import table has that slot as WSOCK32.dll ordinal 14 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 14 as _ntohl@4"
+0x1003e38e,_htons@4,htons,"jmp [0x1004f2ac]; the DLL's import table has that slot as WSOCK32.dll ordinal 9 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 9 as _htons@4"
+0x1003e394,_inet_ntoa@4,inet_ntoa,"jmp [0x1004f2a8]; the DLL's import table has that slot as WSOCK32.dll ordinal 11 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 11 as _inet_ntoa@4"
+0x1003e39a,_ntohs@4,ntohs,"jmp [0x1004f268]; the DLL's import table has that slot as WSOCK32.dll ordinal 15 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 15 as _ntohs@4"
+0x1003e3a0,_WSACleanup@0,WSACleanup,"jmp [0x1004f2a0]; the DLL's import table has that slot as WSOCK32.dll ordinal 116 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 116 as _WSACleanup@0"
+0x1003e3a6,_closesocket@4,closesocket,"jmp [0x1004f29c]; the DLL's import table has that slot as WSOCK32.dll ordinal 3 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 3 as _closesocket@4"
+0x1003e3ac,_recvfrom@24,recvfrom,"jmp [0x1004f298]; the DLL's import table has that slot as WSOCK32.dll ordinal 17 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 17 as _recvfrom@24"
+0x1003e3b2,___WSAFDIsSet@8,__WSAFDIsSet,"jmp [0x1004f294]; the DLL's import table has that slot as WSOCK32.dll ordinal 151 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 151 as ___WSAFDIsSet@8"
+0x1003e3b8,_select@20,select,"jmp [0x1004f290]; the DLL's import table has that slot as WSOCK32.dll ordinal 18 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 18 as _select@20"
+0x1003e3be,_getsockname@12,getsockname,"jmp [0x1004f28c]; the DLL's import table has that slot as WSOCK32.dll ordinal 6 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 6 as _getsockname@12"
+0x1003e3c4,_WSAGetLastError@0,WSAGetLastError,"jmp [0x1004f288]; the DLL's import table has that slot as WSOCK32.dll ordinal 111 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 111 as _WSAGetLastError@0"
+0x1003e3ca,_bind@12,bind,"jmp [0x1004f284]; the DLL's import table has that slot as WSOCK32.dll ordinal 2 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 2 as _bind@12"
+0x1003e3d0,_socket@12,socket,"jmp [0x1004f280]; the DLL's import table has that slot as WSOCK32.dll ordinal 23 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 23 as _socket@12"
+0x1003e3d6,_getprotobyname@4,getprotobyname,"jmp [0x1004f27c]; the DLL's import table has that slot as WSOCK32.dll ordinal 53 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 53 as _getprotobyname@4"
+0x1003e3dc,_WSAStartup@8,WSAStartup,"jmp [0x1004f278]; the DLL's import table has that slot as WSOCK32.dll ordinal 115 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 115 as _WSAStartup@8"
+0x1003e3e2,_gethostbyname@4,gethostbyname,"jmp [0x1004f274]; the DLL's import table has that slot as WSOCK32.dll ordinal 52 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 52 as _gethostbyname@4"
+0x1003e3e8,_inet_addr@4,inet_addr,"jmp [0x1004f270]; the DLL's import table has that slot as WSOCK32.dll ordinal 10 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 10 as _inet_addr@4"
+0x1003e3ee,_ioctlsocket@12,ioctlsocket,"jmp [0x1004f26c]; the DLL's import table has that slot as WSOCK32.dll ordinal 12 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 12 as _ioctlsocket@12"
+0x100117a0,?calculateCRC32@CRC32Generator@@QBEIIPBEI@Z,CRC32Generator::calculateCRC32,"eqgfx's name (its 0x10085760, the same code)"
+0x10011780,?generateCRC32@CRC32Generator@@QBEHPBEI@Z,CRC32Generator::generateCRC32,"eqgfx's name (its 0x10085740, the same code)"
+0x1000a0d0,??0FilePath@@QAE@PBD@Z,FilePath::FilePath,"the inline constructor of FilePath.h, written out; the same function as eqgame 0x004d5659"
+0x100120f0,??1PackFile@@QAE@XZ,PackFile::~PackFile,"eqgfx's finished name (its 0x10082d80, the same function)"
+0x10012100,?open@PackFile@@QAE_NUFilePath@@0@Z,PackFile::open,"eqgfx's finished name (its 0x10082d90, the same function)"
+0x10012400,?read@PackFile@@QAEHPADI@Z,PackFile::read,"the Mac client's name; eqgfx's finished name (its 0x100830d0, the same function)"
+0x100123a0,?close@PackFile@@QAEXXZ,PackFile::close,"the Mac client's name; eqgfx's finished name (its 0x10083060, the same function)"
+0x1002f6f0,?measureCpuMhz@@YAHXZ,measureCpuMhz,the TAKP list's name
+0x1002f750,?initializeCpuInfo@@YAXXZ,initializeCpuInfo,"our name: written as the other names with Cpu"
+0x1002f7e0,?getCpuSpeedChoice@@YAHXZ,getCpuSpeedChoice,"our name: line of the registration form menu"
+0x1002f880,?wincpuid@@YAGXZ,wincpuid,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002fb80,?countGraphicsCard@@YGHPAU_GUID@@PAD1PAX@Z,countGraphicsCard,our name
+0x1002fba0,?packGraphicsCard@@YGHPAU_GUID@@PAD1PAX@Z,packGraphicsCard,"our name: DirectDraw callback"
+0x1002fc00,?packGraphicsCards@@YAXXZ,packGraphicsCards,"our name: number of graphics cards and each of them"
+0x1002fc40,?getTotalPhysicalMemory@@YAIXZ,getTotalPhysicalMemory,the TAKP list's name
+0x1002fc60,?getMemoryChoice@@YAFXZ,getMemoryChoice,"our name: line of the registration form menu"
+0x1002fcc0,?loadHardwareInfoFromIni@@YAXPAUHardwareInfo@@@Z,loadHardwareInfoFromIni,the TAKP list's name
+0x1002fff0,?collectAndSendSystemInfo@@YAXPAXH@Z,collectAndSendSystemInfo,the TAKP list's name
+0x100332e0,?wincpuspeed@@YA?AUFREQ_INFO@@H@Z,wincpuspeed,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002f8e0,?wincpufeatures@@YAIXZ,wincpufeatures,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100373b0,?tx_handle_ack@@YAXPAUconnection_t@@G@Z,tx_handle_ack,the Mac client's name; eqgame has it at 0x0055f0e0
+0x10037550,?tx_validate_ack_arrival@@YAIPAUconnection_t@@PAUrdp_header_t@@PAI@Z,tx_validate_ack_arrival,the Mac client's name; eqgame has it at 0x0055f280
+0x1002e330,?processChatNetworkMessages@@YAHXZ,processChatNetworkMessages,the TAKP list's name
+0x10038e50,?tx_send_packet@@YAIPAUconnection_t@@PADIG@Z,tx_send_packet,the Mac client's name; eqgame has it at 0x00560b70
+0x1003c220,?serial_send@@YAIPAUserial_t@@PAUiov_t@@IPAUsockaddr_com@@@Z,serial_send,the Mac client's name
+0x10038690,?tx_abort_connection@@YAXPAUconnection_t@@I@Z,tx_abort_connection,the Mac client's name; eqgame has it at 0x005603b0
+0x1003c740,?net_strerror@@YAPADI@Z,net_strerror,the Mac client's name
+0x10034cd0,?rdp_unlock@@YAXPAUconnection_t@@@Z,rdp_unlock,the Mac client's name; eqgame has it at 0x0055bb30
+0x100390a0,?trace_start@@YAIPAUconnection_t@@@Z,trace_start,the Mac client's name; eqgame has it at 0x00560dd0
+0x1002f580,?checkCpuidSupport@@YAHXZ,checkCpuidSupport,"our name: written as the other names with Cpu"
+0x1002f5a0,?identifyCpuMaker@@YAHXZ,identifyCpuMaker,"our name: returns a CPUMAKER_ word and fills cpuMaker; the maker's name as text comes from getCpuVendorString"
+0x1002f610,?readIntelFeatures@@YAXXZ,readIntelFeatures,"our name: eqgfx_dx8.dll's readIntelFeatures"
+0x1002f670,?readAMDFeatures@@YAXXZ,readAMDFeatures,"our name: eqgfx_dx8.dll's readAMDFeatures"
+0x1002f6d0,?getCpuCycleCount@@YAIXZ,getCpuCycleCount,the TAKP list's name
+0x1002f850,?wincpuidsupport@@YAGXZ,wincpuidsupport,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002f990,?check_clone@@YAGXZ,check_clone,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002f9d0,?check_8086@@YAGXZ,check_8086,"our name: Intel's CPU sample code, by a web search's summary of cpuid.c (fermimn.edu.it; page not read): called in this order"
+0x1002fa20,?check_80286@@YAGXZ,check_80286,"our name: Intel's CPU sample code, by a web search's summary of cpuid.c (fermimn.edu.it; page not read): called in this order"
+0x1002fa70,?check_80386@@YAGXZ,check_80386,"our name: Intel's CPU sample code, by a web search's summary of cpuid.c (fermimn.edu.it; page not read): called in this order"
+0x1002fac0,?check_IDProc@@YAGXZ,check_IDProc,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002ff20,?getCpuVendorString@@YA_NPAD@Z,getCpuVendorString,the TAKP list's name
+0x100333e0,?GetBSFCpuSpeed@@YA?AUFREQ_INFO@@I@Z,GetBSFCpuSpeed,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100334c0,?GetRDTSCCpuSpeed@@YA?AUFREQ_INFO@@XZ,GetRDTSCCpuSpeed,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100336f0,?GetCmosTick@@YAHXZ,GetCmosTick,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x10033710,?cpuTimeStamp@@YAXPAI0@Z,cpuTimeStamp,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100338a0,?diffTime64@@YAIIIIIPAI0@Z,diffTime64,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1003bc10,?serial_create@@YAIPAUserial_t@@G@Z,serial_create,the Mac client's name
+0x1003bd40,?serial_destroy@@YAXPAUserial_t@@@Z,serial_destroy,the Mac client's name
+0x1003be30,?serial_recv_from@@YAHPAUserial_t@@PADIPAUsockaddr_com@@@Z,serial_recv_from,the Mac client's name
+0x1003c130,?serial_tx_write@@YAIPAUserial_t@@PAUserial_tx_buf_t@@@Z,serial_tx_write,the Mac client's name
+0x1000a9d0,??1ShareBase@@UAE@XZ,ShareBase::~ShareBase,eqgfx's class; the compiler writes this destructor out in the file of 0x1000a960
+0x10034bc0,?rdp_resort@@YAXPAUconnection_t@@I@Z,rdp_resort,the Mac client's name; eqgame has it at 0x0055ba20
+0x10034d30,?rdp_enqueue_arrival@@YAXPAUrdp_t@@PAUmsg_arrival_t@@@Z,rdp_enqueue_arrival,the Mac client's name
+0x10034db0,?rdp_handle_complete_arrival@@YAXPAUrdp_t@@PAUconnection_t@@PAUmsg_arrival_t@@@Z,rdp_handle_complete_arrival,the Mac client's name; eqgame has it at 0x0055bb90
+0x10037890,?tx_record_ack_arrival@@YAXPAUconnection_t@@PAUrdp_header_t@@@Z,tx_record_ack_arrival,the Mac client's name; eqgame has it at 0x0055f580
+0x100141a0,?displayAccountMenu@@YAFXZ,displayAccountMenu,"our name: SCREEN_ACCOUNT: NEW ACCOUNT, CHANGE ACCOUNT, END BILLING, EXIT"
+0x100394a0,?connection_parse_and_validate_arrival@@YAIPAUconnection_t@@PAGGPAUrdp_header_t@@@Z,connection_parse_and_validate_arrival,the Mac client's name; eqgame has it at 0x0055e330
+0x10039740,?connection_record_arrival@@YAXPAUconnection_t@@PAUrdp_header_t@@PAI@Z,connection_record_arrival,the Mac client's name; eqgame has it at 0x0055e5d0
+0x10036bb0,?rdp_connection_create_internal@@YAIPAUrdp_t@@PAPAUconnection_t@@PAUsockaddr@@I@Z,rdp_connection_create_internal,the Mac client's name; eqgame has it at 0x0055dbd0
+0x100234a0,_$E4,$E4,the compiler's start-up function for keyboard 0x1007fe58: calls the next two that belong to it; made by DllMain_data.cpp
+0x100234b0,_$E1,$E1,the compiler's start-up function for keyboard 0x1007fe58: its constructor; made by DllMain_data.cpp
+0x100234c0,_$E3,$E3,the compiler's start-up function for keyboard 0x1007fe58: registers its destructor with atexit; made by DllMain_data.cpp
+0x100234d0,_$E2,$E2,the compiler's start-up function for keyboard 0x1007fe58: its destructor; made by DllMain_data.cpp
+0x100234e0,_$E9,$E9,the compiler's start-up function for eqText 0x1007ff60: calls the next two that belong to it; made by DllMain_data.cpp
+0x100234f0,_$E6,$E6,the compiler's start-up function for eqText 0x1007ff60: its constructor; made by DllMain_data.cpp
+0x10023500,_$E8,$E8,the compiler's start-up function for eqText 0x1007ff60: registers its destructor with atexit; made by DllMain_data.cpp
+0x10023510,_$E7,$E7,"the compiler's start-up function for eqText 0x1007ff60: its destructor, which does nothing; made by DllMain_data.cpp"
+0x10023520,_$E14,$E14,the compiler's start-up function for pcDelay 0x101805a0: calls the next two that belong to it; made by DllMain_data.cpp
+0x10023530,_$E11,$E11,the compiler's start-up function for pcDelay 0x101805a0: its constructor; made by DllMain_data.cpp
+0x10023540,_$E13,$E13,the compiler's start-up function for pcDelay 0x101805a0: registers its destructor with atexit; made by DllMain_data.cpp
+0x10023550,_$E12,$E12,the compiler's start-up function for pcDelay 0x101805a0: its destructor; made by DllMain_data.cpp
+0x10013590,??0?$SharedArray@D@@QAE@ABV0@@Z,SharedArray<char>::SharedArray,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x100135b0,??0?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@QAE@PAV?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@Z,"Share<std::map<unsigned long,_PackFileKey> >::Share","eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013600,??_GSharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@UAEPAXI@Z,"Share<std::map<unsigned long,_PackFileKey> >::SharedT::`scalar deleting destructor'",made by the compiler with the destructor 0x10013620
+0x10013620,??1SharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@UAE@XZ,"Share<std::map<unsigned long,_PackFileKey> >::SharedT::~SharedT","eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013c80,??4?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@QAEAAV0@V0@@Z,"Share<std::map<unsigned long,_PackFileKey> >::operator=","eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013d20,??C?$Share@U_PackFSData@@@@QBEPAU_PackFSData@@XZ,Share<_PackFSData>::operator->,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013d30,??4?$Share@U_PackFSData@@@@QAEAAV0@V0@@Z,Share<_PackFSData>::operator=,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013e40,??0SharedT@?$Share@U_PackFSData@@@@QAE@PAU_PackFSData@@@Z,Share<_PackFSData>::SharedT::SharedT,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013e60,??_GSharedT@?$Share@U_PackFSData@@@@UAEPAXI@Z,Share<_PackFSData>::SharedT::`scalar deleting destructor',made by the compiler with the destructor 0x10013e80
+0x10013e80,??1SharedT@?$Share@U_PackFSData@@@@UAE@XZ,Share<_PackFSData>::SharedT::~SharedT,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013f70,??0SharedT@?$SharedArray@U_PackFileKey@@@@QAE@PAU_PackFileKey@@H@Z,SharedArray<_PackFileKey>::SharedT::SharedT,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013f90,??_GSharedT@?$SharedArray@U_PackFileKey@@@@UAEPAXI@Z,SharedArray<_PackFileKey>::SharedT::`scalar deleting destructor',made by the compiler with the destructor 0x10013fb0
+0x10013fb0,??1SharedT@?$SharedArray@U_PackFileKey@@@@UAE@XZ,SharedArray<_PackFileKey>::SharedT::~SharedT,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x100117e0,_$E2,$E2,"the start-up table's entry for _fourCC (the PFS mark), calls 0x100117f0; made by PackFS_data.cpp"
+0x100117f0,_$E1,$E1,_fourCC's value; made by PackFS_data.cpp
+0x10011810,_$E4,$E4,_pfsList's constructor (Share<_PackFSData>); made by PackFS_data.cpp
+0x10011860,_$E14,$E14,"the start-up table's entry for _pfsMap, calls 0x10011870 and 0x10011890; made by PackFS_data.cpp"
+0x10011870,_$E11,$E11,"_pfsMap's constructor (std::map<unsigned long, Share<_PackFSData> >); made by PackFS_data.cpp"
+0x10011890,_$E13,$E13,registers 0x100118a0 with atexit; made by PackFS_data.cpp
+0x100118a0,_$E12,$E12,_pfsMap's destructor wrapper; made by PackFS_data.cpp
+0x100124d0,??0?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@std@@QAE@ABU?$less@K@1@ABV?$allocator@V?$Share@U_PackFSData@@@@@1@@Z,"std::map<unsigned long,Share<_PackFSData> >::map",VC6 <map> with src\include\xtree; made by PackFS_data.cpp
+0x100118b0,??1?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@std@@QAE@XZ,"std::map<unsigned long,Share<_PackFSData> >::~map",VC6 <map> with src\include\xtree; made by PackFS_data.cpp
+0x10012880,?erase@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@QAE?AViterator@12@V312@@Z,std::_Tree<...Share<_PackFSData>...>::erase,"erase(iterator), its lock span as the DLL's (src\include\xtree); made by PackFS_data.cpp"
+0x10012e70,?_Erase@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@IAEXPAU_Node@12@@Z,std::_Tree<...Share<_PackFSData>...>::_Erase,src\include\xtree; made by PackFS_data.cpp
+0x10013e20,??_G?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@QAEPAXI@Z,"std::pair<const unsigned long,Share<_PackFSData> >::`scalar deleting destructor'",made by the compiler with the destructor 0x10011ea0
+0x10011ea0,??1?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@QAE@XZ,"std::pair<const unsigned long,Share<_PackFSData> >::~pair",VC6's <utility>; made by PackFS_data.cpp
+0x10012080,?_updateTag@SharedString@@QAEXXZ,SharedString::_updateTag,"the PPC client's name; eqgfx's finished name (its 0x10082d10, the same function)"
+0x100120b0,??0SharedString@@QAE@XZ,SharedString::SharedString,"eqgfx's class (its 0x10082d40): the constructor from a path, with no path"
+0x10039950,?connection_handle_icmp@@YAXPAUconnection_t@@EEEEPAUsockaddr_in@@@Z,connection_handle_icmp,the Mac client's name; eqgame has it at 0x0055e7e0
+0x10035030,?rdp_handle_connection_recv@@YAXPAUrdp_t@@PAUconnection_t@@PADH@Z,rdp_handle_connection_recv,"our name: the second half of rdp_handle_data_recv, for a packet whose connection is known"
+0x10035280,?rdp_handle_data_recv@@YAIPAUrdp_t@@PADHPAUsockaddr@@@Z,rdp_handle_data_recv,the Mac client's name; eqgame has it at 0x0055be40
+0x100123e0,??1_PackFileData@@QAE@XZ,_PackFileData::~_PackFileData,made by the compiler in the file of 0x100123a0
+0x100119b0,?readBlock@_PackFileData@@UAEIXZ,_PackFileData::readBlock,eqgfx's name (its 0x100824f0); slot 0 of the class table 0x100514c0
+0x10036440,?rdp_init@@YAXPAUrdp_t@@@Z,rdp_init,the Mac client's name; eqgame has it at 0x0055d480
+0x10035bc0,?rdp_destroy_internal@@YAXPAUrdp_t@@@Z,rdp_destroy_internal,the Mac client's name; eqgame has it at 0x0055ca10
+0x10035d30,?rdp_io_thread@@YAXPAX@Z,rdp_io_thread,the Mac client's name; eqgame has it at 0x0055cb80
+0x10011ec0,?removeFileSystem@PackFS@@QAEXUFilePath@@@Z,PackFS::removeFileSystem,eqgfx's name (its 0x10082b50)
+0x10011a60,??0PackFS@@QAE@XZ,PackFS::PackFS,"eqgfx's name (its 0x100825a0, the same function)"
+0x10011a90,?addFileSystem@PackFS@@QAEDUFilePath@@@Z,PackFS::addFileSystem,eqgfx's name (its 0x100825d0)
+0x100357c0,?rdp_handle_icmp_recv@@YAXPAUrdp_t@@PADHPAUsockaddr_in@@@Z,rdp_handle_icmp_recv,the Mac client's name
+0x10012590,??0?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@QAE@ABU?$less@K@1@ABV?$allocator@U_PackFileKey@@@1@@Z,"std::map<unsigned long,_PackFileKey>::map",VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10012640,?insert@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@QAE?AU?$pair@Viterator@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@_N@2@ABU?$pair@$$CBKV?$Share@U_PackFSData@@@@@2@@Z,std::_Tree<...Share<_PackFSData>...>::insert,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10012ca0,?find@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@std@@QAE?AViterator@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@2@ABK@Z ?find@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@QAE?AViterator@12@ABK@Z,std::_Tree<...Share<_PackFSData>...>::find,"VC6 <map> with src\include\xtree; made by PackFS_maps.cpp; std::map's find has the same code, and the linker keeps _Tree's"
+0x10012d10,?insert@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@QAE?AU?$pair@Viterator@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@_N@2@ABU?$pair@$$CBKU_PackFileKey@@@2@@Z,"std::map<unsigned long,_PackFileKey>::insert","VC6 <map> with src\include\xtree, its _Tree::insert expanded in it; made by PackFS_maps.cpp"
+0x10012e00,?find@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@QAE?AViterator@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@2@ABK@Z ?find@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@QAE?AViterator@12@ABK@Z,std::_Tree<..._PackFileKey...>::find,"VC6 <map> with src\include\xtree; made by PackFS_maps.cpp; std::map's find has the same code, and the linker keeps _Tree's"
+0x10012ec0,?_Insert@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@IAE?AViterator@12@PAU_Node@12@0ABU?$pair@$$CBKV?$Share@U_PackFSData@@@@@2@@Z,std::_Tree<...Share<_PackFSData>...>::_Insert,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013130,?_Lrotate@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@IAEXPAU_Node@12@@Z,std::_Tree<...Share<_PackFSData>...>::_Lrotate,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013190,?_Rrotate@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@IAEXPAU_Node@12@@Z,std::_Tree<...Share<_PackFSData>...>::_Rrotate,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x100131f0,?_Buynode@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@IAEPAU_Node@12@PAU312@W4_Redbl@12@@Z,std::_Tree<...Share<_PackFSData>...>::_Buynode,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013210,?_Dec@const_iterator@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@QAEXXZ,std::_Tree<...Share<_PackFSData>...>::const_iterator::_Dec,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013270,?_Insert@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@IAE?AViterator@12@PAU_Node@12@0ABU?$pair@$$CBKU_PackFileKey@@@2@@Z,std::_Tree<..._PackFileKey...>::_Insert,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x100134e0,?_Inc@const_iterator@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@QAEXXZ,std::_Tree<...Share<_PackFSData>...>::const_iterator::_Inc,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013530,?_Dec@const_iterator@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@QAEXXZ,std::_Tree<..._PackFileKey...>::const_iterator::_Dec,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013780,?begin@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@QAE?AViterator@12@XZ,std::_Tree<..._PackFileKey...>::begin,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013790,?erase@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@QAE?AViterator@12@V312@@Z,std::_Tree<..._PackFileKey...>::erase,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013b90,?_Inc@const_iterator@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@QAEXXZ,std::_Tree<..._PackFileKey...>::const_iterator::_Inc,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013be0,?_Erase@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@IAEXPAU_Node@12@@Z,std::_Tree<..._PackFileKey...>::_Erase,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013dd0,?_Construct@std@@YAXPAU?$pair@$$CBKV?$Share@U_PackFSData@@@@@1@ABU21@@Z,std::_Construct (map A's pair),"VC6's <xmemory>, with map A's pair (src\include\xtree); made by PackFS_maps.cpp"
+0x10013df0,?_Construct@std@@YAXPAU?$pair@$$CBKU_PackFileKey@@@1@ABU21@@Z,std::_Construct (map B's pair),"VC6's <xmemory>, with map B's pair (src\include\xtree); made by PackFS_maps.cpp"
+0x10012580,??Diterator@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@QBEAAU?$pair@$$CBKV?$Share@U_PackFSData@@@@@2@XZ,std::_Tree<...Share<_PackFSData>...>::iterator::operator*,VC6 <xtree> (src\include\xtree); map B's is the same code; PackFile::open 0x10012100 calls it; made by PackFS_iterators.cpp
+0x10013c20,??Eiterator@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@QAE?AV012@H@Z,std::_Tree<..._PackFileKey...>::iterator::operator++(int),"VC6 <xtree> (src\include\xtree), _Inc expanded in it; made by PackFS_iterators.cpp"
+0x1003d3a0,_SetEcryptionKey,SetEcryptionKey,"the Mac client's name (0x3c8d70), spelled like that"
+0x1003d3c0,_encryptData,encryptData,"C function in libdes (VC5), in the file of 0x1003d3a0"
+0x10011800,_$E7,$E7,"the start-up table's entry for _pfsList (static), calls 0x10011810 and 0x10011820; made by PackFS_data.cpp"
+0x10011820,_$E6,$E6,registers _pfsList's destructor 0x10011830 with atexit; made by PackFS_data.cpp
+0x10011830,_$E5,$E5,_pfsList's destructor (static Share<_PackFSData>); made by PackFS_data.cpp
+0x1004d298,__wcsicmp _wcsicmp,__wcsicmp,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid"
+0x1004d377,__wcsnicmp _wcsnicmp,__wcsnicmp,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid"
+0x1004d46f,__wcslwr _wcslwr,__wcslwr,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid"
+0x1004b140,__strcmpi _strcmpi,__strcmpi,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid"
+0x1004120b,__itoa _itoa,__itoa,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid"
+0x10001530,?button_create@@YAPAUUIButton@@PAUUISurface@@HHHPBG11@Z,button_create,"the DLL's own error text ""Tried to button_create to a NULL surface!"""
+0x10001650,?button_create_area@@YAPAUUIButton@@PAUUISurface@@HHHH@Z,button_create_area,"our name: a button without pictures, only an area to click; it shows button_create's error text"
+0x100016d0,?button_destroy@@YAXPAUUIButton@@@Z,button_destroy,"the DLL's own error text ""button_destroy: null button!"""
+0x10001790,?button_text@@YAXPAUUIButton@@HPBGHH@Z,button_text,"the DLL's own error text ""button_text: GetTextExtentPoint32 failed! code = %x"""
+0x100018d0,?checkbox_create@@YAPAUUICheckbox@@PAUUISurface@@HHPBG1HH1HH@Z,checkbox_create,"the DLL's own error text ""Tried to checkbox_create to a NULL surface!"""
+0x100019c0,?checkbox_destroy@@YAXPAUUICheckbox@@@Z,checkbox_destroy,"the DLL's own error text ""checkbox_destroy: null checkbox!"""
+0x10005520,?gfx_init@@YAPAUUISurface@@XZ,gfx_init,"the DLL's own error text ""gfx_init: Failed to create Attached surface!"""
+0x10008190,?rollout_create@@YAPAUUIRollout@@PAUUISurface@@HHHPBGPAVRegisterEntry@@_N3@Z,rollout_create,"the DLL's own error text ""Tried to rollout_create to a NULL surface!"""
+0x100082f0,?rollout_destroy@@YAXPAUUIRollout@@@Z,rollout_destroy,"the DLL's own error text ""rollout_destroy: null rollout!"""
+0x10008d50,?surface_fillcolor@@YA_NPAUUISurface@@K@Z,surface_fillcolor,"the DLL's own error text ""surface_fillcolor: Blit failed!"""
+0x10008de0,?surface_blit@@YA_NPAUUISurface@@HH0HHHHH@Z,surface_blit,"the DLL's own error text ""surface_blit: Blit failed code %x!"""
+0x10008ea0,?surface_lock@@YA_NPAUUISurface@@@Z,surface_lock,"the DLL's own error text ""surface_lock: Blit failed!"""
+0x10008f40,?surface_create@@YAPAUUISurface@@HHH@Z,surface_create,"the DLL's own error text ""surface_create: failed"""
+0x10009080,?surface_load@@YAPAUUISurface@@PBGH@Z,surface_load,"the DLL's own error text ""surface_load: BMP (%s) is not 24 bit!"""
+0x10006570,?frontend_wndproc@@YGJPAUHWND__@@IIJ@Z,frontend_wndproc,"our name: the window procedure that new_dll_main 0x10025300 gives frontendWindow with SetWindowLongA; made like EverQuest_wndproc, the one of eqgame.exe. No text of the DLL names it"
+0x10001000,?banner_open@@YA_NPBG@Z,banner_open,our name: gets the banner's pictures and draws them
+0x10001150,?banner_close@@YAXXZ,banner_close,our name: puts back the screen and releases the pictures
+0x100011e0,?banner_read@@YAXPAX@Z,banner_read,our name: reads the texts from the server's message
+0x10001240,?banner_start_text@@YAXXZ,banner_start_text,our name: puts the text at its right end and starts it
+0x100012d0,?banner_show@@YAXPBG@Z,banner_show,"our name: opens and starts the banner, or closes it without a text"
+0x10001300,?banner_update@@YAXXZ,banner_update,our name: moves the text by one pixel; called in every round of a screen's loop
+0x100014f0,?button_create_standard@@YAPAUUIButton@@PAUUISurface@@HHHH@Z,button_create_standard,our name: calls button_create with one of the sets in standardButtons
+0x10001a40,?checkbox_set_other@@YAXPAUUICheckbox@@00@Z,checkbox_set_other,our name: after a click on one of two checkboxes it sets the other
+0x10001ab0,?checkbox_select@@YAFPAUUICheckbox@@PAPAU1@F1@Z,checkbox_select,our name: turns one checkbox of a group on and the others off
+0x10001c00,?dialog_push@@YAXXZ,dialog_push,"our name: the DLL's error text here is ""Exceeded Dialog Stack!"""
+0x10001ce0,?dialog_pop@@YAXXZ,dialog_pop,our name: takes back what dialog_push kept
+0x10002390,?showVoteDialog@@YAHPAUUISurface@@PBGH@Z,showVoteDialog,our name: both callers show voteText with it and send the answer as SISAMSG_VOTE
+0x10002940,?showRoomPasswordField@@YAXXZ,showRoomPasswordField,our name: the field roomPasswordField of the dialog for a new chat room
+0x100029e0,?hideRoomPasswordField@@YAXXZ,hideRoomPasswordField,our name: takes that field away
+0x10002a40,?checkNewRoomInput@@YA_NXZ,checkNewRoomInput,our name: reads roomNameField and roomPasswordField; shows SISATEXT_NO_ROOM_NAME or SISATEXT_NO_PASSWORD. Nothing about signing in
+0x10002b00,?requestNewRoom@@YAX_N@Z,requestNewRoom,our name: sets newRoomKind and sends name and password with 0x1002ee80
+0x10002b40,?showNewRoomDialog@@YAXPAUUISurface@@PBG_N@Z,showNewRoomDialog,"our name: cretchat.bmp, SISATEXT_CREATEBUTTON, the names of a channel or guild"
+0x10002f40,?showRoomPasswordDialog@@YAXXZ,showRoomPasswordDialog,"our name: entrroom.bmp, asks for the password of passwordRoomName"
+0x100031f0,?showTextDialog@@YA_NPBGH@Z,showTextDialog,our name: a text and an OK button; it confirms nothing
+0x10003210,?showChangePasswordDialog@@YA_NPAG@Z,showChangePasswordDialog,"our name: chpass.bmp; it only asks, 0x10019990 sends the new password"
+0x100036e0,?showWaitDialog@@YAXPBG@Z,showWaitDialog,our name: every text it gets says that the server is being waited for
+0x10003770,?closeWaitDialog@@YAXXZ,closeWaitDialog,our name: takes away what showWaitDialog put up
+0x10003790,?showEndBillingDialog@@YA_NXZ,showEndBillingDialog,"our name: cancel.bmp, SISATEXT_CANCELACCOUNT_PROMPT; the password is only its last step"
+0x10003a60,?showPollDialog@@YA_NPAX@Z,showPollDialog,"our name: txpoll.bmp, POLL_SUBMIT, POLL_SKIP"
+0x10004400,?getMacroFileName@@YAPBDPBD@Z,getMacroFileName,our name: gm_macros.txt or gm_reserved_macros.txt
+0x100044f0,?showMacroDialog@@YAHPBDPAGH@Z,showMacroDialog,our name: as the other dialogs
+0x10004a20,?showMacroListDialog@@YAXPAG0@Z,showMacroListDialog,our name: as the other dialogs
+0x10004dd0,?showDriverWarningDialog@@YAXXZ,showDriverWarningDialog,our name: as the other dialogs
+0x10005080,?GetDXVersion@@YAKXZ,GetDXVersion,"our name: the name in Microsoft's DirectX SDK sample GetDXVer.cpp, whose code and debug texts this is"
+0x100054c0,?gfx_start@@YAPAUUISurface@@PAXPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z,gfx_start,our name: keeps DllMain's window and DirectDraw objects and calls gfx_init
+0x10005900,?gfx_end@@YAXXZ,gfx_end,"our name: deletes the fonts and frees all surfaces, the counterpart of gfx_start"
+0x10005a10,?event_clear@@YAXH@Z,event_clear,our name: forgets the focus and the waiting events; it frees nothing
+0x10005a40,?gfx_update@@YAXXZ,gfx_update,"our name: caret, mouse cursor and Flip"
+0x10005c10,?event_get@@YAPAUUIEvent@@XZ,event_get,our name: gives the next waiting event
+0x10006530,?event_post@@YAXHPAXHH@Z,event_post,our name: puts an event into waitingEvents
+0x10006eb0,?scrollbar_repeat@@YAXXZ,scrollbar_repeat,our name: moves the pressed scrollbar on while its button is held
+0x10006f70,?element_destroy_all@@YAXPAUUISurface@@@Z,element_destroy_all,our name: destroys every element of a surface
+0x10006fa0,?element_destroy@@YAXPAX@Z,element_destroy,our name: destroys one element of any kind
+0x10007020,?element_draw@@YAXPAX@Z,element_draw,our name: draws one element of any kind
+0x10007850,?title_text@@YAXPAUUISurface@@PBGHH@Z,title_text,"our name: its error text is ""title text: failed to open (%s)""; in the other texts the word before the colon is the function's name. Here it has a space, so this is less certain"
+0x100078c0,?intro_key_pressed@@YA_NXZ,intro_key_pressed,"our name: whether a key was pressed; for the intro video only, without the waiting events"
+0x100079d0,?listbox_create@@YAPAUUIScrollableList@@PAUUISurface@@HHHHHH@Z,listbox_create,our name
+0x10007ac0,?listbox_destroy@@YAXPAUUIScrollableList@@@Z,listbox_destroy,our name
+0x10007b90,?listbox_draw@@YAXPAUUIScrollableList@@@Z,listbox_draw,our name
+0x10007e50,?listbox_add_row@@YAPAUUIListItem@@PAUUIScrollableList@@HPBGHH@Z,listbox_add_row,"our name: a row, with its first column"
+0x10007eb0,?listbox_add_column@@YAPAUUIListItem@@PAUUIScrollableList@@PAU1@HPBGH@Z,listbox_add_column,our name: one more column of a row
+0x10007f10,?listbox_get_row@@YAPAUUIListItem@@PAUUIScrollableList@@H@Z,listbox_get_row,our name
+0x10007f40,?listbox_clear@@YAXPAUUIScrollableList@@@Z,listbox_clear,our name
+0x10007f70,?listbox_remove_row@@YAXPAUUIScrollableList@@PAUUIListItem@@@Z,listbox_remove_row,our name
+0x10007fd0,?listbox_get_selected_row@@YAPAUUIListItem@@PAUUIScrollableList@@@Z,listbox_get_selected_row,our name: the row itself
+0x10008000,?listbox_get_selected_index@@YAHPAUUIScrollableList@@@Z,listbox_get_selected_index,"our name: its number, -1 for none; listbox_get_selected_row gives the row"
+0x10008030,?listbox_scroll_to@@YAXPAUUIScrollableList@@H@Z,listbox_scroll_to,our name
+0x10008060,?listbox_scroll_to_end@@YAXPAUUIScrollableList@@@Z,listbox_scroll_to_end,our name
+0x10008080,?rollout_create_from_text@@YAPAUUIRollout@@PAUUISurface@@HHHPBGH1_N@Z,rollout_create_from_text,"our name: calls rollout_create with the items of one text, between ~"
+0x10008370,?rollout_get_text@@YAPAGPAUUIRollout@@H@Z,rollout_get_text,"our name: what the menu shows for an item. It works on a rollout, not on a list"
+0x10008390,?rollout_get_value@@YAPAGPAUUIRollout@@H@Z,rollout_get_value,"our name: the value behind an item, the first of a pair"
+0x100083b0,?rollout_find@@YAIPAUUIRollout@@PBG@Z,rollout_find,our name
+0x10008410,?rollout_select@@YAXPAUUIRollout@@H@Z,rollout_select,our name: by number
+0x10008430,?rollout_select_text@@YAXPAUUIRollout@@PBG@Z,rollout_select_text,our name: by text
+0x10008450,?rollout_open@@YAFPAUUIRollout@@@Z,rollout_open,our name: shows the open menu and returns the chosen item's number
+0x10008670,?rollout_draw@@YAXPAUUIRollout@@@Z,rollout_draw,our name
+0x100086d0,?rollout_set_rows@@YAXPAUUIRollout@@FF@Z,rollout_set_rows,"our name: sets the rows shown, which gives the menu a scrollbar, and the selected item"
+0x100086f0,?rollout_open_scrolling@@YAFPAUUIRollout@@@Z,rollout_open_scrolling,"our name: the same as rollout_open, for a menu with a scrollbar"
+0x100089a0,?scrollbar_draw@@YAXPAUUIScrollbar@@@Z,scrollbar_draw,our name
+0x10008b10,?scrollbar_create@@YAPAUUIScrollbar@@PAUUISurface@@HHHH0@Z,scrollbar_create,our name
+0x10008ca0,?scrollbar_destroy@@YAXPAUUIScrollbar@@@Z,scrollbar_destroy,our name
+0x10008f20,?surface_unlock@@YAXPAUUISurface@@@Z,surface_unlock,our name: the counterpart of surface_lock
+0x1000a500,?surface_release@@YAXPAUUISurface@@@Z,surface_release,our name: gives a surface back
+0x1000a560,?surface_load_cached@@YAPAUUISurface@@PBGH@Z,surface_load_cached,our name: keeps the pictures it has loaded and calls surface_load 0x10009080
+0x1000a670,?surface_background@@YAXPAUUISurface@@PBGH@Z,surface_background,"the DLL's own error text ""surface_background: failed to open (%s)"""
+0x1000a6d0,?surface_darkenrect@@YAXPAUUISurface@@HHHH@Z,surface_darkenrect,"our name: half as bright, a rectangle"
+0x1000a770,?surface_darken@@YAXPAUUISurface@@@Z,surface_darken,our name: the same for the whole surface
+0x1000a790,?GetRGB16@@YA_NPAUUISurface@@PAUUIColorFormat@@@Z,GetRGB16,"the DLL's own error text ""GetRGB16:Failed to GetSurfaceDesc"""
+0x1000ab50,?text_fit_font@@YAHPAUUISurface@@HHPBGHH@Z,text_fit_font,our name: draws nothing: gives back the largest font height with which the text fits
+0x1000abe0,?font_get@@YAPAUHFONT__@@HHH@Z,font_get,"our name: gives a font of fontManager for language, height and weight"
+0x1000ac80,?font_select@@YAHPAUHDC__@@HH@Z,font_select,our name: selects a font into a DC and gives back its height
+0x1000ad00,?text_draw@@YAHPAUUISurface@@HHHPBGHH@Z,text_draw,our name: draws text from x on
+0x1000adc0,?text_draw_centered@@YAHPAUUISurface@@HHHPBGHH@Z,text_draw_centered,our name: draws text with its middle at x
+0x1000ae90,?input_create@@YAPAUUIInputField@@PAUUISurface@@HHHHH0HHH@Z,input_create,our name: makes a UIInputField
+0x1000b090,?input_draw_frame_lines@@YAXHHHH@Z,input_draw_frame_lines,our name: the frame of a field with several lines; today it shares its name with 0x1000b230
+0x1000b230,?input_draw_frame@@YAXHHH@Z,input_draw_frame,our name: the frame of a field with one line
+0x1000b360,?input_draw_row@@YAXHHH@Z,input_draw_row,"our name: one row of a box, without a border"
+0x1000b490,?input_draw_box@@YAXHHHH@Z,input_draw_box,our name: a box of rows
+0x1000b4f0,?input_make_password@@YAXPAUUIInputField@@@Z,input_make_password,our name: gives the field its maskedText
+0x1000b520,?input_focus@@YAXPAUUIInputField@@@Z,input_focus,our name: gives the field the keys
+0x1000b580,?input_insert@@YAXPAUUIInputField@@PBG_N@Z,input_insert,our name: puts text in at the caret
+0x1000b640,?input_destroy@@YAXPAUUIInputField@@@Z,input_destroy,our name: frees a UIInputField
+0x1000b6e0,?input_clear@@YAXPAUUIInputField@@@Z,input_clear,our name: empties it
+0x1000b700,?text_draw_wrapped@@YAXPAUUISurface@@HHHHPBGHHPAHPAPBGH@Z,text_draw_wrapped,our name: draws text in lines of a width
+0x1000b990,?text_set_color@@YAXPAUHDC__@@G@Z,text_set_color,our name: SetTextColor for a color letter
+0x1000ba80,?text_get_color_code@@YAGK@Z,text_get_color_code,our name: the letter of a color
+0x1000baf0,?textbox_create@@YAPAUUITextBox@@PAUUISurface@@HHHHHHPAUHFONT__@@PAUUIScrollbar@@@Z,textbox_create,our name: makes a UITextBox
+0x1000bc00,?textbox_clear@@YAXPAUUITextBox@@@Z,textbox_clear,our name: throws its lines away
+0x1000bc80,?textbox_destroy@@YAXPAUUITextBox@@@Z,textbox_destroy,our name: frees it
+0x1000bca0,?textbox_draw@@YAXPAUUITextBox@@@Z,textbox_draw,our name: draws it
+0x1000be30,?textbox_draw_line@@YAXPAUUITextBox@@H@Z,textbox_draw_line,our name: draws one line of it
+0x1000bfc0,?textbox_scroll_line@@YAXPAUUITextBox@@@Z,textbox_scroll_line,"our name: moves it on by one line, not by a page"
+0x1000bfe0,?hex_digit_value@@YAEG@Z,hex_digit_value,"our name: 0 to 15, 16 for anything else"
+0x1000c0b0,?textbox_add_line@@YAPAUUITextLine@@PAUUITextBox@@@Z,textbox_add_line,our name: adds an empty line and gives it back
+0x1000c190,?textbox_make_room@@YAXPAUUITextBox@@@Z,textbox_make_room,our name: scrolls on and throws the oldest line away; it doesn't clear the box
+0x1000c230,?textline_add_run@@YAPAUUITextRun@@PAUUITextLine@@@Z,textline_add_run,"our name: adds an empty UITextRun, no buffer"
+0x1000c270,?textline_add_run_code@@YAPAUUITextRun@@PAUUITextLine@@G@Z,textline_add_run_code,our name: the same in the color of a letter
+0x1000c290,?textline_add_run_color@@YAPAUUITextRun@@PAUUITextLine@@H@Z,textline_add_run_color,our name: the same in any color
+0x1000c2b0,?textbox_add_text@@YAXPAUUITextBox@@PBGH@Z,textbox_add_text,our name: adds text and wraps it
+0x1000c690,?textbox_add_empty_line@@YAXPAUUITextBox@@@Z,textbox_add_empty_line,our name: adds an empty line
+0x1000c6a0,?textbox_add_lines@@YAXPAUUITextBox@@PBG@Z,textbox_add_lines,our name: adds text line by line and draws the box
+0x1000c710,?textbox_printf@@YAXPAUUITextBox@@PBGZZ,textbox_printf,our name: printf into a text box; not only help texts
+0x1000c760,?textbox_add_plain_text@@YAXPAUUITextBox@@PBG@Z,textbox_add_plain_text,our name: adds text with its color codes shown
+0x1000c780,?textbox_add_next_line@@YAPBGPAUUITextBox@@PBG@Z,textbox_add_next_line,"our name: adds the text up to the line break, gives back the rest"
+0x1000c800,?textbox_set_text@@YAXPAUUITextBox@@PBG@Z,textbox_set_text,our name: clears it and adds another text
+0x10013ff0,?isDateValid@@YA_NPBD@Z,isDateValid,our name: takes any date from 1900 to 2100
+0x10014630,?checkRegisterPersonInput@@YA_NXZ,checkRegisterPersonInput,"our name: as checkNewRoomInput: looks at what was typed"
+0x10014b10,?createFormInputField@@YAXHHPBGPAPAUUIInputField@@H0@Z,createFormInputField,our name: 0x10014a90 with the form's left edge and width
+0x10014c20,?processAccountMessages@@YAHXZ,processAccountMessages,our name: takes the server's messages and shows their errors; no keyboard in it
+0x10014d10,?saveStateBackground@@YAXHH@Z,saveStateBackground,"our name: fills stateBackground, stateX, stateY"
+0x10014d70,?destroyStateControl@@YAXXZ,destroyStateControl,our name: destroys stateRollout or stateField
+0x10014db0,?getStateControlText@@YAPBGXZ,getStateControlText,"our name: the text for stateControl, the province"
+0x10014de0,?chooseStateControl@@YAXXZ,chooseStateControl,our name: sets stateControl by the country
+0x10014e40,?createStateControl@@YAXHHHPBG@Z,createStateControl,our name: makes stateRollout or stateField by stateControl
+0x10014f90,?displayRegisterPersonScreen@@YAFXZ,displayRegisterPersonScreen,our name: SCREEN_REGISTER_PERSON
+0x10016aa0,?displayRegisterAccountScreen@@YAFXZ,displayRegisterAccountScreen,our name: SCREEN_REGISTER_ACCOUNT
+0x10017be0,?createPaymentCheckboxes@@YAXXZ,createPaymentCheckboxes,our name: makes the checkboxes of the ways to pay
+0x10017cc0,?createCardForm@@YAXXZ,createCardForm,"our name: the card's number, date and owner's address"
+0x10018100,?createCouponField@@YAXXZ,createCouponField,our name: makes couponField
+0x10018160,?createPlanCheckboxes@@YAXHH@Z,createPlanCheckboxes,our name: makes the checkboxes of the plans
+0x10018410,?clearBillingForm@@YAXXZ,clearBillingForm,our name: empties accountBilling and destroys the form's controls
+0x10018620,?askToOpenWaitingList@@YA_NPBG@Z,askToOpenWaitingList,our name: asks and opens PREMIUM_WAITING_LIST_WEBPAGE
+0x100186d0,?formatDate@@YAPADPBUtm@@@Z,formatDate,"our name: ""January 5, 2002 (Saturday)"" from dayNames and monthNames"
+0x10018720,?showLegendsPrice@@YAXMJPAUUITextBox@@@Z,showLegendsPrice,our name: PREMIUM_BILLING_TEXT_SMALL_DISCOUNT and _LARGE_DISCOUNT
+0x10018830,?launchInstallerConfig@@YAXXZ,launchInstallerConfig,our name: as launchBrowserWithURL
+0x100188c0,?displayBillingFormScreen@@YAFHH@Z,displayBillingFormScreen,our name: the form for the way to pay
+0x10019990,?displayChangeAccountMenu@@YAFXZ,displayChangeAccountMenu,our name: SCREEN_CHANGE_ACCOUNT
+0x10019ce0,?displayEndBillingScreen@@YAFXZ,displayEndBillingScreen,our name: SCREEN_CANCEL_ACCOUNT; its button says END BILLING
+0x10019f90,?displayAccountHistoryScreen@@YAFXZ,displayAccountHistoryScreen,our name: SCREEN_ACCOUNT_HISTORY
+0x1001a1b0,?processAccountHistory@@YAXPAD@Z,processAccountHistory,our name: SISAMSG_HISTORY
+0x1001a330,?displayBillingChoiceScreen@@YAFH@Z,displayBillingChoiceScreen,our name: a choice of two
+0x1001a5b0,?displayBillingScreen@@YAHH@Z,displayBillingScreen,"our name: shows one of the two screens of the billing, choice or form"
+0x1001a640,?showLegendsOnlyDialog@@YAHXZ,showLegendsOnlyDialog,our name: ABOUT_PREMIUM_INFO: the server is for Legends only
+0x1001a940,?askToBuyLegends@@YAHXZ,askToBuyLegends,our name: asks somebody on the waiting list for Legends
+0x1001ab70,?writeJournalLine@@YAXPAG@Z,writeJournalLine,our name: one line into journal.txt
+0x1001acf0,?showTimeInChat@@YAXXZ,showTimeInChat,our name: saves nothing
+0x1001adb0,?addReplyName@@YAXPBG@Z,addReplyName,"our name: who sent a private message, for #reply"
+0x1001ae50,?getLastReplyName@@YAPAGXZ,getLastReplyName,our name: who sent the last one
+0x1001ae70,?getNextReplyName@@YAPAGXZ,getNextReplyName,"our name: the names one after the other, for the Tab key"
+0x1001aea0,?updateRoomList@@YAXXZ,updateRoomList,our name: the rooms
+0x1001aff0,?sortPeopleByName@@YAXF@Z,sortPeopleByName,our name: by name
+0x1001b0b0,?sortPeopleByNumber@@YAXF@Z,sortPeopleByNumber,our name: by number
+0x1001b160,?sortPeople@@YAXFH@Z,sortPeople,our name: one of the two
+0x1001b6a0,?handleChatServerMessages@@YAFXZ,handleChatServerMessages,our name: takes the server's messages; no events of the screen in it
+0x1001b910,?clearReplyNames@@YAXXZ,clearReplyNames,our name: forgets them
+0x1001b990,?lowerCaseIfShouting@@YAXPAG@Z,lowerCaseIfShouting,our name: small letters when half of the line is capitals; sends nothing
+0x1001bbf0,?leaveChatServer@@YAXPAF@Z,leaveChatServer,our name: back to the login server
+0x1001bc40,?displayChatScreen@@YAF_N@Z,displayChatScreen,our name: SCREEN_CHAT and SCREEN_ADMIN_CHAT
+0x1001c730,?fillLanguageNames@@YAXXZ,fillLanguageNames,our name: fills languageNames; no options
+0x1001c7b0,?fillLanguageList@@YAXXZ,fillLanguageList,our name: beside fillLanguageNames
+0x1001c840,?fillAdapterList@@YAXXZ,fillAdapterList,our name: beside fillLanguageList
+0x1001c8d0,?showAdapterDialog@@YAFXZ,showAdapterDialog,our name: the dialog for the display adapter
+0x1001cba0,?showLanguageDialog@@YAFXZ,showLanguageDialog,our name: the dialog for the language
+0x1001ce60,?loadSavedAdapter@@YA_NXZ,loadSavedAdapter,our name: reads eqdevice.txt
+0x1001cee0,?GetIniRaceName@@YAPADH@Z,GetIniRaceName,"our name: eqgame 0x004a4418, settled in the checklist"
+0x1001d170,?GetEQClientIniFlag@@YAHPBD00@Z,GetEQClientIniFlag,"our name: eqgame 0x0055b947, settled in the checklist"
+0x1001d210,?SetEQClientIniValue@@YAXPBD00@Z,SetEQClientIniValue,"our name: writes one key of eqclient.ini; our name, to match GetEQClientIniFlag"
+0x1001d230,?GetEQClientIniNumber@@YAHPBD00@Z,GetEQClientIniNumber,our name: the same as GetEQClientIniFlag for a number; our name
+0x1001d2c0,?GetNewPCIniFlag@@YAHHHPBD@Z,GetNewPCIniFlag,"our name: eqgame 0x004a42a3, settled in the checklist"
+0x1001d330,?SetNewPCIniFlag@@YAHHHH@Z,SetNewPCIniFlag,our name: the writing half of GetNewPCIniFlag; our name
+0x1001d3c0,?loadDefaultOptions@@YAHHPAH@Z,loadDefaultOptions,our name: reads luclindefaults.txt
+0x1001da90,?areOptionsMissing@@YAHH@Z,areOptionsMissing,our name: 1 when eqclient.ini has no choice of models yet
+0x1001db50,?loadOptions@@YAHH@Z,loadOptions,our name: fills gameOptions from eqclient.ini
+0x1001e130,?saveOptions@@YAXXZ,saveOptions,our name: writes gameOptions; today it shares its name with 0x100209b0
+0x1001e620,?displayModelOptionsScreen@@YAHH@Z,displayModelOptionsScreen,our name: the screen with a box for each race and sex
+0x1001fc80,?displayGraphicsOptionsScreen@@YAHXZ,displayGraphicsOptionsScreen,our name: the screen for graphics and sound
+0x100209b0,?displayOptionsScreens@@YAF_N@Z,displayOptionsScreens,our name: shows the two screens by turns and saves
+0x10020a40,?processGuildForm@@YAXPAX@Z,processGuildForm,our name: SISAMSG_GUILD
+0x10020b90,?processGuildList@@YAXPAX@Z,processGuildList,our name: SISAMSG_LIST_GUILDS; no zones in it
+0x10020c10,?fillGuildList@@YAXPAUUIScrollableList@@PAUUIScrollbar@@@Z,fillGuildList,our name: puts guildRows into the list
+0x10021150,?createGuildForm@@YAXXZ,createGuildForm,our name: makes guildFields and guildStatusRollout
+0x10021400,?sendGuildForm@@YAXXZ,sendGuildForm,our name: SISAMSG_SAVE_GUILD
+0x100214f0,?destroyGuildForm@@YAXXZ,destroyGuildForm,our name: destroys guildFields and guildStatusRollout
+0x10021540,?displayGuildFormScreen@@YAFXZ,displayGuildFormScreen,our name: SCREEN_GUILD_FORM
+0x10021a50,?displayStartMenu@@YAFXZ,displayStartMenu,our name: SCREEN_START_MENU; nothing of Luclin in it
+0x10021df0,?drawNextCreditLine@@YAXXZ,drawNextCreditLine,our name: draws into creditsLineImage
+0x10022240,?showConnectingScreen@@YAXXZ,showConnectingScreen,our name: CONNECT_LOGIN and PLEASE_WAIT on the start picture
+0x10022340,?endConnectingScreen@@YAXXZ,endConnectingScreen,"our name: called once, after 0x10022240"
+0x100223e0,?submitNewPIN@@YA_NPBG0@Z,submitNewPIN,our name: as submitNextCode
+0x10022460,?submitNextCode@@YA_NPBG@Z,submitNextCode,our name: sends SISAMSG_NEXT_CODE; checks only that it isn't empty
+0x100224a0,?processLoginMessages@@YAFXZ,processLoginMessages,our name: SisaLoginMsgLoop and the text of its message
+0x10022620,?clearStatusMessage@@YAXXZ,clearStatusMessage,our name: puts statusBackground back
+0x10022650,?showStatusMessage@@YAXPBG@Z,showStatusMessage,our name: the pair of clearStatusMessage
+0x10023190,?displayNextCodeScreen@@YAFXZ,displayNextCodeScreen,our name: SCREEN_NEXT_CODE; no PIN in it
+0x100235c0,?cleanupGameResources@@YAX_N@Z,cleanupGameResources,our name: the counterpart of initializeGameResources
+0x10024070,?alwaysTrue@@YA_NXZ,alwaysTrue,our name: only gives back true; nothing says what it was meant to check
+0x100252b0,?clearBadServerAddress@@YAXPAG@Z,clearBadServerAddress,"our name: an address that doesn't begin with eqworld- becomes ""none"""
+0x10025fc0,?drawNextVideoFrame@@YAXPAUHWND__@@PAX@Z,drawNextVideoFrame,our name: as drawNextCreditLine
+0x10026120,?displayTextFile@@YA_NPBDPBG1@Z,displayTextFile,our name: shows a text file
+0x10026340,?displayLicenseFile@@YA_NPBDPBG1@Z,displayLicenseFile,our name: as displayTextFile
+0x100268b0,?displayTextFileConnected@@YA_NPBDPBG1H@Z,displayTextFileConnected,our name: the same while it takes the server's messages
+0x10033740,?GetCmosCpuSpeed@@YA?AUFREQ_INFO@@XZ,GetCmosCpuSpeed,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x10001b40,?getWindowsVersionCode@@YAHXZ,getWindowsVersionCode,the TAKP list's name; asks GetVersionExA and returns a WINDOWS_ word
+0x100021e0,?showLuclinWarningDialog@@YA_NH@Z,showLuclinWarningDialog,"the TAKP list's name; a dialog with the text LUCLIN_FILES_MISSING, shown when needsLuclinWarning says so"
+0x10002680,?showConfirmationDialog@@YA_NPAUUISurface@@PBG11@Z,showConfirmationDialog,the TAKP list's name; a dialog with a text and the buttons yes and no; true after yes
+0x100043e0,?isMacroReserved@@YA_NPBD@Z,isMacroReserved,"the TAKP list's name; true for the macros 1 to 5, those of gm_reserved_macros.txt"
+0x10004420,?getMacroName@@YAXPBDPAD@Z,getMacroName,"the TAKP list's name; reads a macro's key ""NAME"""
+0x10004450,?getMacroText@@YAXPBDPAD@Z,getMacroText,"the TAKP list's name; reads a macro's key ""TEXT"""
+0x10004490,?saveMacroName@@YAXPBD0@Z,saveMacroName,"the TAKP list's name; writes a macro's key ""NAME"""
+0x100044c0,?saveMacroText@@YAXPBD0@Z,saveMacroText,"the TAKP list's name; writes a macro's key ""TEXT"""
+0x100053e0,?setFontsByLanguage@@YAXXZ,setFontsByLanguage,"the TAKP list's name; puts the Japanese, Korean or Western fonts into use, by the language in eqfecfg.cfg"
+0x1000a8e0,?convertRGBToPixelFormat@@YAGHHH@Z,convertRGBToPixelFormat,"the TAKP list's name; makes a pixel of 565 or 555 bits, by pixelFormat, from red, green and blue"
+0x10014b40,?createCheckboxGroup@@YAXPAPAUUICheckbox@@HHPAVRegisterEntry@@HHH@Z,createCheckboxGroup,the TAKP list's name; a checkbox_create for each line of a RegisterEntry
+0x10018580,?launchBrowserWithURL@@YA_NPBG@Z,launchBrowserWithURL,"the TAKP list's name; starts the browser that the registry names, with the address"
+0x1001aa10,?toggleChatLogFile@@YAXXZ,toggleChatLogFile,"the TAKP list's name; opens chat.txt when it is closed, closes it when it is open"
+0x1001aab0,?writeChatMessageToFile@@YAXPBG@Z,writeChatMessageToFile,the TAKP list's name; writes a chat line with date and time to chat.txt
+0x1001b940,?normalizeSpaces@@YAXPAG@Z,normalizeSpaces,the TAKP list's name; cuts a run of spaces down to two
+0x1001b9e0,?processReplyCommand@@YAXPAG@Z,processReplyCommand,"the TAKP list's name; acts on ""#reply"""
+0x1001ba80,?processVersionCommand@@YAXPBG@Z,processVersionCommand,"the TAKP list's name; acts on ""#version"""
+0x1001cb70,?countAvailableLanguages@@YAHXZ,countAvailableLanguages,the TAKP list's name; counts the languages for which isLanguageAvailable is true
+0x1001e600,?getSystemMemoryInMegabytes@@YAHXZ,getSystemMemoryInMegabytes,the TAKP list's name; dwTotalPhys of GlobalMemoryStatus in MB
+0x1001fc30,?isWindowsXP@@YA_NXZ,isWindowsXP,the TAKP list's name; true for version 5.1
+0x10021820,?displaySplashScreen@@YAXPBG00@Z,displaySplashScreen,"the TAKP list's name; shows pauseAndPlaySplash1.bmp and verant.bmp, 5 seconds each"
+0x10021eb0,?displayCreditsScreen@@YAXXZ,displayCreditsScreen,the TAKP list's name; scrolls the text of credits.txt
+0x10022350,?attemptLogin@@YA_NPBG0@Z,attemptLogin,the TAKP list's name; connects and sends name and password; false when it can't
+0x100226b0,?displayLoginScreen@@YAFXZ,displayLoginScreen,the TAKP list's name; EQKlogin.bmp with the fields for name and password
+0x10022d70,?displayPINChangeScreen@@YAFXZ,displayPINChangeScreen,"the TAKP list's name; asks twice for the ""New pin (8 numbers max)"""
+0x10023560,?cleanupGraphicsAndWindow@@YAX_N@Z,cleanupGraphicsAndWindow,"the TAKP list's name; releases the surface and DirectDraw, closes the keyboard, destroys the window"
+0x10024080,?initializeGameResources@@YA_N_N@Z,initializeGameResources,"the TAKP list's name; opens the pack files, makes the window, starts the keyboard and DirectDraw; the pair of cleanupGameResources"
+0x10025cc0,?findCdDriveAndSetIntroPath@@YAXXZ,findCdDriveAndSetIntroPath,the TAKP list's name; looks for a drive that is DRIVE_CDROM and puts eqintro.smk on it into introPath
+0x10025db0,?playIntroVideo@@YAXXZ,playIntroVideo,the TAKP list's name; plays eqintro.smk
+0x100267a0,?displayLicenseAgreements@@YA_NXZ,displayLicenseAgreements,the TAKP list's name; shows amend_license.txt and license.txt; true when both were accepted
+0x10026af0,?checkAndDisplayNewsUpdates@@YA_NXZ,checkAndDisplayNewsUpdates,the TAKP list's name; shows eqnews.txt when its sum is not the one in equchk.txt
+0x1002b8c0,?getConfigFileReader@@YAPAVConfigFile@@_NPBD@Z,getConfigFileReader,"the TAKP list's name; gives the one ConfigFile, which its first call makes"

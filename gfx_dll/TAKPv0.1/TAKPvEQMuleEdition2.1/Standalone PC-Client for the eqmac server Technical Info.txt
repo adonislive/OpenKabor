@@ -1,0 +1,31 @@
+Hi, there traveler.
+
+This zipfile contains files needed to connect and play on the al'kabor server.
+Theese file will work for the Aug 26 2013 patch.
+
+The following modifications has been made to eqgame.exe
+1. Packet with opcode 0x1858 has been extended to 200 bytes instead of 196
+2. Packet with opcode 0x1858 has been aligned accordingly.
+3. eqgame.dll is loaded by eqgame.exe through a codecave at address 0x5E23CC
+   that takes care of the problem with laoding it from wsock32.dll
+   so this means you can delete that file if its in your eqmac directory.
+
+Q: Why is eqgame.dll needed?
+A: eqgame.dll does the following:
+   1. it places a hook on the incomming packetfunction (handleworldmessage)
+      and looks for opcode 0x4052
+      that is the opcode for populating loot on a corpse
+      and it will force that population since the client wont do it cause it has the wrong opcode for it...
+      now, an alternative fix for this would to locate and change the wrong opcode in the actual eqgame.exe
+      ,and i might do that at some point in the future, but for now, this is how its done...
+   2. it places a hook on getmodulefilename and one on a function called sendexechecksum
+      thoose 2 hooks lets us know when its time to return the checksum to the server
+      and will make sure it is.
+
+Short answer, without this file, you will be detected as your client sends the wrong checksum
+and you cannot loot stuff.
+
+Note that this is the standalone version.
+
+Best Regards
+EqMule

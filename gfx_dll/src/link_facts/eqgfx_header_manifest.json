@@ -1,0 +1,5 @@
+{
+  "target": {"name": "eqgfx_dx8.dll", "size": 1134592, "md5": "1a7aaf2c5451119a482b15af0883a737"},
+  "entries": [{"id": "H01", "kind": "build_record", "record": "eqgfx_build_record.txt"}],
+  "fields_expected_from_the_link": []
+}

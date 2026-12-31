@@ -1,0 +1,2 @@
+/* <exception>: the toolchain folder vc6/include has it under its short name only. */
+#include <xception>

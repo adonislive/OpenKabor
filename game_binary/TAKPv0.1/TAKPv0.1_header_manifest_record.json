@@ -1,0 +1,198 @@
+{
+  "manifest": "TAKPv0.1 header manifest -- BUILD RECORD: one entry that turns eqgame's build record (the TimeDateStamp + the Rich entries, eqgame_build_record.txt next to this file) into computed bytes; nothing the link already writes is rewritten.",
+  "target": {
+    "name": "TAKPv0.1 (= Secrets v1.1)",
+    "md5": "407c65c30fa4e1791d8fbebb8422d5f3",
+    "size": 2297856
+  },
+  "link_options_needed": [
+    "/SUBSYSTEM:WINDOWS,4.0",
+    "/FIXED",
+    "/BASE:0x400000 (default for an exe)",
+    "no /RELEASE (CheckSum stays 0)",
+    "stack / heap defaults (1 MB reserve, 4 KB commit)"
+  ],
+  "entries": [
+    {
+      "id": "B01",
+      "kind": "build_record",
+      "record": "eqgame_build_record.txt",
+      "what": "eqgame's build metadata our link cannot produce: the Rich header (computed: key over our link's own DOS header + stub with e_lfanew masked, + the 17 entries) at 0x80, the TimeDateStamp, and their consequence: the link's PE header + section table move after the link's own zero gap, e_lfanew follows"
+    }
+  ],
+  "fields_expected_from_the_link": [
+    {
+      "field": "Machine",
+      "file_offset": "0x134",
+      "value": "0x14c",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "NumberOfSections",
+      "file_offset": "0x136",
+      "value": "0x4",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "Characteristics",
+      "file_offset": "0x146",
+      "value": "0x10f",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "MajorLinkerVersion",
+      "file_offset": "0x14a",
+      "value": "0x6",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "MinorLinkerVersion",
+      "file_offset": "0x14b",
+      "value": "0x0",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "SizeOfCode",
+      "file_offset": "0x14c",
+      "value": "0x1e2000",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "SizeOfInitializedData",
+      "file_offset": "0x150",
+      "value": "0x22b000",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "SizeOfUninitializedData",
+      "file_offset": "0x154",
+      "value": "0x0",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "AddressOfEntryPoint",
+      "file_offset": "0x158",
+      "value": "0x1ca854",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "BaseOfCode",
+      "file_offset": "0x15c",
+      "value": "0x1000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "BaseOfData",
+      "file_offset": "0x160",
+      "value": "0x1e3000",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "ImageBase",
+      "file_offset": "0x164",
+      "value": "0x400000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "SectionAlignment",
+      "file_offset": "0x168",
+      "value": "0x1000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "FileAlignment",
+      "file_offset": "0x16c",
+      "value": "0x1000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "MajorOSVersion",
+      "file_offset": "0x170",
+      "value": "0x4",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "MajorSubsystemVersion",
+      "file_offset": "0x178",
+      "value": "0x4",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "SizeOfImage",
+      "file_offset": "0x180",
+      "value": "0x40e000",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "SizeOfHeaders",
+      "file_offset": "0x184",
+      "value": "0x1000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "CheckSum",
+      "file_offset": "0x188",
+      "value": "0x0",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "Subsystem",
+      "file_offset": "0x18c",
+      "value": "0x2",
+      "expected_from": "link option /SUBSYSTEM:WINDOWS,4.0"
+    },
+    {
+      "field": "DllCharacteristics",
+      "file_offset": "0x18e",
+      "value": "0x0",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "SizeOfStackReserve",
+      "file_offset": "0x190",
+      "value": "0x100000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "SizeOfStackCommit",
+      "file_offset": "0x194",
+      "value": "0x1000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "SizeOfHeapReserve",
+      "file_offset": "0x198",
+      "value": "0x100000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "SizeOfHeapCommit",
+      "file_offset": "0x19c",
+      "value": "0x1000",
+      "expected_from": "link 8447 default (same in a default test link)"
+    },
+    {
+      "field": "import directory",
+      "file_offset": "0x1b0",
+      "value": "rva 0x1f94f0 size 0xdc",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "resource directory",
+      "file_offset": "0x1b8",
+      "value": "rva 0x40d000 size 0x9a0",
+      "expected_from": "the real link (content)"
+    },
+    {
+      "field": "IAT directory",
+      "file_offset": "0x208",
+      "value": "rva 0x1e3000 size 0x428",
+      "expected_from": "the real link (content)"
+    }
+  ],
+  "not_checked": [
+    "the real link does not put the PE header at 0x130 by itself (0x110 with its 14-entry Rich header); the build record moves it",
+    "the section table and the data directories",
+    "BUILD RECORD: the DOS header, the DOS stub and the zero gap are the link's own bytes , so this manifest does not write them"
+  ]
+}

@@ -1,0 +1,84 @@
+# Names changed in a copy of an object before the link; the kinds of lines are explained in build_main.py. No code or data is changed.
+# The pak files: _pfsMap and _pfsList are static in four files, because the functions only match that way; PackFS_data defines them.
+start DllMain_data
+start HostList_data
+start PackFS_data
+start Registration_data
+public trees _bi_reverse
+public trees _bi_windup
+public trees _build_bl_tree
+public trees _build_tree
+public set_key _check_parity
+public trees _compress_block
+public trees _copy_block
+public deflate _deflate_fast
+public deflate _deflate_slow
+public deflate _deflate_stored
+public deflate _fill_window
+public deflate _flush_pending
+public trees _gen_bitlen
+public trees _gen_codes
+public inftrees _huft_build
+public trees _init_block
+public deflate _longest_match
+public trees _pqdownheap
+public deflate _read_buf
+public trees _scan_tree
+public trees _send_all_trees
+public trees _send_tree
+public trees _set_data_type
+public PackFS_data __pfsMap
+public PackFS_data __pfsList
+shared 0x10011a90_PackFS_addFileSystem __pfsMap
+shared 0x10011a90_PackFS_addFileSystem __pfsList
+nostart 0x10011a90_PackFS_addFileSystem
+shared 0x10011ec0_PackFS_removeFileSystem __pfsMap
+shared 0x10011ec0_PackFS_removeFileSystem __pfsList
+nostart 0x10011ec0_PackFS_removeFileSystem
+shared 0x10012100_PackFile_open __pfsMap
+nostart 0x10012100_PackFile_open
+# _Nil and _Nilrefs of the pack files' two maps, which <map> defines in every file that uses them: the linker keeps PackFS_maps's.
+section PackFS_maps ?_Nilrefs@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@1IA .datz$1005e240
+section PackFS_maps ?_Nil@?$_Tree@KU?$pair@$$CBKV?$Share@U_PackFSData@@@@@std@@U_Kfn@?$map@KV?$Share@U_PackFSData@@@@U?$less@K@std@@V?$allocator@V?$Share@U_PackFSData@@@@@3@@2@U?$less@K@2@V?$allocator@V?$Share@U_PackFSData@@@@@2@@std@@1PAU_Node@12@A .datz$1005e244
+section PackFS_maps ?_Nil@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@1PAU_Node@12@A .datz$1005e248
+section PackFS_maps ?_Nilrefs@?$_Tree@KU?$pair@$$CBKU_PackFileKey@@@std@@U_Kfn@?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@2@U?$less@K@2@V?$allocator@U_PackFileKey@@@2@@std@@1IA .datz$1005e24c
+# Copies of shared functions and class tables the DLL has from another file: the pack functions were one file, with one copy of each at its end.
+copy 0x10009080_surface_load ??0FilePath@@QAE@PBD@Z
+copy 0x10011a90_PackFS_addFileSystem ??1SharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@UAE@XZ
+copy 0x10011a90_PackFS_addFileSystem ??1SharedT@?$Share@U_PackFSData@@@@UAE@XZ
+copy 0x10011a90_PackFS_addFileSystem ??4?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@QAEAAV0@V0@@Z
+copy 0x10011a90_PackFS_addFileSystem ??4?$Share@U_PackFSData@@@@QAEAAV0@V0@@Z
+copy 0x10011a90_PackFS_addFileSystem ??_R1A@?0A@A@SharedT@?$SharedArray@U_PackFileKey@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R2SharedT@?$SharedArray@U_PackFileKey@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R3SharedT@?$SharedArray@U_PackFileKey@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R0?AUSharedT@?$SharedArray@U_PackFileKey@@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R4SharedT@?$SharedArray@U_PackFileKey@@@@6B@
+copy 0x10011a90_PackFS_addFileSystem ??_7SharedT@?$SharedArray@U_PackFileKey@@@@6B@
+copy 0x10011a90_PackFS_addFileSystem ??_R1A@?0A@A@SharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R2SharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R3SharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R0?AUSharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R4SharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@6B@
+copy 0x10011a90_PackFS_addFileSystem ??_7SharedT@?$Share@V?$map@KU_PackFileKey@@U?$less@K@std@@V?$allocator@U_PackFileKey@@@3@@std@@@@6B@
+copy 0x10011a90_PackFS_addFileSystem ??_R1A@?0A@A@SharedT@?$Share@U_PackFSData@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R2SharedT@?$Share@U_PackFSData@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R3SharedT@?$Share@U_PackFSData@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R0?AUSharedT@?$Share@U_PackFSData@@@@@8
+copy 0x10011a90_PackFS_addFileSystem ??_R4SharedT@?$Share@U_PackFSData@@@@6B@
+copy 0x10011a90_PackFS_addFileSystem ??_7SharedT@?$Share@U_PackFSData@@@@6B@
+copy 0x10011ec0_PackFS_removeFileSystem ??4?$Share@U_PackFSData@@@@QAEAAV0@V0@@Z
+copy 0x10012100_PackFile_open ??4?$Share@U_PackFSData@@@@QAEAAV0@V0@@Z
+# Type records the DLL has before _PackFileData's ??_R1, which the compiler always writes first: .rdata$q sorts directly in front of .rdata$r.
+section 0x10009080_surface_load ??_R1A@?0A@A@ShareBase@@8 .rdata$q
+section 0x10009080_surface_load ??_R1A@?0A@A@SharedT@?$SharedArray@D@@8 .rdata$q
+section 0x10009080_surface_load ??_R2SharedT@?$SharedArray@D@@8 .rdata$q
+section 0x10009080_surface_load ??_R3SharedT@?$SharedArray@D@@8 .rdata$q
+section 0x10009080_surface_load ??_R4SharedT@?$SharedArray@D@@6B@ .rdata$q
+section 0x1000a960_SharedArray_SharedT_~SharedT ??_R2ShareBase@@8 .rdata$q
+section 0x1000a960_SharedArray_SharedT_~SharedT ??_R3ShareBase@@8 .rdata$q
+section 0x1000a960_SharedArray_SharedT_~SharedT ??_R4ShareBase@@6B@ .rdata$q
+section 0x10012100_PackFile_open ??_R2_PackFileData@@8 .rdata$q
+section 0x10012100_PackFile_open ??_R3_PackFileData@@8 .rdata$q
+section 0x10012100_PackFile_open ??_R4_PackFileData@@6B@ .rdata$q
+# The text L"\0" of our own code (0x1028cddc): the C library's functions share it.
+section 0x10030320_HostList_ReadConfigFile ??_C@_13A@?$AA?$AA?$AA?$AA@ .datz$1028cddc

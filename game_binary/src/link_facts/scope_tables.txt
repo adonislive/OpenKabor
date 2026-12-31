@@ -1,0 +1,5 @@
+# SEH scope tables: object, its static $T leader, the public name = _g_0x<eqgame address> (data placement) -- checked-in link facts.
+# Generated once from TAKPv0.1's .rdata; changing them is an explicit, reviewed edit.
+0x005589d1_MainThread.obj $T5879 _g_0x005e8fe8
+0x00558d39_EventThread.obj $T2669 _g_0x005e8ff8
+0x0055cb80_rdp_io_thread.obj $T2704 _g_0x005e9028

@@ -1,0 +1,1433 @@
+address,size,name,name_source,part,aliases,library,mac_file,note
+0x10001000,326,banner_open,confirmed,ours,,,,our name: gets the banner's pictures and draws them
+0x10001150,143,banner_close,confirmed,ours,,,,our name: puts back the screen and releases the pictures
+0x100011e0,84,banner_read,confirmed,ours,,,,our name: reads the texts from the server's message
+0x10001240,134,banner_start_text,confirmed,ours,,,,our name: puts the text at its right end and starts it
+0x100012d0,37,banner_show,confirmed,ours,,,,"our name: opens and starts the banner, or closes it without a text"
+0x10001300,483,banner_update,confirmed,ours,,,,our name: moves the text by one pixel; called in every round of a screen's loop
+0x100014f0,60,button_create_standard,confirmed,ours,,,,our name: calls button_create with one of the sets in standardButtons
+0x10001530,280,button_create,confirmed,ours,,,,"the DLL's own error text ""Tried to button_create to a NULL surface!"""
+0x10001650,123,button_create_area,confirmed,ours,,,,"our name: a button without pictures, only an area to click; it shows button_create's error text"
+0x100016d0,184,button_destroy,confirmed,ours,,,,"the DLL's own error text ""button_destroy: null button!"""
+0x10001790,313,button_text,confirmed,ours,,,,"the DLL's own error text ""button_text: GetTextExtentPoint32 failed! code = %x"""
+0x100018d0,227,checkbox_create,confirmed,ours,,,,"the DLL's own error text ""Tried to checkbox_create to a NULL surface!"""
+0x100019c0,114,checkbox_destroy,confirmed,ours,,,,"the DLL's own error text ""checkbox_destroy: null checkbox!"""
+0x10001a40,102,checkbox_set_other,confirmed,ours,,,,our name: after a click on one of two checkboxes it sets the other
+0x10001ab0,144,checkbox_select,confirmed,ours,,,,our name: turns one checkbox of a group on and the others off
+0x10001b40,181,getWindowsVersionCode,confirmed,ours,,,,the TAKP list's name; asks GetVersionExA and returns a WINDOWS_ word
+0x10001c00,214,dialog_push,confirmed,ours,,,,"our name: the DLL's error text here is ""Exceeded Dialog Stack!"""
+0x10001ce0,162,dialog_pop,confirmed,ours,,,,our name: takes back what dialog_push kept
+0x10001d90,1016,isDriverAccepted,confirmed,ours,,,,our name: true when the player needn't be warned of the driver
+0x10002190,76,needsLuclinWarning,confirmed,ours,,,,our name: true when the warning about Luclin's models is due
+0x100021e0,421,showLuclinWarningDialog,confirmed,ours,,,,"the TAKP list's name; a dialog with the text LUCLIN_FILES_MISSING, shown when needsLuclinWarning says so"
+0x10002390,749,showVoteDialog,confirmed,ours,,,,our name: both callers show voteText with it and send the answer as SISAMSG_VOTE
+0x10002680,692,showConfirmationDialog,confirmed,ours,,,,the TAKP list's name; a dialog with a text and the buttons yes and no; true after yes
+0x10002940,149,showRoomPasswordField,confirmed,ours,,,,our name: the field roomPasswordField of the dialog for a new chat room
+0x100029e0,83,hideRoomPasswordField,confirmed,ours,,,,our name: takes that field away
+0x10002a40,182,checkNewRoomInput,confirmed,ours,,,,our name: reads roomNameField and roomPasswordField; shows SISATEXT_NO_ROOM_NAME or SISATEXT_NO_PASSWORD. Nothing about signing in
+0x10002b00,62,requestNewRoom,confirmed,ours,,,,our name: sets newRoomKind and sends name and password with 0x1002ee80
+0x10002b40,1012,showNewRoomDialog,confirmed,ours,,,,"our name: cretchat.bmp, SISATEXT_CREATEBUTTON, the names of a channel or guild"
+0x10002f40,688,showRoomPasswordDialog,confirmed,ours,,,,"our name: entrroom.bmp, asks for the password of passwordRoomName"
+0x100031f0,29,showTextDialog,confirmed,ours,,,,our name: a text and an OK button; it confirms nothing
+0x10003210,1220,showChangePasswordDialog,confirmed,ours,,,,"our name: chpass.bmp; it only asks, 0x10019990 sends the new password"
+0x100036e0,138,showWaitDialog,confirmed,ours,,,,our name: every text it gets says that the server is being waited for
+0x10003770,19,closeWaitDialog,confirmed,ours,,,,our name: takes away what showWaitDialog put up
+0x10003790,711,showEndBillingDialog,confirmed,ours,,,,"our name: cancel.bmp, SISATEXT_CANCELACCOUNT_PROMPT; the password is only its last step"
+0x10003a60,2422,showPollDialog,confirmed,ours,,,,"our name: txpoll.bmp, POLL_SUBMIT, POLL_SKIP"
+0x100043e0,28,isMacroReserved,confirmed,ours,,,,"the TAKP list's name; true for the macros 1 to 5, those of gm_reserved_macros.txt"
+0x10004400,28,getMacroFileName,confirmed,ours,,,,our name: gm_macros.txt or gm_reserved_macros.txt
+0x10004420,47,getMacroName,confirmed,ours,,,,"the TAKP list's name; reads a macro's key ""NAME"""
+0x10004450,50,getMacroText,confirmed,ours,,,,"the TAKP list's name; reads a macro's key ""TEXT"""
+0x10004490,34,saveMacroName,confirmed,ours,,,,"the TAKP list's name; writes a macro's key ""NAME"""
+0x100044c0,34,saveMacroText,confirmed,ours,,,,"the TAKP list's name; writes a macro's key ""TEXT"""
+0x100044f0,1321,showMacroDialog,confirmed,ours,,,,our name: as the other dialogs
+0x10004a20,933,showMacroListDialog,confirmed,ours,,,,our name: as the other dialogs
+0x10004dd0,684,showDriverWarningDialog,confirmed,ours,,,,our name: as the other dialogs
+0x10005080,853,GetDXVersion,confirmed,ours,,,,"our name: the name in Microsoft's DirectX SDK sample GetDXVer.cpp, whose code and debug texts this is"
+0x100053e0,219,setFontsByLanguage,confirmed,ours,,,,"the TAKP list's name; puts the Japanese, Korean or Western fonts into use, by the language in eqfecfg.cfg"
+0x100054c0,92,gfx_start,confirmed,ours,,,,our name: keeps DllMain's window and DirectDraw objects and calls gfx_init
+0x10005520,979,gfx_init,confirmed,ours,,,,"the DLL's own error text ""gfx_init: Failed to create Attached surface!"""
+0x10005900,262,gfx_end,confirmed,ours,,,,"our name: deletes the fonts and frees all surfaces, the counterpart of gfx_start"
+0x10005a10,34,event_clear,confirmed,ours,,,,our name: forgets the focus and the waiting events; it frees nothing
+0x10005a40,463,gfx_update,confirmed,ours,,,,"our name: caret, mouse cursor and Flip"
+0x10005c10,2331,event_get,confirmed,ours,,,,our name: gives the next waiting event
+0x10006530,58,event_post,confirmed,ours,,,,our name: puts an event into waitingEvents
+0x10006570,2360,frontend_wndproc,confirmed,ours,,,,"our name: the window procedure that new_dll_main 0x10025300 gives frontendWindow with SetWindowLongA; made like EverQuest_wndproc, the one of eqgame.exe. No text of the DLL names it; start missing from the TAKP list"
+0x10006eb0,182,scrollbar_repeat,confirmed,ours,,,,our name: moves the pressed scrollbar on while its button is held
+0x10006f70,47,element_destroy_all,confirmed,ours,,,,our name: destroys every element of a surface
+0x10006fa0,120,element_destroy,confirmed,ours,,,,our name: destroys one element of any kind
+0x10007020,2092,element_draw,confirmed,ours,,,,our name: draws one element of any kind
+0x10007850,100,title_text,confirmed,ours,,,,"our name: its error text is ""title text: failed to open (%s)""; in the other texts the word before the colon is the function's name. Here it has a space, so this is less certain"
+0x100078c0,257,intro_key_pressed,confirmed,ours,,,,"our name: whether a key was pressed; for the intro video only, without the waiting events"
+0x100079d0,232,listbox_create,confirmed,ours,,,,our name
+0x10007ac0,201,listbox_destroy,confirmed,ours,,,,our name
+0x10007b90,691,listbox_draw,confirmed,ours,,,,our name
+0x10007e50,89,listbox_add_row,confirmed,ours,,,,"our name: a row, with its first column"
+0x10007eb0,94,listbox_add_column,confirmed,ours,,,,our name: one more column of a row
+0x10007f10,36,listbox_get_row,confirmed,ours,,,,our name
+0x10007f40,38,listbox_clear,confirmed,ours,,,,our name
+0x10007f70,84,listbox_remove_row,confirmed,ours,,,,our name
+0x10007fd0,39,listbox_get_selected_row,confirmed,ours,,,,our name: the row itself
+0x10008000,36,listbox_get_selected_index,confirmed,ours,,,,"our name: its number, -1 for none; listbox_get_selected_row gives the row"
+0x10008030,43,listbox_scroll_to,confirmed,ours,,,,our name
+0x10008060,32,listbox_scroll_to_end,confirmed,ours,,,,our name
+0x10008080,265,rollout_create_from_text,confirmed,ours,,,,"our name: calls rollout_create with the items of one text, between ~"
+0x10008190,343,rollout_create,confirmed,ours,,,,"the DLL's own error text ""Tried to rollout_create to a NULL surface!"""
+0x100082f0,125,rollout_destroy,confirmed,ours,,,,"the DLL's own error text ""rollout_destroy: null rollout!"""
+0x10008370,29,rollout_get_text,confirmed,ours,,,,"our name: what the menu shows for an item. It works on a rollout, not on a list"
+0x10008390,27,rollout_get_value,confirmed,ours,,,,"our name: the value behind an item, the first of a pair"
+0x100083b0,81,rollout_find,confirmed,ours,,,,our name
+0x10008410,21,rollout_select,confirmed,ours,,,,our name: by number
+0x10008430,31,rollout_select_text,confirmed,ours,,,,our name: by text
+0x10008450,534,rollout_open,confirmed,ours,,,,our name: shows the open menu and returns the chosen item's number
+0x10008670,90,rollout_draw,confirmed,ours,,,,our name
+0x100086d0,30,rollout_set_rows,confirmed,ours,,,,"our name: sets the rows shown, which gives the menu a scrollbar, and the selected item"
+0x100086f0,677,rollout_open_scrolling,confirmed,ours,,,,"our name: the same as rollout_open, for a menu with a scrollbar"
+0x100089a0,363,scrollbar_draw,confirmed,ours,,,,our name
+0x10008b10,400,scrollbar_create,confirmed,ours,,,,our name
+0x10008ca0,168,scrollbar_destroy,confirmed,ours,,,,our name
+0x10008d50,138,surface_fillcolor,confirmed,ours,,,,"the DLL's own error text ""surface_fillcolor: Blit failed!"""
+0x10008de0,189,surface_blit,confirmed,ours,,,,"the DLL's own error text ""surface_blit: Blit failed code %x!"""
+0x10008ea0,118,surface_lock,confirmed,ours,,,,"the DLL's own error text ""surface_lock: Blit failed!"""
+0x10008f20,19,surface_unlock,confirmed,ours,,,,our name: the counterpart of surface_lock
+0x10008f40,308,surface_create,confirmed,ours,,,,"the DLL's own error text ""surface_create: failed"""
+0x10009080,3868,surface_load,confirmed,ours,,,,"the DLL's own error text ""surface_load: BMP (%s) is not 24 bit!"""
+0x10009fa0,20,ShareBase::decrementReferenceCount,confirmed,ours,,,,"eqgfx's name (its 0x1002a3d0, the same code)"
+0x10009fc0,212,SharedString::SharedString,confirmed,ours,,,,"eqgfx's SharedString(const char*) (its 0x1002a410), without the checks"
+0x1000a0a0,48,SharedString::operator=,confirmed,ours,,,,"eqgfx's name (its 0x1002a850, the same code)"
+0x1000a0d0,469,FilePath::FilePath,confirmed,ours,,,,"the inline constructor of FilePath.h, written out; the same function as eqgame 0x004d5659"
+0x1000a2b0,18,SharedString::getStringLength,confirmed,ours,,,,"eqgfx's class; the inline body of SharedString.h, written out"
+0x1000a2d0,19,FilePath::operator=,confirmed,ours,,,,"made by the compiler for FilePath: SharedString::operator= 0x1000a0a0, then *this"
+0x1000a2f0,524,FilePath::FilePath,confirmed,ours,,,,eqgfx's FilePath(const SharedString&) (its 0x1002a8a0)
+0x1000a500,95,surface_release,confirmed,ours,,,,our name: gives a surface back
+0x1000a560,261,surface_load_cached,confirmed,ours,,,,our name: keeps the pictures it has loaded and calls surface_load 0x10009080
+0x1000a670,87,surface_background,confirmed,ours,,,,"the DLL's own error text ""surface_background: failed to open (%s)"""
+0x1000a6d0,147,surface_darkenrect,confirmed,ours,,,,"our name: half as bright, a rectangle"
+0x1000a770,25,surface_darken,confirmed,ours,,,,our name: the same for the whole surface
+0x1000a790,333,GetRGB16,confirmed,ours,,,,"the DLL's own error text ""GetRGB16:Failed to GetSurfaceDesc"""
+0x1000a8e0,92,convertRGBToPixelFormat,confirmed,ours,,,,"the TAKP list's name; makes a pixel of 565 or 555 bits, by pixelFormat, from red, green and blue"
+0x1000a940,30,SharedArray<char>::SharedT::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x1000a960
+0x1000a960,106,SharedArray<char>::SharedT::~SharedT,confirmed,ours,,,,"eqgfx's name (its 0x1002a5c0, the same code)"
+0x1000a9d0,26,ShareBase::~ShareBase,confirmed,ours,,,,eqgfx's class; the compiler writes this destructor out in the file of 0x1000a960
+0x1000a9f0,103,SharedArray<char>::SharedArray,confirmed,ours,,,,"eqgfx's SharedArray(unsigned int) (its 0x1002aaf0), without the checks"
+0x1000aa60,26,Share<_PackFSData>::~Share,confirmed,ours,,,,"eqgfx's name (its 0x10085270, the same code)"
+0x1000aa80,152,SharedArray<char>::operator=,confirmed,ours,,,,"eqgfx's name (its 0x1002a710, the same code)"
+0x1000ab20,13,SharedArray<char>::getStringLength,confirmed,ours,,,,"eqgfx's name (its 0x1002abd0, the same code)"
+0x1000ab30,32,SharedArray<char>::SharedT::SharedT,confirmed,ours,,,,"eqgfx's name (its 0x1002abe0, the same code)"
+0x1000ab50,143,text_fit_font,confirmed,ours,,,,our name: draws nothing: gives back the largest font height with which the text fits
+0x1000abe0,154,font_get,confirmed,ours,,,,"our name: gives a font of fontManager for language, height and weight"
+0x1000ac80,124,font_select,confirmed,ours,,,,our name: selects a font into a DC and gives back its height
+0x1000ad00,186,text_draw,confirmed,ours,,,,our name: draws text from x on
+0x1000adc0,197,text_draw_centered,confirmed,ours,,,,our name: draws text with its middle at x
+0x1000ae90,509,input_create,confirmed,ours,,,,our name: makes a UIInputField
+0x1000b090,403,input_draw_frame_lines,confirmed,ours,,,,our name: the frame of a field with several lines; today it shares its name with 0x1000b230
+0x1000b230,290,input_draw_frame,confirmed,ours,,,,our name: the frame of a field with one line
+0x1000b360,290,input_draw_row,confirmed,ours,,,,"our name: one row of a box, without a border"
+0x1000b490,87,input_draw_box,confirmed,ours,,,,our name: a box of rows
+0x1000b4f0,33,input_make_password,confirmed,ours,,,,our name: gives the field its maskedText
+0x1000b520,82,input_focus,confirmed,ours,,,,our name: gives the field the keys
+0x1000b580,180,input_insert,confirmed,ours,,,,our name: puts text in at the caret
+0x1000b640,156,input_destroy,confirmed,ours,,,,our name: frees a UIInputField
+0x1000b6e0,27,input_clear,confirmed,ours,,,,our name: empties it
+0x1000b700,642,text_draw_wrapped,confirmed,ours,,,,our name: draws text in lines of a width
+0x1000b990,232,text_set_color,confirmed,ours,,,,our name: SetTextColor for a color letter
+0x1000ba80,106,text_get_color_code,confirmed,ours,,,,our name: the letter of a color
+0x1000baf0,267,textbox_create,confirmed,ours,,,,our name: makes a UITextBox
+0x1000bc00,115,textbox_clear,confirmed,ours,,,,our name: throws its lines away
+0x1000bc80,31,textbox_destroy,confirmed,ours,,,,our name: frees it
+0x1000bca0,390,textbox_draw,confirmed,ours,,,,our name: draws it
+0x1000be30,400,textbox_draw_line,confirmed,ours,,,,our name: draws one line of it
+0x1000bfc0,21,textbox_scroll_line,confirmed,ours,,,,"our name: moves it on by one line, not by a page"
+0x1000bfe0,207,hex_digit_value,confirmed,ours,,,,"our name: 0 to 15, 16 for anything else"
+0x1000c0b0,222,textbox_add_line,confirmed,ours,,,,our name: adds an empty line and gives it back
+0x1000c190,147,textbox_make_room,confirmed,ours,,,,our name: scrolls on and throws the oldest line away; it doesn't clear the box
+0x1000c230,61,textline_add_run,confirmed,ours,,,,"our name: adds an empty UITextRun, no buffer"
+0x1000c270,29,textline_add_run_code,confirmed,ours,,,,our name: the same in the color of a letter
+0x1000c290,26,textline_add_run_color,confirmed,ours,,,,our name: the same in any color
+0x1000c2b0,991,textbox_add_text,confirmed,ours,,,,our name: adds text and wraps it
+0x1000c690,12,textbox_add_empty_line,confirmed,ours,,,,our name: adds an empty line
+0x1000c6a0,97,textbox_add_lines,confirmed,ours,,,,our name: adds text line by line and draws the box
+0x1000c710,66,textbox_printf,confirmed,ours,,,,our name: printf into a text box; not only help texts
+0x1000c760,21,textbox_add_plain_text,confirmed,ours,,,,our name: adds text with its color codes shown
+0x1000c780,116,textbox_add_next_line,confirmed,ours,,,,"our name: adds the text up to the line break, gives back the rest"
+0x1000c800,27,textbox_set_text,confirmed,ours,,,,our name: clears it and adds another text
+0x1000c820,302,adler32,confirmed,ours,,,,same bytes as zlib 1.1.2's adler32 (adler32.c) at /O2
+0x1000c950,114,flush_pending,confirmed,ours,,,,same bytes as zlib 1.1.2's flush_pending (deflate.c) at /O2
+0x1000c9d0,343,deflate_stored,confirmed,ours,,,,same bytes as zlib 1.1.2's deflate_stored (deflate.c) at /O2
+0x1000cb30,290,fill_window,confirmed,ours,,,,same bytes as zlib 1.1.2's fill_window (deflate.c) at /O2
+0x1000cc60,113,read_buf,confirmed,ours,,,,same bytes as zlib 1.1.2's read_buf (deflate.c) at /O2
+0x1000cce0,813,deflate_fast,confirmed,ours,,,,same bytes as zlib 1.1.2's deflate_fast (deflate.c) at /O2; start missing from the TAKP list
+0x1000d010,367,longest_match,confirmed,ours,,,,same bytes as zlib 1.1.2's longest_match (deflate.c) at /O2
+0x1000d180,1066,deflate_slow,confirmed,ours,,,,same bytes as zlib 1.1.2's deflate_slow (deflate.c) at /O2; start missing from the TAKP list
+0x1000d5b0,123,inflate_blocks_reset,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_blocks_reset (infblock.c) at /O2
+0x1000d630,160,inflate_blocks_new,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_blocks_new (infblock.c) at /O2
+0x1000d6d0,3340,inflate_blocks,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_blocks (infblock.c) at plain /O2 (8 bytes off with /Za)
+0x1000e3e0,57,inflate_blocks_free,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_blocks_free (infblock.c) at /O2
+0x1000e420,57,inflate_codes_new,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_codes_new (infcodes.c) at /O2
+0x1000e460,1944,inflate_codes,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_codes (infcodes.c) at /O2
+0x1000ec00,20,inflate_codes_free,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_codes_free (infcodes.c) at /O2
+0x1000ec20,911,inflate_fast,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_fast (inffast.c) at /O2
+0x1000efb0,66,inflateReset,confirmed,ours,,,,same bytes as zlib 1.1.2's inflateReset (inflate.c) at /O2
+0x1000f000,72,inflateEnd,confirmed,ours,,,,same bytes as zlib 1.1.2's inflateEnd (inflate.c) at /O2
+0x1000f050,270,inflateInit2_,confirmed,ours,,,,same bytes as zlib 1.1.2's inflateInit2_ (inflate.c) at /O2
+0x1000f160,26,inflateInit_,confirmed,ours,,,,same bytes as zlib 1.1.2's inflateInit_ (inflate.c) at /O2
+0x1000f180,1072,inflate,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate (inflate.c) at /O2
+0x1000f5b0,163,inflate_trees_bits,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_trees_bits (inftrees.c) at /O2
+0x1000f660,1225,huft_build,confirmed,ours,,,,same bytes as zlib 1.1.2's huft_build (inftrees.c) at /O2
+0x1000fb30,393,inflate_trees_dynamic,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_trees_dynamic (inftrees.c) at /O2
+0x1000fcc0,46,inflate_trees_fixed,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_trees_fixed (inftrees.c) at /O2
+0x1000fcf0,306,inflate_flush,confirmed,ours,,,,same bytes as zlib 1.1.2's inflate_flush (infutil.c) at /O2
+0x1000fe30,102,init_block,confirmed,ours,,,,same bytes as zlib 1.1.2's init_block (trees.c) at /O2
+0x1000fea0,179,_tr_stored_block,confirmed,ours,,,,same bytes as zlib 1.1.2's _tr_stored_block (trees.c) at /O2
+0x1000ff60,547,_tr_flush_block,confirmed,ours,,,,same bytes as zlib 1.1.2's _tr_flush_block (trees.c) at /O2
+0x10010190,563,build_tree,confirmed,ours,,,,same bytes as zlib 1.1.2's build_tree (trees.c) at /O2
+0x100103d0,209,pqdownheap,confirmed,ours,,,,same bytes as zlib 1.1.2's pqdownheap (trees.c) at /O2
+0x100104b0,545,gen_bitlen,confirmed,ours,,,,same bytes as zlib 1.1.2's gen_bitlen (trees.c) at /O2
+0x100106e0,115,gen_codes,confirmed,ours,,,,same bytes as zlib 1.1.2's gen_codes (trees.c) at /O2
+0x10010760,111,build_bl_tree,confirmed,ours,,,,same bytes as zlib 1.1.2's build_bl_tree (trees.c) at /O2
+0x100107d0,231,scan_tree,confirmed,ours,,,,same bytes as zlib 1.1.2's scan_tree (trees.c) at /O2
+0x100108c0,613,send_all_trees,confirmed,ours,,,,same bytes as zlib 1.1.2's send_all_trees (trees.c) at /O2
+0x10010b30,1397,send_tree,confirmed,ours,,,,same bytes as zlib 1.1.2's send_tree (trees.c) at /O2
+0x100110b0,1083,compress_block,confirmed,ours,,,,same bytes as zlib 1.1.2's compress_block (trees.c) at /O2
+0x100114f0,116,set_data_type,confirmed,ours,,,,same bytes as zlib 1.1.2's set_data_type (trees.c) at /O2
+0x10011570,31,bi_reverse,confirmed,ours,,,,same bytes as zlib 1.1.2's bi_reverse (trees.c) at /O2
+0x10011590,124,bi_windup,confirmed,ours,,,,same bytes as zlib 1.1.2's bi_windup (trees.c) at /O2
+0x10011610,151,copy_block,confirmed,ours,,,,same bytes as zlib 1.1.2's copy_block (trees.c) at /O2
+0x100116b0,156,uncompress,confirmed,ours,,,,same bytes as zlib 1.1.2's uncompress (uncompr.c) at /O2
+0x10011750,19,zcalloc,confirmed,ours,,,,same bytes as zlib 1.1.2's zcalloc (zutil.c) at /O2
+0x10011770,12,zcfree,confirmed,ours,,,,same bytes as zlib 1.1.2's zcfree (zutil.c) at /O2; start missing from the TAKP list
+0x10011780,20,CRC32Generator::generateCRC32,confirmed,ours,,,,"eqgfx's name (its 0x10085740, the same code)"
+0x100117a0,58,CRC32Generator::calculateCRC32,confirmed,ours,,,,"eqgfx's name (its 0x10085760, the same code)"
+0x100117e0,5,$E2,confirmed,ours,,,,"the start-up table's entry for _fourCC (the PFS mark), calls 0x100117f0; made by PackFS_data.cpp; start missing from the TAKP list"
+0x100117f0,11,$E1,confirmed,ours,,,,_fourCC's value; made by PackFS_data.cpp; start missing from the TAKP list
+0x10011800,10,$E7,confirmed,ours,,,,"the start-up table's entry for _pfsList (static), calls 0x10011810 and 0x10011820; made by PackFS_data.cpp; start missing from the TAKP list"
+0x10011810,11,$E4,confirmed,ours,,,,_pfsList's constructor (Share<_PackFSData>); made by PackFS_data.cpp
+0x10011820,12,$E6,confirmed,ours,,,,registers _pfsList's destructor 0x10011830 with atexit; made by PackFS_data.cpp
+0x10011830,35,$E5,confirmed,ours,,,,_pfsList's destructor (static Share<_PackFSData>); made by PackFS_data.cpp; start missing from the TAKP list
+0x10011860,10,$E14,confirmed,ours,,,,"the start-up table's entry for _pfsMap, calls 0x10011870 and 0x10011890; made by PackFS_data.cpp; start missing from the TAKP list"
+0x10011870,23,$E11,confirmed,ours,,,,"_pfsMap's constructor (std::map<unsigned long, Share<_PackFSData> >); made by PackFS_data.cpp"
+0x10011890,12,$E13,confirmed,ours,,,,registers 0x100118a0 with atexit; made by PackFS_data.cpp
+0x100118a0,10,$E12,confirmed,ours,,,,_pfsMap's destructor wrapper; made by PackFS_data.cpp
+0x100118b0,243,"std::map<unsigned long,Share<_PackFSData> >::~map",confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_data.cpp; start missing from the TAKP list
+0x100119b0,171,_PackFileData::readBlock,confirmed,ours,,,,eqgfx's name (its 0x100824f0); slot 0 of the class table 0x100514c0
+0x10011a60,34,PackFS::PackFS,confirmed,ours,,,,"eqgfx's name (its 0x100825a0, the same function)"
+0x10011a90,1025,PackFS::addFileSystem,confirmed,ours,,,,eqgfx's name (its 0x100825d0)
+0x10011ea0,27,"std::pair<const unsigned long,Share<_PackFSData> >::~pair",confirmed,ours,,,,VC6's <utility>; made by PackFS_data.cpp
+0x10011ec0,437,PackFS::removeFileSystem,confirmed,ours,,,,eqgfx's name (its 0x10082b50)
+0x10012080,40,SharedString::_updateTag,confirmed,ours,,,,"the PPC client's name; eqgfx's finished name (its 0x10082d10, the same function)"
+0x100120b0,51,SharedString::SharedString,confirmed,ours,,,,"eqgfx's class (its 0x10082d40): the constructor from a path, with no path"
+0x100120f0,5,PackFile::~PackFile,confirmed,ours,,,,"eqgfx's finished name (its 0x10082d80, the same function)"
+0x10012100,666,PackFile::open,confirmed,ours,,,,"eqgfx's finished name (its 0x10082d90, the same function)"
+0x100123a0,53,PackFile::close,confirmed,ours,,,,"the Mac client's name; eqgfx's finished name (its 0x10083060, the same function)"
+0x100123e0,30,_PackFileData::~_PackFileData,confirmed,ours,,,,made by the compiler in the file of 0x100123a0
+0x10012400,208,PackFile::read,confirmed,ours,,,,"the Mac client's name; eqgfx's finished name (its 0x100830d0, the same function)"
+0x100124d0,168,"std::map<unsigned long,Share<_PackFSData> >::map",confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_data.cpp
+0x10012580,6,std::_Tree<...Share<_PackFSData>...>::iterator::operator*,confirmed,ours,,,,VC6 <xtree> (src\include\xtree); map B's is the same code; PackFile::open 0x10012100 calls it; made by PackFS_iterators.cpp
+0x10012590,168,"std::map<unsigned long,_PackFileKey>::map",confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10012640,574,std::_Tree<...Share<_PackFSData>...>::insert,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10012880,1046,std::_Tree<...Share<_PackFSData>...>::erase,confirmed,ours,,,,"erase(iterator), its lock span as the DLL's (src\include\xtree); made by PackFS_data.cpp"
+0x10012ca0,104,std::_Tree<...Share<_PackFSData>...>::find,confirmed,ours,,,,"VC6 <map> with src\include\xtree; made by PackFS_maps.cpp; std::map's find has the same code, and the linker keeps _Tree's"
+0x10012d10,234,"std::map<unsigned long,_PackFileKey>::insert",confirmed,ours,,,,"VC6 <map> with src\include\xtree, its _Tree::insert expanded in it; made by PackFS_maps.cpp"
+0x10012e00,104,std::_Tree<..._PackFileKey...>::find,confirmed,ours,,,,"VC6 <map> with src\include\xtree; made by PackFS_maps.cpp; std::map's find has the same code, and the linker keeps _Tree's"
+0x10012e70,67,std::_Tree<...Share<_PackFSData>...>::_Erase,confirmed,ours,,,,src\include\xtree; made by PackFS_data.cpp
+0x10012ec0,613,std::_Tree<...Share<_PackFSData>...>::_Insert,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013130,82,std::_Tree<...Share<_PackFSData>...>::_Lrotate,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013190,86,std::_Tree<...Share<_PackFSData>...>::_Rrotate,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x100131f0,27,std::_Tree<...Share<_PackFSData>...>::_Buynode,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013210,81,std::_Tree<...Share<_PackFSData>...>::const_iterator::_Dec,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013270,613,std::_Tree<..._PackFileKey...>::_Insert,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x100134e0,67,std::_Tree<...Share<_PackFSData>...>::const_iterator::_Inc,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013530,81,std::_Tree<..._PackFileKey...>::const_iterator::_Dec,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013590,20,SharedArray<char>::SharedArray,confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x100135b0,78,"Share<std::map<unsigned long,_PackFileKey> >::Share",confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013600,30,"Share<std::map<unsigned long,_PackFileKey> >::SharedT::`scalar deleting destructor'",confirmed,ours,,,,made by the compiler with the destructor 0x10013620
+0x10013620,348,"Share<std::map<unsigned long,_PackFileKey> >::SharedT::~SharedT",confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013780,14,std::_Tree<..._PackFileKey...>::begin,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013790,1021,std::_Tree<..._PackFileKey...>::erase,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013b90,67,std::_Tree<..._PackFileKey...>::const_iterator::_Inc,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013be0,59,std::_Tree<..._PackFileKey...>::_Erase,confirmed,ours,,,,VC6 <map> with src\include\xtree; made by PackFS_maps.cpp
+0x10013c20,86,std::_Tree<..._PackFileKey...>::iterator::operator++(int),confirmed,ours,,,,"VC6 <xtree> (src\include\xtree), _Inc expanded in it; made by PackFS_iterators.cpp"
+0x10013c80,152,"Share<std::map<unsigned long,_PackFileKey> >::operator=",confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013d20,6,Share<_PackFSData>::operator->,confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013d30,152,Share<_PackFSData>::operator=,confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013dd0,30,std::_Construct (map A's pair),confirmed,ours,,,,"VC6's <xmemory>, with map A's pair (src\include\xtree); made by PackFS_maps.cpp"
+0x10013df0,35,std::_Construct (map B's pair),confirmed,ours,,,,"VC6's <xmemory>, with map B's pair (src\include\xtree); made by PackFS_maps.cpp"
+0x10013e20,30,"std::pair<const unsigned long,Share<_PackFSData> >::`scalar deleting destructor'",confirmed,ours,,,,made by the compiler with the destructor 0x10011ea0
+0x10013e40,25,Share<_PackFSData>::SharedT::SharedT,confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013e60,30,Share<_PackFSData>::SharedT::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x10013e80
+0x10013e80,227,Share<_PackFSData>::SharedT::~SharedT,confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013f70,32,SharedArray<_PackFileKey>::SharedT::SharedT,confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013f90,30,SharedArray<_PackFileKey>::SharedT::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x10013fb0
+0x10013fb0,50,SharedArray<_PackFileKey>::SharedT::~SharedT,confirmed,ours,,,,"eqgfx's class templates (Share.h, SharedArray.h), without the checks"
+0x10013ff0,427,isDateValid,confirmed,ours,,,,our name: takes any date from 1900 to 2100
+0x100141a0,1153,displayAccountMenu,confirmed,ours,,,,"our name: SCREEN_ACCOUNT: NEW ACCOUNT, CHANGE ACCOUNT, END BILLING, EXIT"
+0x10014630,446,checkRegisterPersonInput,confirmed,ours,,,,our name: as checkNewRoomInput: looks at what was typed
+0x100147f0,669,checkRegisterAccountInput,confirmed,ours,,,,our name: as checkNewRoomInput: looks at what was typed
+0x10014a90,127,createLabeledInputField,confirmed,ours,,,,our name: as createFormInputField beside it
+0x10014b10,47,createFormInputField,confirmed,ours,,,,our name: 0x10014a90 with the form's left edge and width
+0x10014b40,220,createCheckboxGroup,confirmed,ours,,,,the TAKP list's name; a checkbox_create for each line of a RegisterEntry
+0x10014c20,240,processAccountMessages,confirmed,ours,,,,our name: takes the server's messages and shows their errors; no keyboard in it
+0x10014d10,95,saveStateBackground,confirmed,ours,,,,"our name: fills stateBackground, stateX, stateY"
+0x10014d70,53,destroyStateControl,confirmed,ours,,,,our name: destroys stateRollout or stateField
+0x10014db0,38,getStateControlText,confirmed,ours,,,,"our name: the text for stateControl, the province"
+0x10014de0,92,chooseStateControl,confirmed,ours,,,,our name: sets stateControl by the country
+0x10014e40,333,createStateControl,confirmed,ours,,,,our name: makes stateRollout or stateField by stateControl
+0x10014f90,3736,displayRegisterPersonScreen,confirmed,ours,,,,our name: SCREEN_REGISTER_PERSON
+0x10015e30,3184,displayRegisterComputerScreen,confirmed,ours,,,,our name: SCREEN_REGISTER_COMPUTER
+0x10016aa0,4408,displayRegisterAccountScreen,confirmed,ours,,,,our name: SCREEN_REGISTER_ACCOUNT
+0x10017be0,210,createPaymentCheckboxes,confirmed,ours,,,,our name: makes the checkboxes of the ways to pay
+0x10017cc0,1074,createCardForm,confirmed,ours,,,,"our name: the card's number, date and owner's address"
+0x10018100,83,createCouponField,confirmed,ours,,,,our name: makes couponField
+0x10018160,686,createPlanCheckboxes,confirmed,ours,,,,our name: makes the checkboxes of the plans
+0x10018410,154,clearBillingForm,confirmed,ours,,,,our name: empties accountBilling and destroys the form's controls
+0x100184b0,205,getBrowserPath,confirmed,ours,,,,our name: reads the browser's path from the registry; nothing attests the capital G
+0x10018580,152,launchBrowserWithURL,confirmed,ours,,,,"the TAKP list's name; starts the browser that the registry names, with the address"
+0x10018620,165,askToOpenWaitingList,confirmed,ours,,,,our name: asks and opens PREMIUM_WAITING_LIST_WEBPAGE
+0x100186d0,70,formatDate,confirmed,ours,,,,"our name: ""January 5, 2002 (Saturday)"" from dayNames and monthNames"
+0x10018720,264,showLegendsPrice,confirmed,ours,,,,our name: PREMIUM_BILLING_TEXT_SMALL_DISCOUNT and _LARGE_DISCOUNT
+0x10018830,135,launchInstallerConfig,confirmed,ours,,,,our name: as launchBrowserWithURL
+0x100188c0,4300,displayBillingFormScreen,confirmed,ours,,,,our name: the form for the way to pay
+0x10019990,848,displayChangeAccountMenu,confirmed,ours,,,,our name: SCREEN_CHANGE_ACCOUNT
+0x10019ce0,686,displayEndBillingScreen,confirmed,ours,,,,our name: SCREEN_CANCEL_ACCOUNT; its button says END BILLING
+0x10019f90,532,displayAccountHistoryScreen,confirmed,ours,,,,our name: SCREEN_ACCOUNT_HISTORY
+0x1001a1b0,380,processAccountHistory,confirmed,ours,,,,our name: SISAMSG_HISTORY
+0x1001a330,635,displayBillingChoiceScreen,confirmed,ours,,,,our name: a choice of two
+0x1001a5b0,141,displayBillingScreen,confirmed,ours,,,,"our name: shows one of the two screens of the billing, choice or form"
+0x1001a640,757,showLegendsOnlyDialog,confirmed,ours,,,,our name: ABOUT_PREMIUM_INFO: the server is for Legends only
+0x1001a940,96,askToBuyLegends,confirmed,ours,,,,our name: asks somebody on the waiting list for Legends
+0x1001a9a0,100,openChatLogFile,confirmed,ours,,,,our name: opens chatLogFile
+0x1001aa10,156,toggleChatLogFile,confirmed,ours,,,,"the TAKP list's name; opens chat.txt when it is closed, closes it when it is open"
+0x1001aab0,181,writeChatMessageToFile,confirmed,ours,,,,the TAKP list's name; writes a chat line with date and time to chat.txt
+0x1001ab70,381,writeJournalLine,confirmed,ours,,,,our name: one line into journal.txt
+0x1001acf0,120,showTimeInChat,confirmed,ours,,,,our name: saves nothing
+0x1001ad70,50,clearTypedLines,confirmed,ours,,,,our name: empties typedLines
+0x1001adb0,151,addReplyName,confirmed,ours,,,,"our name: who sent a private message, for #reply"
+0x1001ae50,18,getLastReplyName,confirmed,ours,,,,our name: who sent the last one
+0x1001ae70,42,getNextReplyName,confirmed,ours,,,,"our name: the names one after the other, for the Tab key"
+0x1001aea0,323,updateRoomList,confirmed,ours,,,,our name: the rooms
+0x1001aff0,184,sortPeopleByName,confirmed,ours,,,,our name: by name
+0x1001b0b0,166,sortPeopleByNumber,confirmed,ours,,,,our name: by number
+0x1001b160,38,sortPeople,confirmed,ours,,,,our name: one of the two
+0x1001b190,1285,updatePeopleList,confirmed,ours,,,,our name: the people
+0x1001b6a0,465,handleChatServerMessages,confirmed,ours,,,,our name: takes the server's messages; no events of the screen in it
+0x1001b880,138,addTypedLine,confirmed,ours,,,,"our name: adds a line to typedLines, as addReplyName does to replyNames"
+0x1001b910,47,clearReplyNames,confirmed,ours,,,,our name: forgets them
+0x1001b940,65,normalizeSpaces,confirmed,ours,,,,the TAKP list's name; cuts a run of spaces down to two
+0x1001b990,69,lowerCaseIfShouting,confirmed,ours,,,,our name: small letters when half of the line is capitals; sends nothing
+0x1001b9e0,150,processReplyCommand,confirmed,ours,,,,"the TAKP list's name; acts on ""#reply"""
+0x1001ba80,163,processVersionCommand,confirmed,ours,,,,"the TAKP list's name; acts on ""#version"""
+0x1001bb30,184,enterChatServer,confirmed,ours,,,,our name: the counterpart of leaveChatServer 0x1001bbf0
+0x1001bbf0,66,leaveChatServer,confirmed,ours,,,,our name: back to the login server
+0x1001bc40,2555,displayChatScreen,confirmed,ours,,,,our name: SCREEN_CHAT and SCREEN_ADMIN_CHAT
+0x1001c640,116,showChatMessage,confirmed,ours,,,,"our name: a message, not a screen"
+0x1001c6c0,103,copyAdapterDescriptions,confirmed,ours,,,,our name: copies them from eqgame's record; it loads nothing
+0x1001c730,121,fillLanguageNames,confirmed,ours,,,,our name: fills languageNames; no options
+0x1001c7b0,139,fillLanguageList,confirmed,ours,,,,our name: beside fillLanguageNames
+0x1001c840,131,fillAdapterList,confirmed,ours,,,,our name: beside fillLanguageList
+0x1001c8d0,594,showAdapterDialog,confirmed,ours,,,,our name: the dialog for the display adapter
+0x1001cb30,64,getLanguageFromName,confirmed,ours,,,,"our name: returns a LANGUAGE_ word, as GetLanguageFromNumber does"
+0x1001cb70,37,countAvailableLanguages,confirmed,ours,,,,the TAKP list's name; counts the languages for which isLanguageAvailable is true
+0x1001cba0,703,showLanguageDialog,confirmed,ours,,,,our name: the dialog for the language
+0x1001ce60,118,loadSavedAdapter,confirmed,ours,,,,our name: reads eqdevice.txt
+0x1001cee0,650,GetIniRaceName,confirmed,ours,,,,"our name: eqgame 0x004a4418, settled in the checklist"
+0x1001d170,156,GetEQClientIniFlag,confirmed,ours,,,,"our name: eqgame 0x0055b947, settled in the checklist"
+0x1001d210,27,SetEQClientIniValue,confirmed,ours,,,,"our name: writes one key of eqclient.ini; our name, to match GetEQClientIniFlag"
+0x1001d230,140,GetEQClientIniNumber,confirmed,ours,,,,our name: the same as GetEQClientIniFlag for a number; our name
+0x1001d2c0,108,GetNewPCIniFlag,confirmed,ours,,,,"our name: eqgame 0x004a42a3, settled in the checklist"
+0x1001d330,139,SetNewPCIniFlag,confirmed,ours,,,,our name: the writing half of GetNewPCIniFlag; our name
+0x1001d3c0,1738,loadDefaultOptions,confirmed,ours,,,,our name: reads luclindefaults.txt
+0x1001da90,189,areOptionsMissing,confirmed,ours,,,,our name: 1 when eqclient.ini has no choice of models yet
+0x1001db50,1498,loadOptions,confirmed,ours,,,,our name: fills gameOptions from eqclient.ini
+0x1001e130,1232,saveOptions,confirmed,ours,,,,our name: writes gameOptions; today it shares its name with 0x100209b0
+0x1001e600,26,getSystemMemoryInMegabytes,confirmed,ours,,,,the TAKP list's name; dwTotalPhys of GlobalMemoryStatus in MB
+0x1001e620,5636,displayModelOptionsScreen,confirmed,ours,,,,our name: the screen with a box for each race and sex
+0x1001fc30,71,isWindowsXP,confirmed,ours,,,,the TAKP list's name; true for version 5.1
+0x1001fc80,3362,displayGraphicsOptionsScreen,confirmed,ours,,,,our name: the screen for graphics and sound
+0x100209b0,136,displayOptionsScreens,confirmed,ours,,,,our name: shows the two screens by turns and saves
+0x10020a40,330,processGuildForm,confirmed,ours,,,,our name: SISAMSG_GUILD
+0x10020b90,116,processGuildList,confirmed,ours,,,,our name: SISAMSG_LIST_GUILDS; no zones in it
+0x10020c10,384,fillGuildList,confirmed,ours,,,,our name: puts guildRows into the list
+0x10020d90,958,displayGuildListScreen,confirmed,ours,,,,our name: SCREEN_GUILDS: the guild applications; as fillGuildList and processGuildList
+0x10021150,679,createGuildForm,confirmed,ours,,,,our name: makes guildFields and guildStatusRollout
+0x10021400,229,sendGuildForm,confirmed,ours,,,,our name: SISAMSG_SAVE_GUILD
+0x100214f0,68,destroyGuildForm,confirmed,ours,,,,our name: destroys guildFields and guildStatusRollout
+0x10021540,732,displayGuildFormScreen,confirmed,ours,,,,our name: SCREEN_GUILD_FORM
+0x10021820,557,displaySplashScreen,confirmed,ours,,,,"the TAKP list's name; shows pauseAndPlaySplash1.bmp and verant.bmp, 5 seconds each"
+0x10021a50,928,displayStartMenu,confirmed,ours,,,,our name: SCREEN_START_MENU; nothing of Luclin in it
+0x10021df0,184,drawNextCreditLine,confirmed,ours,,,,our name: draws into creditsLineImage
+0x10021eb0,908,displayCreditsScreen,confirmed,ours,,,,the TAKP list's name; scrolls the text of credits.txt
+0x10022240,256,showConnectingScreen,confirmed,ours,,,,our name: CONNECT_LOGIN and PLEASE_WAIT on the start picture
+0x10022340,16,endConnectingScreen,confirmed,ours,,,,"our name: called once, after 0x10022240"
+0x10022350,140,attemptLogin,confirmed,ours,,,,the TAKP list's name; connects and sends name and password; false when it can't
+0x100223e0,120,submitNewPIN,confirmed,ours,,,,our name: as submitNextCode
+0x10022460,57,submitNextCode,confirmed,ours,,,,our name: sends SISAMSG_NEXT_CODE; checks only that it isn't empty
+0x100224a0,206,processLoginMessages,confirmed,ours,,,,our name: SisaLoginMsgLoop and the text of its message
+0x10022570,161,loadLastLoginName,confirmed,ours,,,,our name: equname.txt has the name of the last login
+0x10022620,45,clearStatusMessage,confirmed,ours,,,,our name: puts statusBackground back
+0x10022650,82,showStatusMessage,confirmed,ours,,,,our name: the pair of clearStatusMessage
+0x100226b0,1716,displayLoginScreen,confirmed,ours,,,,the TAKP list's name; EQKlogin.bmp with the fields for name and password
+0x10022d70,1044,displayPINChangeScreen,confirmed,ours,,,,"the TAKP list's name; asks twice for the ""New pin (8 numbers max)"""
+0x10023190,783,displayNextCodeScreen,confirmed,ours,,,,our name: SCREEN_NEXT_CODE; no PIN in it
+0x100234a0,10,$E4,confirmed,ours,,,,the compiler's start-up function for keyboard 0x1007fe58: calls the next two that belong to it; made by DllMain_data.cpp; start missing from the TAKP list
+0x100234b0,13,$E1,confirmed,ours,,,,the compiler's start-up function for keyboard 0x1007fe58: its constructor; made by DllMain_data.cpp
+0x100234c0,12,$E3,confirmed,ours,,,,the compiler's start-up function for keyboard 0x1007fe58: registers its destructor with atexit; made by DllMain_data.cpp
+0x100234d0,10,$E2,confirmed,ours,,,,the compiler's start-up function for keyboard 0x1007fe58: its destructor; made by DllMain_data.cpp
+0x100234e0,10,$E9,confirmed,ours,,,,the compiler's start-up function for eqText 0x1007ff60: calls the next two that belong to it; made by DllMain_data.cpp; start missing from the TAKP list
+0x100234f0,10,$E6,confirmed,ours,,,,the compiler's start-up function for eqText 0x1007ff60: its constructor; made by DllMain_data.cpp
+0x10023500,12,$E8,confirmed,ours,,,,the compiler's start-up function for eqText 0x1007ff60: registers its destructor with atexit; made by DllMain_data.cpp
+0x10023510,1,$E7,confirmed,ours,,,,"the compiler's start-up function for eqText 0x1007ff60: its destructor, which does nothing; made by DllMain_data.cpp; start missing from the TAKP list"
+0x10023520,10,$E14,confirmed,ours,,,,the compiler's start-up function for pcDelay 0x101805a0: calls the next two that belong to it; made by DllMain_data.cpp; start missing from the TAKP list
+0x10023530,10,$E11,confirmed,ours,,,,the compiler's start-up function for pcDelay 0x101805a0: its constructor; made by DllMain_data.cpp
+0x10023540,12,$E13,confirmed,ours,,,,the compiler's start-up function for pcDelay 0x101805a0: registers its destructor with atexit; made by DllMain_data.cpp
+0x10023550,10,$E12,confirmed,ours,,,,the compiler's start-up function for pcDelay 0x101805a0: its destructor; made by DllMain_data.cpp
+0x10023560,85,cleanupGraphicsAndWindow,confirmed,ours,,,,"the TAKP list's name; releases the surface and DirectDraw, closes the keyboard, destroys the window"
+0x100235c0,2723,cleanupGameResources,confirmed,ours,,,,our name: the counterpart of initializeGameResources
+0x10024070,3,alwaysTrue,confirmed,ours,,,,our name: only gives back true; nothing says what it was meant to check
+0x10024080,4641,initializeGameResources,confirmed,ours,,,,"the TAKP list's name; opens the pack files, makes the window, starts the keyboard and DirectDraw; the pair of cleanupGameResources"
+0x100252b0,41,clearBadServerAddress,confirmed,ours,,,,"our name: an address that doesn't begin with eqworld- becomes ""none"""
+0x100252e0,24,dll_main,export,ours,,,,
+0x10025300,2484,new_dll_main,export,ours,,,,
+0x10025cc0,233,findCdDriveAndSetIntroPath,confirmed,ours,,,,the TAKP list's name; looks for a drive that is DRIVE_CDROM and puts eqintro.smk on it into introPath
+0x10025db0,520,playIntroVideo,confirmed,ours,,,,the TAKP list's name; plays eqintro.smk
+0x10025fc0,343,drawNextVideoFrame,confirmed,ours,,,,our name: as drawNextCreditLine
+0x10026120,544,displayTextFile,confirmed,ours,,,,our name: shows a text file
+0x10026340,1112,displayLicenseFile,confirmed,ours,,,,our name: as displayTextFile
+0x100267a0,258,displayLicenseAgreements,confirmed,ours,,,,the TAKP list's name; shows amend_license.txt and license.txt; true when both were accepted
+0x100268b0,571,displayTextFileConnected,confirmed,ours,,,,our name: the same while it takes the server's messages
+0x10026af0,329,checkAndDisplayNewsUpdates,confirmed,ours,,,,the TAKP list's name; shows eqnews.txt when its sum is not the one in equchk.txt
+0x10026c40,120,clearServerMessage,confirmed,ours,,,,our name: empties serverMessageLine
+0x10026cc0,304,showExpansionStatus,confirmed,ours,,,,"our name: KUNARK_ENABLED and the others, from accountExpansions"
+0x10026df0,95,showServerMessage,confirmed,ours,,,,our name: text into serverMessageLine
+0x10026e50,81,findServerByAddress,confirmed,ours,,,,our name: compares ServerInfo.address
+0x10026eb0,601,updateServerLists,confirmed,ours,,,,the TAKP list's name
+0x10027110,310,sortServersByName,confirmed,ours,,,,our name: serverSort 0
+0x10027250,327,sortServersByPlayers,confirmed,ours,,,,our name: serverSort 1
+0x100273a0,41,sortServers,confirmed,ours,,,,our name: one of the two by serverSort
+0x100273d0,220,saveLoadServerOptions,confirmed,ours,,,,the TAKP list's name
+0x100274b0,8,getExpansionFlags,confirmed,ours,,,,our name: always called with accountExpansions
+0x100274c0,116,getExpansionColor,confirmed,ours,,,,our name: the same
+0x10027540,112,getExpansionText,confirmed,ours,,,,our name: the same
+0x100275b0,6,getExpansionScreen,confirmed,ours,,,,our name: gives SCREEN_EXPANSION_KEY
+0x100275c0,6,getExpansionButtonText,confirmed,ours,,,,"our name: gives SISATEXT_CHANGERBUTTON, ""REGISTER EXPANSION"""
+0x100275d0,3164,displayServerSelectionScreen,confirmed,ours,,,,the TAKP list's name
+0x10028230,1891,displayCharacterTransferScreen,confirmed,ours,,,,our name: SCREEN_CHARACTER_TRANSFER
+0x100289a0,419,processTransferServerList,confirmed,ours,,,,our name: SISAMSG_LIST_TRANSFER_SERVERS
+0x10028b50,509,processGameServerList,confirmed,ours,,,,our name: SISAMSG_LIST_EQSERVERS
+0x10028d50,589,displayVoteScreen,confirmed,ours,,,,"our name: voteText, SISAMSG_VOTE"
+0x10028fa0,57,countExpansions,confirmed,ours,,,,our name: counts bits of accountExpansions; no servers in it
+0x10028fe0,88,createTwoExpansionButtons,confirmed,ours,,,,our name: called only by 0x10029170
+0x10029040,126,createThreeExpansionButtons,confirmed,ours,,,,our name: the same
+0x100290c0,164,createFourExpansionButtons,confirmed,ours,,,,our name: the same
+0x10029170,472,createExpansionUpgradeButtons,confirmed,ours,,,,the TAKP list's name
+0x10029350,439,displayExpansionChoiceScreen,confirmed,ours,,,,our name: SCREEN_EXPANSIONS
+0x10029510,1446,displayKunarkUpgradeScreen,confirmed,ours,,,,"our name: SCREEN_KUNARK; a key, no news"
+0x10029ac0,1346,displayVeliousUpgradeScreen,confirmed,ours,,,,the TAKP list's name
+0x1002a010,1450,displayLuclinUpgradeScreen,confirmed,ours,,,,the TAKP list's name
+0x1002a5c0,1318,displayTrilogyUpgradeScreen,confirmed,ours,,,,our name: SCREEN_TRILOGY; as the other three
+0x1002aaf0,2202,displayExpansionKeyScreen,confirmed,ours,,,,our name: SCREEN_EXPANSION_KEY
+0x1002b390,254,showWaitScreen,confirmed,ours,,,,our name: a text and PLEASE_WAIT on the start picture; for chat too
+0x1002b490,274,ConfigFile::ConfigFile,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059058)
+0x1002b5b0,30,ConfigFile::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x1002b5d0
+0x1002b5d0,80,ConfigFile::~ConfigFile,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059058)
+0x1002b620,71,ConfigFile::getConfigText,confirmed,ours,,,,our name: the text behind a key; the pair of getConfigValue
+0x1002b670,36,ConfigFile::getConfigValue,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b6a0,534,ConfigFile::updateConfigValue,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b8c0,71,getConfigFileReader,confirmed,ours,,,,"the TAKP list's name; gives the one ConfigFile, which its first call makes"
+0x1002b910,76,ConfigFile::findConfigKeyValue,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b960,78,ConfigFile::parseConfigValue,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002b9b0,97,ConfigFile::ExtractConfigString,confirmed,ours,,,,"two functions with the same code, the linker kept one: ConfigFile::ExtractConfigString (our name, after the other) and HostList::ExtractConfigString (the PPC client's name), which 0x10030320 calls"
+0x1002ba20,210,ConfigFile::cleanupConfigBuffer,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059058)
+0x1002bb00,10,$E4,confirmed,ours,,,,"the compiler's start-up function for host 0x101eb1f0: the start-up table's entry, calls 0x1002bb10 and 0x1002bb20; made by HostList_data.cpp; start missing from the TAKP list"
+0x1002bb10,10,$E1,confirmed,ours,,,,the compiler's start-up function for host 0x101eb1f0: its constructor; made by HostList_data.cpp
+0x1002bb20,12,$E3,confirmed,ours,,,,the compiler's start-up function for host 0x101eb1f0: registers 0x1002bb30 with atexit; made by HostList_data.cpp
+0x1002bb30,10,$E2,confirmed,ours,,,,the compiler's start-up function for host 0x101eb1f0: its destructor; made by HostList_data.cpp; start missing from the TAKP list
+0x1002bb40,28,convertWideStringToBytes,confirmed,ours,,,,our name: no code page is used
+0x1002bb60,2311,isLanguageAvailable,confirmed,ours,,,,our name: returns whether the language's files are there; countAvailableLanguages counts with it
+0x1002c470,211,getLocalizedImageName,confirmed,ours,,,,our name: a picture's name with the language in front
+0x1002c550,323,getLocalizedFileName,confirmed,ours,,,,our name: the same for a file; no path in it
+0x1002c6a0,30,UTF8_charSize,confirmed,ours,,,,the Mac client's name: its function uses the same table
+0x1002c6c0,86,UTF8_charValid,confirmed,ours,,,,the PPC client's name
+0x1002c720,44,UTF8_valid,confirmed,ours,,,,the Mac client's name
+0x1002c750,206,IncommingConvert,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002c820,98,UTF8_encodeChar,confirmed,ours,,,,our name: writes one letter as UTF-8
+0x1002c890,157,OutgoingConvert,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002c930,252,SisaOpenCommsDomain,confirmed,ours,,,,the DLL's own log texts
+0x1002ca30,240,SisaOpenComms,confirmed,ours,,,,the DLL's own log texts
+0x1002cb20,27,sendNetworkCommand,confirmed,ours,,,,the TAKP list's name
+0x1002cb40,31,sendPackedMessage,confirmed,ours,,,,our name: sends what was put together since pack_begin; it answers nothing
+0x1002cb60,11,hasActiveConnection,confirmed,ours,,,,the TAKP list's name
+0x1002cb70,31,receiveMessage,confirmed,ours,,,,our name: the next message of the connection
+0x1002cb90,90,closeNetworkConnection,confirmed,ours,,,,the TAKP list's name
+0x1002cbf0,490,SisaServerConnect,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002cde0,50,closeNetworkLibrary,confirmed,ours,,,,our name: closes the connection and stops the library; closeNetworkConnection only closes the connection
+0x1002ce20,151,SisaConnectToServer,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002cec0,397,SisaSendLoginRequest,confirmed,ours,,,,"the Mac client's name, by its place: SisaTransparentLogin calls it"
+0x1002d050,96,sendNextCodeToServer,confirmed,ours,,,,the TAKP list's name
+0x1002d0b0,96,sendNewPINToServer,confirmed,ours,,,,our name: as sendNextCodeToServer 0x1002d050 does with the code
+0x1002d110,246,SisaTransparentLogin,confirmed,ours,,,,the DLL's own log text
+0x1002d210,50,attemptLoginWithCredentials,confirmed,ours,,,,the TAKP list's name
+0x1002d250,3,attemptLoginWithSession,confirmed,ours,,,,our name: gets the session of the login record and gives back false; the pair of attemptLoginWithCredentials
+0x1002d260,156,enterChatRoom,confirmed,ours,,,,our name: asks for the room at a place of the list
+0x1002d300,95,sendRoomPassword,confirmed,ours,,,,our name: the password for passwordRoomName
+0x1002d360,1292,SisaLoginMsgLoop,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002d870,1267,SisaServerMsgLoop,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002dd70,440,SisaChatText,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002df30,68,GetLanguageFromNumber,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002df80,193,sendChatMessage,confirmed,ours,,,,the TAKP list's name
+0x1002e050,226,initializeChatSystem,confirmed,ours,,,,the TAKP list's name
+0x1002e140,137,cleanupChatSystem,confirmed,ours,,,,the TAKP list's name
+0x1002e1d0,340,handleTracertCompletion,confirmed,ours,,,,the TAKP list's name
+0x1002e330,2642,processChatNetworkMessages,confirmed,ours,,,,the TAKP list's name
+0x1002ed90,16,freeMemoryIfNotNull,confirmed,ours,,,,the TAKP list's name
+0x1002eda0,216,loadTextFileAsWideString,confirmed,ours,,,,the TAKP list's name
+0x1002ee80,102,sendNewRoomRequest,confirmed,ours,,,,our name: sends the request for a new room; no login in it
+0x1002eef0,70,sendPasswordChangeToServer,confirmed,ours,,,,the TAKP list's name
+0x1002ef40,70,SisaRequestPlayGame,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002ef90,70,SisaIsPlayerInGame,confirmed,ours,,,,"the Mac client's name, same code"
+0x1002efe0,11,resetNewRoomKind,confirmed,ours,,,,our name: sets newRoomKind to 0
+0x1002eff0,33,clearIfOnlySpaces,confirmed,ours,,,,our name: empties a text of nothing but spaces; trims nothing
+0x1002f020,43,clearIfOnlySpaces,confirmed,ours,,,,our name: the same for a wide text
+0x1002f050,421,sendRequestedFile,confirmed,ours,,,,our name: sends the server the end of a file that it names
+0x1002f200,802,executeTracertCommand,confirmed,ours,,,,the TAKP list's name
+0x1002f530,69,requestCharacterTransfer,confirmed,ours,,,,our name: asks to move the characters from one server to another
+0x1002f580,30,checkCpuidSupport,confirmed,ours,,,,our name: written as the other names with Cpu
+0x1002f5a0,103,identifyCpuMaker,confirmed,ours,,,,our name: returns a CPUMAKER_ word and fills cpuMaker; the maker's name as text comes from getCpuVendorString
+0x1002f610,96,readIntelFeatures,confirmed,ours,,,,our name: eqgfx_dx8.dll's readIntelFeatures
+0x1002f670,84,readAMDFeatures,confirmed,ours,,,,our name: eqgfx_dx8.dll's readAMDFeatures
+0x1002f6d0,23,getCpuCycleCount,confirmed,ours,,,,the TAKP list's name
+0x1002f6f0,91,measureCpuMhz,confirmed,ours,,,,the TAKP list's name
+0x1002f750,133,initializeCpuInfo,confirmed,ours,,,,our name: written as the other names with Cpu
+0x1002f7e0,107,getCpuSpeedChoice,confirmed,ours,,,,our name: line of the registration form menu
+0x1002f850,43,wincpuidsupport,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002f880,83,wincpuid,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002f8e0,168,wincpufeatures,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002f990,53,check_clone,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002f9d0,68,check_8086,confirmed,ours,,,,"our name: Intel's CPU sample code, by a web search's summary of cpuid.c (fermimn.edu.it; page not read): called in this order"
+0x1002fa20,67,check_80286,confirmed,ours,,,,"our name: Intel's CPU sample code, by a web search's summary of cpuid.c (fermimn.edu.it; page not read): called in this order"
+0x1002fa70,71,check_80386,confirmed,ours,,,,"our name: Intel's CPU sample code, by a web search's summary of cpuid.c (fermimn.edu.it; page not read): called in this order"
+0x1002fac0,184,check_IDProc,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x1002fb80,19,countGraphicsCard,confirmed,ours,,,,our name; start missing from the TAKP list
+0x1002fba0,87,packGraphicsCard,confirmed,ours,,,,our name: DirectDraw callback
+0x1002fc00,49,packGraphicsCards,confirmed,ours,,,,our name: number of graphics cards and each of them
+0x1002fc40,22,getTotalPhysicalMemory,confirmed,ours,,,,the TAKP list's name
+0x1002fc60,87,getMemoryChoice,confirmed,ours,,,,our name: line of the registration form menu
+0x1002fcc0,607,loadHardwareInfoFromIni,confirmed,ours,,,,the TAKP list's name
+0x1002ff20,207,getCpuVendorString,confirmed,ours,,,,the TAKP list's name
+0x1002fff0,806,collectAndSendSystemInfo,confirmed,ours,,,,the TAKP list's name
+0x10030320,575,HostList::ReadConfigFile,confirmed,ours,,,,"the Mac client's name, same code"
+0x10030560,29,HostList::releaseConfigFileContent,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059718)
+0x10030580,81,HostList::findSectionContentStart,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059718)
+0x100305e0,91,HostList::HostList,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059718)
+0x10030640,30,HostList::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x10030660
+0x10030660,99,HostList::~HostList,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059718)
+0x100306d0,102,HostList::SetLoginHost,confirmed,ours,,,,"the Mac client's name, same code"
+0x10030740,105,HostList::SetRegistrationHost,confirmed,ours,,,,"the Mac client's name, same code"
+0x100307b0,22,pack_begin,confirmed,ours,,,,"the Mac client's name, same code"
+0x100307d0,32,pack_byte,confirmed,ours,,,,our name: adds a byte
+0x100307f0,32,pack_long,confirmed,ours,,,,"the Mac client's name, same code"
+0x10030810,102,pack_string,confirmed,ours,,,,"the Mac client's name, same code"
+0x10030880,54,pack_bytes,confirmed,ours,,,,our name: adds bytes as they are
+0x100308c0,20,unpack_begin,confirmed,ours,,,,"the Mac client's name, same code"
+0x100308e0,34,unpack_byte,confirmed,ours,,,,our name: the next byte
+0x10030910,35,unpack_word,confirmed,ours,,,,our name: the next 2 bytes
+0x10030940,34,unpack_long,confirmed,ours,,,,"the Mac client's name, same code"
+0x10030970,97,unpack_string,confirmed,ours,,,,"the Mac client's name, same code"
+0x100309e0,159,unpack_compressed_string,confirmed,ours,,,,our name: the next text that may be compressed
+0x10030a80,57,unpack_bytes,confirmed,ours,,,,our name: copies the next bytes
+0x10030ac0,5,$E2,confirmed,ours,,,,the compiler's start-up function for premiumInfo 0x10294168: the start-up table's jump to 0x10030ad0; made by Registration_data.cpp; start missing from the TAKP list
+0x10030ad0,30,$E1,confirmed,ours,,,,"the compiler's start-up function for premiumInfo 0x10294168: its constructor, with {0, -1, true, false}; made by Registration_data.cpp; start missing from the TAKP list"
+0x10030af0,136,parseIntegerFromBuffer,confirmed,ours,,,,the TAKP list's name
+0x10030b80,162,extractNextLine,confirmed,ours,,,,the TAKP list's name
+0x10030c30,27,freeRegStrings,confirmed,ours,,,,our name: deletes regStrings
+0x10030c50,400,beginRegistration,confirmed,ours,,,,"our name: SISAMSG_REGISTER: empties accountRegistration, loads s989reg.txt, reads the plans; no servers in it"
+0x10030de0,812,processRegistrationMessages,confirmed,ours,,,,"our name: the message loop of the account pages, called by 0x10014c20 and 0x10019ce0"
+0x10031110,145,trimAndEncodeSpaces,confirmed,ours,,,,our name: inner spaces become one '+'
+0x100311b0,205,sendRegistration,confirmed,ours,,,,our name: SISAMSG_SEND_REGISTRATION
+0x10031280,91,sendBilling,confirmed,ours,,,,our name: SISAMSG_SEND_BILLING
+0x100312e0,91,sendCouponBilling,confirmed,ours,,,,our name: SISAMSG_SEND_COUPON_BILLING
+0x10031340,25,requestCouponValue,confirmed,ours,,,,our name: the answer is SISAMSG_COUPON_VALUE
+0x10031360,9,sendEndBilling,confirmed,ours,,,,our name: SISAMSG_END_BILLING
+0x10031370,35,requestAccountHistory,confirmed,ours,,,,our name: SISAMSG_REQUEST_HISTORY
+0x100313a0,9,requestPlans,confirmed,ours,,,,our name: asks for prices and plans; registers nothing
+0x100313b0,9,requestRegistrationReport,confirmed,ours,,,,our name: SISAMSG_REQUEST_REPORT_REGISTER
+0x100313c0,48,requestGameServerList,confirmed,ours,,,,our name: the answer goes to processGameServerList
+0x100313f0,51,requestTransferServerList,confirmed,ours,,,,our name: SISAMSG_LIST_TRANSFER_SERVERS
+0x10031430,30,RegisterEntry::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x10031520
+0x10031450,85,RegisterEntry::RegisterEntry,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059730)
+0x100314b0,51,RegisterEntry::addItemToList,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059730)
+0x100314f0,16,RegisterEntry::getItemByIndex,confirmed,ours,,,,the TAKP list's name; the class name is the DLL's own (type record 0x10059730)
+0x10031500,4,RegisterEntry::getName,confirmed,ours,,,,our name: gives RegisterEntry.name
+0x10031510,14,RegisterEntry::getNextItem,confirmed,ours,,,,our name: the next choice
+0x10031520,76,RegisterEntry::~RegisterEntry,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059730)
+0x10031570,20,RegStrings::RegStrings,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059750)
+0x10031590,30,RegStrings::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x100315b0
+0x100315b0,57,RegStrings::~RegStrings,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059750)
+0x100315f0,179,RegStrings::readTextFile,confirmed,ours,,,,our name: reads s989reg.txt; no registry in it
+0x100316b0,245,RegStrings::loadEntries,confirmed,ours,,,,our name: reads the entries of s989reg.txt
+0x100317b0,16,RegStrings::getEntry,confirmed,ours,,,,our name: the entry with a number
+0x100317c0,114,ChatList::clearChatData,confirmed,ours,,,,the TAKP list's name; the class name is ours
+0x10031840,12,ChatList::ChatList,confirmed,ours,,,,the class name is ours
+0x10031850,171,ChatList::addChatEntry,confirmed,ours,,,,the TAKP list's name; the class name is ours
+0x10031900,105,ChatList::updateChatEntry,confirmed,ours,,,,the TAKP list's name; the class name is ours
+0x10031970,102,ChatList::updateChatEntry,confirmed,ours,,,,the TAKP list's name; the class name is ours
+0x100319e0,243,ChatList::removeChatEntry,confirmed,ours,,,,the TAKP list's name; the class name is ours
+0x10031ae0,56,ChatList::findChatEntryIndex,confirmed,ours,,,,our name: the class's other methods say ChatEntry
+0x10031b20,5313,LocalizedText::LocalizedText,confirmed,ours,,,,the class name is ours
+0x10032ff0,617,LocalizedText::reloadTexts,confirmed,ours,,,,our name: loads the texts anew after the language has changed; the constructor does it the first time
+0x10033260,118,LocalizedText::convertTextBufferToWideStrings,confirmed,ours,,,,the TAKP list's name; the class name is ours
+0x100332e0,253,wincpuspeed,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100333e0,219,GetBSFCpuSpeed,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100334c0,557,GetRDTSCCpuSpeed,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100336f0,32,GetCmosTick,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x10033710,42,cpuTimeStamp,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x10033740,340,GetCmosCpuSpeed,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100338a0,52,diffTime64,confirmed,ours,,,,"our name: Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), the same code: c-plusplus.net thread 39024"
+0x100338e0,124,showErrorMessageAndExit,confirmed,ours,,,,"our name: a message box, not a screen"
+0x10033960,1,logMessage,confirmed,ours,,,,"our name: Comms, DllMain and Fonts give it their log texts; empty in this DLL"
+0x10033970,15,CachedFont::CachedFont,confirmed,ours,,,,the class name is ours
+0x10033980,24,CachedFont::~CachedFont,confirmed,ours,,,,the class name is ours
+0x100339a0,45,CachedFont::create,confirmed,ours,,,,our name: CreateFontIndirect; Windows has a macro CreateFont
+0x100339d0,229,CachedFont::matches,confirmed,ours,,,,our name: compares the settings
+0x10033ac0,120,fontmanager_get,confirmed,ours,,,,"our name: gives the only one, makes it the first time"
+0x10033b40,39,fontmanager_destroy,confirmed,ours,,,,our name: frees it
+0x10033b70,32,FontManager::FontManager,confirmed,ours,,,,"the class name is from the DLL's own text ""Could not create the font manager object."""
+0x10033b90,82,FontManager::~FontManager,confirmed,ours,,,,"the class name is from the DLL's own text ""Could not create the font manager object."""
+0x10033bf0,173,FontManager::getFont,confirmed,ours,,,,our name: fills a LOGFONT and calls 0x10033ca0
+0x10033ca0,157,FontManager::getFontFor,confirmed,ours,,,,our name: finds the font with these settings or makes it
+0x10033d40,372,FontManager::getFontSettings,confirmed,ours,,,,"our name; the class name is from the DLL's own text ""Could not create the font manager object."""
+0x10033ec0,524,UIKeyboard::open,confirmed,ours,,,,our name: starts reading; the Release is in close
+0x100340d0,58,UIKeyboard::close,confirmed,ours,,,,our name: lets go of the keyboard
+0x10034110,507,UIKeyboard::getKeyEvent,confirmed,ours,,,,our name: gives a UIKeyEvent
+0x10034310,66,UIKeyboard::getCharacter,confirmed,ours,,,,"our name: takes a UIKeyEvent, not a key code"
+0x10034360,15,initializeLinkedList,confirmed,ours,,,,the TAKP list's name
+0x10034370,110,insertLinkedListNodeAfter,confirmed,ours,,,,"our name: behind a node, or at the end"
+0x100343e0,120,insertLinkedListNodeBefore,confirmed,ours,,,,"our name: before a node, or at the start"
+0x10034460,71,removeLinkedListNode,confirmed,ours,,,,our name: like the other two
+0x100344b0,33,clearLinkedList,confirmed,ours,,,,the TAKP list's name
+0x100344e0,43,decompressData,confirmed,ours,,,,our name: calls lzo1x_decompress
+0x10034510,570,lzo1x_decompress,confirmed,ours,,,,the library's name
+0x10034750,35,getVersionString,confirmed,ours,,,,the TAKP list's name
+0x10034780,42,DelayedMessage::DelayedMessage,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059c40)
+0x100347b0,30,DelayedMessage::`scalar deleting destructor',confirmed,ours,,,,made by the compiler with the destructor 0x100347d0
+0x100347d0,7,DelayedMessage::~DelayedMessage,confirmed,ours,,,,the class name is the DLL's own (type record 0x10059c40)
+0x100347e0,53,DelayedMessage::Insert,confirmed,ours,,,,"the Mac client's name, same code"
+0x10034820,16,DelayedMessage::Get,confirmed,ours,,,,"the Mac client's name, same code"
+0x10034830,247,fast_malloc_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561030
+0x10034930,91,fast_malloc_destroy,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561150
+0x10034990,102,fast_malloc,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005611b0
+0x10034a00,353,fast_malloc_raw,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561220
+0x10034b70,78,fast_free,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005613b0
+0x10034bc0,270,rdp_resort,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055ba20
+0x10034cd0,91,rdp_unlock,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055bb30
+0x10034d30,118,rdp_enqueue_arrival,confirmed,ours,,,,the Mac client's name
+0x10034db0,625,rdp_handle_complete_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055bb90
+0x10035030,591,rdp_handle_connection_recv,confirmed,ours,,,,"our name: the second half of rdp_handle_data_recv, for a packet whose connection is known"
+0x10035280,1330,rdp_handle_data_recv,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055be40
+0x100357c0,1017,rdp_handle_icmp_recv,confirmed,ours,,,,the Mac client's name
+0x10035bc0,362,rdp_destroy_internal,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055ca10
+0x10035d30,1802,rdp_io_thread,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055cb80
+0x10036440,243,rdp_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055d480
+0x10036540,1264,rdp_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055d560
+0x10036a30,205,rdp_destroy,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055da50
+0x10036b00,171,format_sockaddr,confirmed,ours,,,,the Mac client's name
+0x10036bb0,425,rdp_connection_create_internal,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055dbd0
+0x10036d60,400,rdp_connect,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055dd50
+0x10036ef0,22,rdp_connection_mark_for_delete,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055de70
+0x10036f10,392,rdp_receive,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055def0
+0x100370a0,19,rdp_serial_tx_ready,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e090
+0x100370c0,19,rdp_serial_get_time_empty,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e0b0
+0x100370e0,525,tx_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055edc0
+0x100372f0,187,tx_destroy,confirmed,ours,,,,the Mac client's name
+0x100373b0,416,tx_handle_ack,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055f0e0
+0x10037550,831,tx_validate_ack_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055f280
+0x10037890,809,tx_record_ack_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055f580
+0x10037bc0,593,tx_enqueue_outgoing,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055f8f0
+0x10037e20,193,tx_send_fin,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055fb50
+0x10037ef0,161,tx_send_alive,confirmed,ours,,,,the Mac client's name
+0x10037fa0,323,trace_send,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055fcd0
+0x100380f0,50,connection_send,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055fcf0
+0x10038130,1104,connection_sendv,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055fe60
+0x10038580,264,tx_get_event_time,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005602b0
+0x10038690,626,tx_abort_connection,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005603b0
+0x10038910,197,tx_received_stopped,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00560630
+0x100389e0,41,tx_set_delayed_ack,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00560700
+0x10038a10,1082,tx_tx,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00560730
+0x10038e50,581,tx_send_packet,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00560b70
+0x100390a0,446,trace_start,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00560dd0
+0x10039260,97,connection_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e0f0
+0x100392d0,29,connection_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e160
+0x100392f0,32,connection_destroy,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e180
+0x10039310,398,connection_recalc_event_timeout,confirmed,ours,,,,the Mac client's name
+0x100394a0,665,connection_parse_and_validate_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e330
+0x10039740,516,connection_record_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e5d0
+0x10039950,622,connection_handle_icmp,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055e7e0
+0x10039bc0,104,connection_event_process,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055ea50
+0x10039c30,424,connection_close,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055eac0
+0x10039de0,35,connection_linger_expired,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055ec60
+0x10039e10,11,connection_connected,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x0055eca0
+0x10039e20,23,msg_arrival_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561410
+0x10039e40,161,msg_arrival_assemble,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561460
+0x10039ef0,25,msg_arrival_init_disconnect_msg,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561510
+0x10039f10,49,msg_arrival_validate_fragment_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561530
+0x10039f50,18,msg_arrival_get_data,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561580
+0x10039f70,8,msg_arrival_get_sender,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005615a0
+0x10039f80,36,list_init,confirmed,ours,,,,the Mac client's name; eqgame's list_init (0x00561d50) and list_create (0x00561d70) in one
+0x10039fb0,65,list_add_head,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561d90
+0x1003a000,65,list_add_tail,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561dd0
+0x1003a050,328,list_insert,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561e50
+0x1003a1a0,89,list_find_link_by_key,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561f40
+0x1003a200,15,list_peek_head,confirmed,ours,,,,our name: gives the list's first item or 0; as the Mac client's pqueue_peek_head
+0x1003a210,61,list_remove_head,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561e10
+0x1003a250,139,list_remove_by_link,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561f80
+0x1003a2e0,60,pqueue_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005615c0
+0x1003a320,28,pqueue_destroy,confirmed,ours,,,,"the Mac and PPC clients' name, same code"
+0x1003a340,170,pqueue_insert,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561600
+0x1003a3f0,136,pqueue_remove_by_link,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005616b0
+0x1003a480,221,pqueue_siftdown,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561740
+0x1003a560,102,pqueue_resort_by_link,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561820
+0x1003a5d0,63,pqueue_remove_head,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561890
+0x1003a610,21,pqueue_peek_head,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005618d0
+0x1003a630,17,connhash_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005618f0
+0x1003a650,90,sockaddr_cmp,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561910
+0x1003a6b0,163,connhash_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561990
+0x1003a760,93,connhash_destroy,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561a50
+0x1003a7c0,134,connhash_lock,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561ab0
+0x1003a850,129,connhash_insert,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561bc0
+0x1003a8e0,139,connhash_subref,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561c20
+0x1003a970,18,usemaphore_destroy,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561cb0
+0x1003a990,36,usemaphore_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561cd0
+0x1003a9c0,35,usemaphore_decrement,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561d00
+0x1003a9f0,18,usemaphore_increment,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00561d30
+0x1003aa10,300,rx_init,confirmed,ours,,,,the Mac client's name
+0x1003ab40,3,rx_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562130
+0x1003ab50,195,rx_destroy,confirmed,ours,,,,the Mac client's name
+0x1003ac20,125,rx_flush_input_buffers,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562250
+0x1003aca0,16,rx_record_packet_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005622d0
+0x1003acb0,453,rx_record_seqnum_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005622e0
+0x1003ae80,195,rx_validate_seqnum_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005624b0
+0x1003af50,251,rx_validate_msgid_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562580
+0x1003b050,374,rx_validate_fragment_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562680
+0x1003b1d0,124,rx_validate_stream_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562800
+0x1003b250,303,rx_record_msgid_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562880
+0x1003b380,262,rx_append_ack,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005629b0
+0x1003b490,36,rx_sort_into_sequence,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562ac0
+0x1003b4c0,82,rx_get_next_in_sequence,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562af0
+0x1003b520,47,rx_in_sequence,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562b50
+0x1003b550,183,rx_assemble,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562b80
+0x1003b610,21,rx_load_fin_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562c40
+0x1003b630,35,rx_save_fin_arrival,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562c60
+0x1003b660,308,rdp_crc,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562c90
+0x1003b7a0,355,rdp_cypher,confirmed,ours,,,,the Mac client's name
+0x1003b910,70,rdp_encode,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562f40
+0x1003b960,72,rdp_decode,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562f90
+0x1003b9b0,281,usend,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564060
+0x1003bad0,6,time_get_ms,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562fe0
+0x1003bae0,12,sleep_ms,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00562ff0
+0x1003baf0,195,discard_log_append,confirmed,ours,,,,the Mac client's name
+0x1003bbc0,72,serial_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005630d0
+0x1003bc10,298,serial_create,confirmed,ours,,,,the Mac client's name
+0x1003bd40,240,serial_destroy,confirmed,ours,,,,the Mac client's name
+0x1003be30,766,serial_recv_from,confirmed,ours,,,,the Mac client's name
+0x1003c130,228,serial_tx_write,confirmed,ours,,,,the Mac client's name
+0x1003c220,651,serial_send,confirmed,ours,,,,the Mac client's name
+0x1003c4b0,28,serial_set_time_next_recv,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005639c0
+0x1003c4d0,28,serial_get_time_next_recv,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005639e0
+0x1003c4f0,33,serial_tx_ready,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563a00
+0x1003c520,88,serial_get_time_empty,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563a30
+0x1003c580,86,uthread_wait_exit_code,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563b00
+0x1003c5e0,11,uthread_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563b60
+0x1003c5f0,19,start_routine,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563b70
+0x1003c610,69,uthread_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563b90
+0x1003c660,33,eventq_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563be0
+0x1003c690,52,ascending_timeout_data_cmp,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563c10; start missing from the TAKP list
+0x1003c6d0,108,eventq_get_event_timeout,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00563c50
+0x1003c740,876,net_strerror,confirmed,ours,,,,the Mac client's name
+0x1003cab0,37,disable_blocking,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564030
+0x1003cae0,14,uevent_signal,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005641a0
+0x1003caf0,102,timeout_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564220
+0x1003cb60,395,timeout_add_sample,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564290
+0x1003ccf0,28,bandwidth_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564420
+0x1003cd10,119,bandwidth_enqueue_bytes,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564440
+0x1003cd90,119,bandwidth_get_queue_size,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005644c0
+0x1003ce10,27,bandwidth_get_time_empty,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564540
+0x1003ce30,24,bitarray_clear,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564560
+0x1003ce50,179,bitarray_copy,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564580
+0x1003cf10,60,bitarray_setbit,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564640
+0x1003cf50,62,bitarray_clearbit,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564680
+0x1003cf90,28,getbit,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005646c0
+0x1003cfb0,83,txq_remove_msgid,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005646e0
+0x1003d010,189,msg_outgoing_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005647a0
+0x1003d0d0,80,rxq_flush_all_messages,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005641d0
+0x1003d120,37,uint16_cmp,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564870; start missing from the TAKP list
+0x1003d150,32,uint8_cmp,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005648a0; start missing from the TAKP list
+0x1003d170,21,serial_rx_init,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005648c0
+0x1003d190,49,serial_rx_create,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x005648e0
+0x1003d1d0,208,serial_rx_fill,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564940
+0x1003d2a0,140,serial_rx_read,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564a10
+0x1003d330,102,serial_rx_peek,confirmed,ours,,,,the Mac client's name; eqgame has it at 0x00564aa0
+0x1003d3a0,19,SetEcryptionKey,confirmed,ours,,,,"the Mac client's name (0x3c8d70), spelled like that"
+0x1003d3c0,94,encryptData,confirmed,ours,,,,"C function in libdes (VC5), in the file of 0x1003d3a0"
+0x1003d420,266,des_string_to_key,confirmed,ours,,,,libdes 3.23's name
+0x1003d530,932,des_ncbc_encrypt,confirmed,ours,,,,"libdes 3.23's name (ncbc_enc.c): it writes the IV back through the 5th argument, as des_ncbc_encrypt does and des_cbc_encrypt does not"
+0x1003d8e0,28,des_set_odd_parity,confirmed,ours,,,,libdes 3.23's name
+0x1003d900,52,des_is_weak_key,confirmed,ours,,,,libdes 3.23's name
+0x1003d940,687,des_set_key,confirmed,ours,,,,libdes 3.23's name
+0x1003dbf0,43,check_parity,confirmed,ours,,,,libdes 3.23's name
+0x1003dc20,416,des_cbc_cksum,confirmed,ours,,,,libdes 3.23's name
+0x1003ddc0,1443,des_encrypt,confirmed,ours,,,,libdes 3.23's name
+0x1003e370,6,sendto,confirmed,runtime-tail,,,,"jmp [0x1004f2b0]; the DLL's import table has that slot as WSOCK32.dll ordinal 20 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 20 as _sendto@24"
+0x1003e376,6,htonl,confirmed,runtime-tail,,,,"jmp [0x1004f264]; the DLL's import table has that slot as WSOCK32.dll ordinal 8 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 8 as _htonl@4"
+0x1003e37c,6,setsockopt,confirmed,runtime-tail,,,,"jmp [0x1004f260]; the DLL's import table has that slot as WSOCK32.dll ordinal 21 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 21 as _setsockopt@20"
+0x1003e382,6,getsockopt,confirmed,runtime-tail,,,,"jmp [0x1004f25c]; the DLL's import table has that slot as WSOCK32.dll ordinal 7 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 7 as _getsockopt@20"
+0x1003e388,6,ntohl,confirmed,runtime-tail,,,,"jmp [0x1004f2a4]; the DLL's import table has that slot as WSOCK32.dll ordinal 14 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 14 as _ntohl@4"
+0x1003e38e,6,htons,confirmed,runtime-tail,,,,"jmp [0x1004f2ac]; the DLL's import table has that slot as WSOCK32.dll ordinal 9 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 9 as _htons@4"
+0x1003e394,6,inet_ntoa,confirmed,runtime-tail,,,,"jmp [0x1004f2a8]; the DLL's import table has that slot as WSOCK32.dll ordinal 11 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 11 as _inet_ntoa@4"
+0x1003e39a,6,ntohs,confirmed,runtime-tail,,,,"jmp [0x1004f268]; the DLL's import table has that slot as WSOCK32.dll ordinal 15 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 15 as _ntohs@4"
+0x1003e3a0,6,WSACleanup,confirmed,runtime-tail,,,,"jmp [0x1004f2a0]; the DLL's import table has that slot as WSOCK32.dll ordinal 116 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 116 as _WSACleanup@0"
+0x1003e3a6,6,closesocket,confirmed,runtime-tail,,,,"jmp [0x1004f29c]; the DLL's import table has that slot as WSOCK32.dll ordinal 3 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 3 as _closesocket@4"
+0x1003e3ac,6,recvfrom,confirmed,runtime-tail,,,,"jmp [0x1004f298]; the DLL's import table has that slot as WSOCK32.dll ordinal 17 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 17 as _recvfrom@24"
+0x1003e3b2,6,__WSAFDIsSet,confirmed,runtime-tail,,,,"jmp [0x1004f294]; the DLL's import table has that slot as WSOCK32.dll ordinal 151 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 151 as ___WSAFDIsSet@8"
+0x1003e3b8,6,select,confirmed,runtime-tail,,,,"jmp [0x1004f290]; the DLL's import table has that slot as WSOCK32.dll ordinal 18 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 18 as _select@20"
+0x1003e3be,6,getsockname,confirmed,runtime-tail,,,,"jmp [0x1004f28c]; the DLL's import table has that slot as WSOCK32.dll ordinal 6 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 6 as _getsockname@12"
+0x1003e3c4,6,WSAGetLastError,confirmed,runtime-tail,,,,"jmp [0x1004f288]; the DLL's import table has that slot as WSOCK32.dll ordinal 111 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 111 as _WSAGetLastError@0"
+0x1003e3ca,6,bind,confirmed,runtime-tail,,,,"jmp [0x1004f284]; the DLL's import table has that slot as WSOCK32.dll ordinal 2 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 2 as _bind@12"
+0x1003e3d0,6,socket,confirmed,runtime-tail,,,,"jmp [0x1004f280]; the DLL's import table has that slot as WSOCK32.dll ordinal 23 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 23 as _socket@12"
+0x1003e3d6,6,getprotobyname,confirmed,runtime-tail,,,,"jmp [0x1004f27c]; the DLL's import table has that slot as WSOCK32.dll ordinal 53 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 53 as _getprotobyname@4"
+0x1003e3dc,6,WSAStartup,confirmed,runtime-tail,,,,"jmp [0x1004f278]; the DLL's import table has that slot as WSOCK32.dll ordinal 115 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 115 as _WSAStartup@8"
+0x1003e3e2,6,gethostbyname,confirmed,runtime-tail,,,,"jmp [0x1004f274]; the DLL's import table has that slot as WSOCK32.dll ordinal 52 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 52 as _gethostbyname@4"
+0x1003e3e8,6,inet_addr,confirmed,runtime-tail,,,,"jmp [0x1004f270]; the DLL's import table has that slot as WSOCK32.dll ordinal 10 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 10 as _inet_addr@4"
+0x1003e3ee,6,ioctlsocket,confirmed,runtime-tail,,,,"jmp [0x1004f26c]; the DLL's import table has that slot as WSOCK32.dll ordinal 12 (by ordinal, no name); VC6 WSOCK32.LIB imports ordinal 12 as _ioctlsocket@12"
+0x1003e3f4,6,DirectDrawCreate,import,import,,,,import: DirectDrawCreate
+0x1003e3fa,6,DirectDrawEnumerateA,import,import,,,,import: DirectDrawEnumerateA
+0x1003f400,6,DirectInput8Create,import,import,,,,import: DirectInput8Create
+0x1003f406,53,_wcscmp,library,library,,libcmt.lib:build\intel\mt_obj\wcscmp.obj,,TAKP list: compareWideStrings
+0x1003f43b,61,_wcsncpy,library,library,,libcmt.lib:build\intel\mt_obj\wcsncpy.obj,,TAKP list: copyWideStringWithLimit
+0x1003f478,29,_wcslen,library,library,,libcmt.lib:build\intel\mt_obj\wcslen.obj,,TAKP list: getWideStringLength
+0x1003f495,18,_malloc,library,library,,libcmt.lib:build\intel\mt_obj\malloc.obj,,"calls __nh_malloc; the first of malloc.obj's functions, in front of its __nh_malloc (0x1003f4a7) and __heap_alloc (0x1003f4d3); our code calls it as _malloc"
+0x1003f4a7,44,__nh_malloc,library,library,,libcmt.lib:build\intel\mt_obj\malloc.obj,,
+0x1003f4d3,252,__heap_alloc,library,library,,libcmt.lib:build\intel\mt_obj\malloc.obj,,TAKP list: allocateMemory
+0x1003f5cf,233,_free,library,library,,libcmt.lib:build\intel\mt_obj\free.obj,,TAKP list: freeMemory
+0x1003f6b8,65,_wcsstr,library,library,,libcmt.lib:build\intel\mt_obj\wcsstr.obj,,TAKP list: findSubstring
+0x1003f6f9,42,_wcscat,library,library,,libcmt.lib:build\intel\mt_obj\wcscat.obj,,TAKP list: appendWideString
+0x1003f723,37,_wcscpy,library,library,,libcmt.lib:build\intel\mt_obj\wcscat.obj,,TAKP list: copyWideString
+0x1003f748,111,_swprintf,library,library,,libcmt.lib:build\intel\mt_obj\swprintf.obj,,TAKP list: copyWideStringWithLimit
+0x1003f7b7,81,__snprintf,library,library,,libcmt.lib:build\intel\mt_obj\snprintf.obj,,TAKP list: formatStringWithVarArgs
+0x1003f808,82,_sprintf,library,library,,libcmt.lib:build\intel\mt_obj\sprintf.obj,,TAKP list: formatStringToBuffer
+0x1003f85a,52,?_JumpToContinuation@@YGXPAXPAUEHRegistrationNode@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: restoreExceptionHandlerAndJump
+0x1003f88e,7,?_CallMemberFunction0@@YGXPAX0@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,"frame.obj's _DestructExceptionObject calls it as _CallMemberFunction0 and its BuildCatchObject as _CallMemberFunction1: the two identical 7-byte functions are folded into one, the first of trnsctrl.obj's three; TAKP list: callFunctionWithLock"
+0x1003f895,7,?_CallMemberFunction2@@YGXPAX00H@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,frame.obj's BuildCatchObject calls it as _CallMemberFunction2; TAKP list: callFunctionWithLock
+0x1003f89c,79,?_UnwindNestedFrames@@YGXPAUEHRegistrationNode@@PAUEHExceptionRecord@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: unwindExceptionChain
+0x1003f8eb,54,___CxxFrameHandler,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: handleException
+0x1003f921,84,?_CallCatchBlock2@@YAPAXPAUEHRegistrationNode@@PBU_s_FuncInfo@@PAXHK@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: setupExceptionHandlerAndCallFunction
+0x1003f975,37,?CatchGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUCatchGuardRN@@PAX2@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: handleException
+0x1003f99a,182,?_CallSETranslator@@YAHPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAX2PBU_s_FuncInfo@@H1@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: handleCustomException
+0x1003fa50,117,?TranslatorGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUTranslatorGuardRN@@PAX2@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: handleExceptionWithFlags
+0x1003fac5,123,?_GetRangeOfTrysToCheck@@YAPBU_s_TryBlockMapEntry@@PBU_s_FuncInfo@@HHPAI1@Z,library,library,,libcmt.lib:build\intel\mt_obj\trnsctrl.obj,,TAKP list: findExceptionHandlerRange
+0x1003fb40,48,__alloca_probe,confirmed,library,,libcmt.lib:build\intel\mt_obj\chkstk.obj,,libcmt's chkstk.obj has __chkstk and __alloca_probe at one place; 0x10002390 and 0x10002680 call it as __chkstk; TAKP list: setupStackFrame
+0x1003fb70,24,__global_unwind2,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fb88,8,_gu_return,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fb90,34,__unwind_handler,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fbb2,88,__local_unwind2,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fc0a,16,__NLG_Return2,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fc1a,35,__abnormal_termination,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fc3d,9,__NLG_Notify1,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fc46,19,__NLG_Notify,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,TAKP list: saveExceptionContext
+0x1003fc59,5,__NLG_Dispatch,library,library,,libcmt.lib:build\intel\mt_obj\exsup.obj,,
+0x1003fc5e,70,__access,library,library,,libcmt.lib:build\intel\mt_obj\access.obj,,TAKP list: checkFileAccessibility
+0x1003fca4,41,_wcschr,library,library,,libcmt.lib:build\intel\mt_obj\wcschr.obj,,TAKP list: findCharacterInWideString
+0x1003fccd,11,??3@YAXPAX@Z,library,library,,libcmt.lib:build\intel\mt_obj\delete.obj,,"calls _free; stands among libcmt's objects (wcschr.obj in front of it); libcpmt's delop.obj has the same 11 bytes, but libcpmt's only member in eqmain (xlock.obj, 0x1004d1e0) comes after libcmt's, so libcmt was searched first; TAKP list: freeMemory"
+0x1003fcd8,14,_iswdigit,library,library,,libcmt.lib:build\intel\mt_obj\_wctype.obj,,"the only library function with these 14 bytes; in front of _wctype.obj's _iswspace, in the object's order; TAKP list: isWhitespaceCharacter"
+0x1003fce6,14,_iswspace,library,library,,libcmt.lib:build\intel\mt_obj\_wctype.obj,,winput.obj's __winput and __whiteout call it as _iswspace; TAKP list: isWhitespaceCharacter
+0x1003fcf4,14,??2@YAPAXI@Z,library,library,,libcmt.lib:build\intel\mt_obj\new.obj,,calls __nh_malloc (_mktime and _iswupper have the same masked bytes but call other functions); our 0x10009fc0 and 0x1002b8c0 call it as operator new; TAKP list: operator_new
+0x1003fd02,139,_atol,library,library,,libcmt.lib:build\intel\mt_obj\atox.obj,,TAKP list: parseIntegerFromString
+0x1003fd8d,11,_atoi,library,library,,libcmt.lib:build\intel\mt_obj\atox.obj,,"calls _atol (0x1003fd02), atox.obj's other function; TAKP list: parseIntegerFromString"
+0x1003fd98,41,__wtol,library,library,,libcmt.lib:build\intel\mt_obj\wtox.obj,,TAKP list: getWideStringLength
+0x1003fdc1,167,_wcstok,library,library,,libcmt.lib:build\intel\mt_obj\wcstok.obj,,TAKP list: parseNextToken
+0x1003fe68,9,_isalpha,library,library,,libcmt.lib:build\intel\mt_obj\_ctype.obj,,TAKP list: isCharacterInClass
+0x1003fe71,37,_iswalpha,library,library,,libcmt.lib:build\intel\mt_obj\_wctype.obj,,
+0x1003fe96,40,_isupper,library,library,,libcmt.lib:build\intel\mt_obj\_ctype.obj,,TAKP list: isCharacterValid
+0x1003febe,40,_isdigit,library,library,,libcmt.lib:build\intel\mt_obj\_ctype.obj,,TAKP list: isValidCharacterInContext
+0x1003fee6,9,_isalnum,library,library,,libcmt.lib:build\intel\mt_obj\_ctype.obj,,TAKP list: isCharacterInClass
+0x1003feef,37,_iswalnum,library,library,,libcmt.lib:build\intel\mt_obj\_wctype.obj,,
+0x1003ff14,9,_isprint,library,library,,libcmt.lib:build\intel\mt_obj\_ctype.obj,,TAKP list: isCharacterAllowed
+0x1003ff1d,37,_iswprint,library,library,,libcmt.lib:build\intel\mt_obj\_wctype.obj,,
+0x1003ff42,23,__fpmath,library,library,,libcmt.lib:..\build\intel\mt_obj\fpinit.obj,,the only library function with these 23 bytes; TAKP list: initializeSystemResources
+0x1003ff59,1,__fpclear,library,library,,libcmt.lib:..\build\intel\mt_obj\fpinit.obj,,"a single ret between fpinit.obj's __fpmath and __cfltcvt_init, in the object's order; TAKP list: ThreadNoOpFunction"
+0x1003ff5a,58,__cfltcvt_init,library,library,,libcmt.lib:..\build\intel\mt_obj\fpinit.obj,,the only library function with these bytes; TAKP list: InitializeFloatingPointTrapHandlers
+0x1003ff94,39,__ftol,library,library,,libcmt.lib:..\build\intel\mt_obj\ftol.obj,,
+0x1003ffbb,46,__wcsdup,library,library,,libcmt.lib:build\intel\mt_obj\wcsdup.obj,,TAKP list: duplicateWideString
+0x1003ffe9,41,??1type_info@@UAE@XZ,library,library,,libcmt.lib:build\intel\mt_obj\typinfo.obj,,TAKP list: cleanupTypeInfo
+0x10040012,28,??_Gtype_info@@UAEPAXI@Z,library,library,,libcmt.lib:build\intel\mt_obj\typinfo.obj,,"type_info's deleting destructor: the one entry of type_info's class table 0x10052874, calls ??1type_info@@UAE@XZ 0x1003ffe9; rtti.obj's ??_G__non_rtti_object@@UAEPAXI@Z has the same bytes, but no dynamic_cast needs it; TAKP list: cleanupAndMaybeDelete"
+0x1004002e,9,__purecall,library,library,,libcmt.lib:build\intel\mt_obj\purevirt.obj,,"push 0x19; call __amsg_exit, the bytes of purevirt.obj's only function; the vtables of our objects point to it; TAKP list: FatalReferenceCountError"
+0x10040037,111,__vsnwprintf,library,library,,libcmt.lib:build\intel\mt_obj\vsnwprnt.obj,,TAKP list: loadHelpTextToBuffer
+0x100400a6,34,_ftell,library,library,,libcmt.lib:build\intel\mt_obj\ftell.obj,,TAKP list: getFileSize
+0x100400c8,353,__ftell_lk,library,library,,libcmt.lib:build\intel\mt_obj\ftell.obj,,TAKP list: getFilePosition
+0x10040229,60,_fprintf,library,library,,libcmt.lib:build\intel\mt_obj\fprintf.obj,,calls __output (fwprintf.obj's twin calls __woutput); TAKP list: writeLogMessage
+0x10040265,49,__fsopen,library,library,,libcmt.lib:build\intel\mt_obj\fopen.obj,,TAKP list: processStringWithBuffer
+0x10040296,19,_fopen,library,library,,libcmt.lib:build\intel\mt_obj\fopen.obj,,TAKP list: openFileWithMode
+0x100402a9,115,__dosmaperr,library,library,,libcmt.lib:build\intel\mt_obj\dosmap.obj,,TAKP list: setLastErrorInfo
+0x1004031c,9,__errno,library,library,,libcmt.lib:build\intel\mt_obj\dosmap.obj,,23 matched library functions call it as __errno; TAKP list: getErrorCategoryPointer
+0x10040325,9,___doserrno,library,library,,libcmt.lib:build\intel\mt_obj\dosmap.obj,,11 matched library functions call it as ___doserrno; TAKP list: getLastErrorCodePointer
+0x1004032e,47,_fwrite,library,library,,libcmt.lib:build\intel\mt_obj\fwrite.obj,,"calls __fwrite_lk (fread.obj's twin calls __fread_lk); our 0x1002b5d0 and 0x1002b6a0 call it with (text, 1, size, file); TAKP list: writeFileWithLock"
+0x1004035d,266,__fwrite_lk,library,library,,libcmt.lib:build\intel\mt_obj\fwrite.obj,,TAKP list: writeBufferToFile
+0x10040467,47,_fread,library,library,,libcmt.lib:build\intel\mt_obj\fread.obj,,calls __fread_lk; TAKP list: readFileWithLock
+0x10040496,232,__fread_lk,library,library,,libcmt.lib:build\intel\mt_obj\fread.obj,,TAKP list: readFromFile
+0x1004057e,49,_fclose,library,library,,libcmt.lib:build\intel\mt_obj\fclose.obj,,TAKP list: closeFile
+0x100405af,76,__fclose_lk,library,library,,libcmt.lib:build\intel\mt_obj\fclose.obj,,
+0x100405fb,47,_fflush,library,library,,libcmt.lib:build\intel\mt_obj\fflush.obj,,TAKP list: flushLogFile
+0x1004062a,46,__fflush_lk,library,library,,libcmt.lib:build\intel\mt_obj\fflush.obj,,TAKP list: flushFileBuffer
+0x10040658,101,__flush,library,library,,libcmt.lib:build\intel\mt_obj\fflush.obj,,TAKP list: flushFileBuffer
+0x100406bd,164,_flsall,library,library,,libcmt.lib:build\intel\mt_obj\fflush.obj,,TAKP list: flushAllFiles
+0x10040761,44,_fseek,library,library,,libcmt.lib:build\intel\mt_obj\fseek.obj,,TAKP list: seekFileWithLock
+0x1004078d,141,__fseek_lk,library,library,,libcmt.lib:build\intel\mt_obj\fseek.obj,,TAKP list: seekFile
+0x1004081a,100,_rewind,library,library,,libcmt.lib:build\intel\mt_obj\rewind.obj,,TAKP list: resetFilePosition
+0x1004087e,317,_calloc,library,library,,libcmt.lib:build\intel\mt_obj\calloc.obj,,TAKP list: allocateMemory
+0x100409bb,126,__onexit,library,library,,libcmt.lib:build\intel\mt_obj\onexit.obj,,TAKP list: pushValueToBuffer
+0x10040a39,65,_atexit,library,library,,libcmt.lib:build\intel\mt_obj\onexit.obj,,TAKP list: loadConfiguration
+0x10040a7a,17,__tell,library,library,,libcmt.lib:build\intel\mt_obj\tell.obj,,TAKP list: setFilePointerToBeginning
+0x10040a8b,101,__read,library,library,,libcmt.lib:build\intel\mt_obj\read.obj,,"_filbuf.obj, _filwbuf.obj and fread.obj call it as __read; TAKP list: readFileData"
+0x10040af0,473,__read_lk,library,library,,libcmt.lib:build\intel\mt_obj\read.obj,,TAKP list: readFileWithTextProcessing
+0x10040cc9,93,__close,library,library,,libcmt.lib:build\intel\mt_obj\close.obj,,TAKP list: closeFileHandle
+0x10040d26,131,__close_lk,library,library,,libcmt.lib:build\intel\mt_obj\close.obj,,TAKP list: closeFileHandleInternal
+0x10040da9,101,__lseek,library,library,,libcmt.lib:build\intel\mt_obj\lseek.obj,,"tell, _flsbuf, _flswbuf, fseek, ftell and rewind call it as __lseek; TAKP list: setFilePosition"
+0x10040e0e,115,__lseek_lk,library,library,,libcmt.lib:build\intel\mt_obj\lseek.obj,,TAKP list: setFilePosition
+0x10040e81,23,__open,library,library,,libcmt.lib:build\intel\mt_obj\open.obj,,TAKP list: openFileWithAccess
+0x10040e98,719,__sopen,library,library,,libcmt.lib:build\intel\mt_obj\open.obj,,TAKP list: createFileHandle
+0x10041167,164,_strtok,library,library,,libcmt.lib:build\intel\mt_obj\strtok.obj,,TAKP list: tokenizeString
+0x1004120b,45,__itoa,confirmed,library,,libcmt.lib:build\intel\mt_obj\xtoa.obj,,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid; TAKP list: intToString"
+0x10041238,92,_xtoa,library,library,,libcmt.lib:build\intel\mt_obj\xtoa.obj,,TAKP list: formatIntToString
+0x10041294,112,__snwprintf,library,library,,libcmt.lib:build\intel\mt_obj\snwprint.obj,,TAKP list: formatWideStringMessage
+0x10041304,352,_localtime,library,library,,libcmt.lib:build\intel\mt_obj\localtim.obj,,TAKP list: convertTimeToLocalTime
+0x10041464,60,_swscanf,library,library,,libcmt.lib:build\intel\mt_obj\swscanf.obj,,TAKP list: formatWideStringWithFormat
+0x100414a0,254,_strncpy,library,library,,libcmt.lib:build\intel\mt_obj\strncpy.obj,,
+0x1004159e,60,_fwprintf,library,library,,libcmt.lib:build\intel\mt_obj\fwprintf.obj,,calls __woutput (fprintf.obj's twin calls __output); TAKP list: writeFormattedStringToFile
+0x100415da,153,_wcsftime,library,library,,libcmt.lib:build\intel\mt_obj\wcsftime.obj,,TAKP list: formatTimeString
+0x10041673,220,_time,library,library,,libcmt.lib:build\intel\mt_obj\time.obj,,TAKP list: getCurrentLocalTime
+0x1004174f,42,_remove,library,library,,libcmt.lib:build\intel\mt_obj\unlink.obj,,"calls DeleteFileA (rmdir.obj's twin calls RemoveDirectoryA, the wide ones DeleteFileW / RemoveDirectoryW); TAKP list: deleteFileAndHandleError"
+0x10041779,50,__itow,library,library,,libcmt.lib:build\intel\mt_obj\xtow.obj,,TAKP list: convertIntToWideString
+0x100417ab,42,__wremove,library,library,,libcmt.lib:build\intel\mt_obj\wunlink.obj,,calls DeleteFileW; TAKP list: deleteFile
+0x100417d5,45,__cinit,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,dllcrt0.obj's __CRT_INIT@12 calls it as __cinit; TAKP list: initializeResources
+0x10041802,17,_exit,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,TAKP list: exitApplication
+0x10041813,17,__exit,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,
+0x10041824,15,__cexit,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,dllcrt0.obj's __CRT_INIT@12 calls it as __cexit; TAKP list: PerformNormalModuleExit
+0x10041833,165,_doexit,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,TAKP list: processExit
+0x100418d8,9,__lockexit,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,onexit.obj's __onexit and crt0dat.obj's _doexit call it as __lockexit; TAKP list: LockProcessBufferCriticalSection
+0x100418e1,9,__unlockexit,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,onexit.obj's __onexit and crt0dat.obj's _doexit call it as __unlockexit; TAKP list: leaveCriticalSectiond
+0x100418ea,26,__initterm,library,library,,libcmt.lib:build\intel\mt_obj\crt0dat.obj,,TAKP list: executeCallbacksInRange
+0x10041904,49,_fgetc,library,library,,libcmt.lib:build\intel\mt_obj\fgetc.obj,,TAKP list: readCharFromFile
+0x10041935,116,_towupper,library,library,,libcmt.lib:build\intel\mt_obj\towupper.obj,,TAKP list: convertCharacterCase
+0x100419a9,135,__towupper_lk,library,library,,libcmt.lib:build\intel\mt_obj\towupper.obj,,TAKP list: convertCharacterToUpperCase
+0x10041a30,6,_strchr,library,library,,libcmt.lib:build\intel\mt_obj\strchr.obj,,
+0x10041a36,186,___from_strstr_to_strchr,library,library,,libcmt.lib:build\intel\mt_obj\strchr.obj,,
+0x10041af0,128,_strstr,library,library,,libcmt.lib:build\intel\mt_obj\strstr.obj,,
+0x10041b70,93,_wcstombs,library,library,,libcmt.lib:build\intel\mt_obj\wcstombs.obj,,winput.obj and wcsftime.obj call it as _wcstombs; TAKP list: convertWideStringToAnsiWithThreadSafety
+0x10041bcd,431,__wcstombs_lk,library,library,,libcmt.lib:build\intel\mt_obj\wcstombs.obj,,TAKP list: convertWideStringToAnsi
+0x10041d7c,47,_wcsncnt,library,library,,libcmt.lib:build\intel\mt_obj\wcstombs.obj,,TAKP list: calculateWideStringLength
+0x10041dab,93,_mbstowcs,library,library,,libcmt.lib:build\intel\mt_obj\mbstowcs.obj,,wcsftime.obj calls it as _mbstowcs; TAKP list: convertAnsiToWideWithThreadSafety
+0x10041e08,256,__mbstowcs_lk,library,library,,libcmt.lib:build\intel\mt_obj\mbstowcs.obj,,TAKP list: convertAnsiToWide
+0x10041f08,45,_fwscanf,library,library,,libcmt.lib:build\intel\mt_obj\fwscanf.obj,,"fscanf's twin: it calls 0x10047cc1 __winput, not __input, and its only caller 0x1002bb60 passes the wide format L""%d"" at 0x10058c54; TAKP list: loadTextFileWithLock"
+0x10041f35,103,_fgetws,library,library,,libcmt.lib:build\intel\mt_obj\fgetws.obj,,TAKP list: readLineFromFile
+0x10041f9c,189,__except_handler3,library,library,,libcmt.lib:build\intel\mt_obj\exsup3.obj,,
+0x10042059,27,__seh_longjmp_unwind@4,library,library,,libcmt.lib:build\intel\mt_obj\exsup3.obj,,TAKP list: __seh_longjmp_unwind@4
+0x10042074,13,_srand,library,library,,libcmt.lib:build\intel\mt_obj\rand.obj,,the only library function with these 13 bytes; TAKP list: setSeedForRandomNumberGenerator
+0x10042081,47,_rand,library,library,,libcmt.lib:build\intel\mt_obj\rand.obj,,
+0x100420b0,56,_strncmp,library,library,,libcmt.lib:build\intel\mt_obj\strncmp.obj,,
+0x100420e8,120,_vswprintf,library,library,,libcmt.lib:build\intel\mt_obj\vswprint.obj,,TAKP list: formatErrorMessage
+0x10042160,821,_memmove,library,library,,libcmt.lib:build\intel\mt_obj\memmove.obj,,"_fptostr, frame, sbheap, w_str and cvt call it as _memmove; memcpy.obj has the same 821 bytes; TAKP list: memcpy_optimized"
+0x10042495,217,__CRT_INIT@12,library,library,,libcmt.lib:build\intel\mt_obj\dllcrt0.obj,,TAKP list: initializeOrCleanupModule
+0x1004256e,157,__DllMainCRTStartup@12,library,library,,libcmt.lib:build\intel\mt_obj\dllcrt0.obj,,TAKP list: entry
+0x1004260b,51,__amsg_exit,library,library,,libcmt.lib:build\intel\mt_obj\dllcrt0.obj,,
+0x1004263e,818,_realloc,library,library,,libcmt.lib:build\intel\mt_obj\realloc.obj,,TAKP list: reallocateMemory
+0x10042970,31,__allshl,library,library,,libcmt.lib:build\intel\mt_obj\llshl.obj,,
+0x1004298f,59,_vfprintf,library,library,,libcmt.lib:build\intel\mt_obj\vfprintf.obj,,TAKP list: writeFormattedLogMessage
+0x100429ca,107,__beginthreadex,library,library,,libcmt.lib:build\intel\mt_obj\threadex.obj,,TAKP list: createThreadWithContext
+0x10042a35,156,__threadstartex@4,library,library,,libcmt.lib:build\intel\mt_obj\threadex.obj,,TAKP list: threadEntryPoint
+0x10042ad1,63,__endthreadex,library,library,,libcmt.lib:build\intel\mt_obj\threadex.obj,,TAKP list: cleanupAndExitThread
+0x10042b10,104,__aulldiv,library,library,,libcmt.lib:build\intel\mt_obj\ulldiv.obj,,
+0x10042b78,27,__callnewh,library,library,,libcmt.lib:build\intel\mt_obj\handler.obj,,TAKP list: attemptMemoryCompaction
+0x10042b93,45,__GetLinkerVersion,library,library,,libcmt.lib:build\intel\mt_obj\heapinit.obj,,TAKP list: getExecutableHeaderInfo
+0x10042bc0,328,___heap_select,library,library,,libcmt.lib:build\intel\mt_obj\heapinit.obj,,TAKP list: determineHeapAllocationType
+0x10042d08,93,__heap_init,library,library,,libcmt.lib:build\intel\mt_obj\heapinit.obj,,TAKP list: initializeHeapSystem
+0x10042d65,168,__heap_term,library,library,,libcmt.lib:build\intel\mt_obj\heapinit.obj,,TAKP list: cleanupMemoryResources
+0x10042e0d,72,___sbh_heap_init,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: initializeMemoryPool
+0x10042e55,43,___sbh_find_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: findMemoryBlockByAddress
+0x10042e80,809,___sbh_free_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: freeMemoryBlock
+0x100431a9,777,___sbh_alloc_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: allocateMemoryFromCustomPool
+0x100434b2,177,___sbh_alloc_new_region,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: allocateMemoryBlock
+0x10043563,251,___sbh_alloc_new_group,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: initializeMemoryPool
+0x1004365e,758,___sbh_resize_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: resizeMemoryBlock
+0x10043954,324,___old_sbh_new_region,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: initializeMemoryBlock
+0x10043a98,86,___old_sbh_release_region,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: freeMemoryBlock
+0x10043aee,194,___old_sbh_decommit_pages,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: freeVirtualMemoryPages
+0x10043bb0,87,___old_sbh_find_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: findSmallBlockInMemoryPool
+0x10043c07,69,___old_sbh_free_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: freeSmallMemoryBlock
+0x10043c4c,520,___old_sbh_alloc_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: allocateSmallMemoryBlock
+0x10043e54,292,___old_sbh_alloc_block_from_page,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: allocateMemoryBlockFromPool
+0x10043f78,169,___old_sbh_resize_block,library,library,,libcmt.lib:build\intel\mt_obj\sbheap.obj,,TAKP list: resizeSmallMemoryBlock
+0x10044021,41,__mtinitlocks,library,library,,libcmt.lib:build\intel\mt_obj\mlock.obj,,tidtable.obj's __mtinit calls it as __mtinitlocks; TAKP list: InitializeCriticalSections
+0x1004404a,108,__mtdeletelocks,library,library,,libcmt.lib:build\intel\mt_obj\mlock.obj,,TAKP list: cleanupCriticalSections
+0x100440b6,97,__lock,library,library,,libcmt.lib:build\intel\mt_obj\mlock.obj,,TAKP list: enterCriticalSectionByIndex
+0x10044117,21,__unlock,library,library,,libcmt.lib:build\intel\mt_obj\mlock.obj,,TAKP list: leaveCriticalSectionByIndex
+0x1004412c,280,__flsbuf,library,library,,libcmt.lib:build\intel\mt_obj\_flsbuf.obj,,TAKP list: writeCharToFileBuffer
+0x10044244,1869,__woutput,library,library,,libcmt.lib:build\intel\mt_obj\woutput.obj,,TAKP list: formatWideString
+0x10044991,32,_write_char,library,library,,libcmt.lib:build\intel\mt_obj\woutput.obj,,TAKP list: appendWideCharToBuffer
+0x100449b1,49,_write_multi_char,library,library,,libcmt.lib:build\intel\mt_obj\woutput.obj,,woutput.obj's __woutput calls it (3 times); output.obj's copy is 0x100451ae; TAKP list: repeatWideCharacter
+0x100449e2,57,_write_string,library,library,,libcmt.lib:build\intel\mt_obj\woutput.obj,,TAKP list: appendWideStringToBuffer
+0x10044a1b,13,_get_int_arg,library,library,,libcmt.lib:build\intel\mt_obj\woutput.obj,,"__woutput and __output both call it (10 times each): the identical copies of woutput.obj and output.obj are folded into one; it stands in woutput.obj's part, before output.obj's __output (0x10044a38); TAKP list: getNextArgument"
+0x10044a28,16,_get_int64_arg,library,library,,libcmt.lib:build\intel\mt_obj\woutput.obj,,"twin of output.obj's / cprintf.obj's: closes woutput's run (write_char, write_multi_char, write_string, get_int_arg, get_int64_arg), before output.obj's __output, whose own run has only get_short_arg; cprintf.obj is not linked; TAKP list: getNextInt64Argument"
+0x10044a38,1857,__output,library,library,,libcmt.lib:build\intel\mt_obj\output.obj,,TAKP list: formatStringToOutput
+0x10045179,53,_write_char,library,library,,libcmt.lib:build\intel\mt_obj\output.obj,,TAKP list: writeCharToBuffer
+0x100451ae,49,_write_multi_char,library,library,,libcmt.lib:build\intel\mt_obj\output.obj,,output.obj's __output calls it (3 times); TAKP list: writePaddingChars
+0x100451df,56,_write_string,library,library,,libcmt.lib:build\intel\mt_obj\output.obj,,TAKP list: writeBufferToOutput
+0x10045217,14,_get_short_arg,library,library,,libcmt.lib:build\intel\mt_obj\output.obj,,output.obj's __output calls it; TAKP list: getNextWideCharArgument
+0x10045225,155,___InternalCxxFrameHandler,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: processExceptionWithHandler
+0x100452c0,435,?FindHandler@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@EH1@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: processExceptionHandler
+0x10045473,170,?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: processDefaultExceptionHandler
+0x1004551d,93,?TypeMatch@@YAHPBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_ThrowInfo@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: isExceptionHandlerCompatible
+0x1004557a,158,___FrameUnwindToState,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: unwindExceptionFrames
+0x10045618,22,?FrameUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,
+0x1004562e,123,?CatchIt@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@PBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_TryBlockMapEntry@@H1E@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: executeExceptionHandler
+0x100456a9,283,?CallCatchBlock@@YAPAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PBU_s_FuncInfo@@PAXHK@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: prepareExceptionHandlerAndExecute
+0x100457c4,42,?ExFilterRethrow@@YAHPAU_EXCEPTION_POINTERS@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,
+0x100457ee,452,?BuildCatchObject@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PBU_s_HandlerType@@PBU_s_CatchableType@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: processExceptionTypeInfo
+0x100459b2,103,?_DestructExceptionObject@@YAXPAUEHExceptionRecord@@E@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: cleanupExceptionObject
+0x10045a19,39,?AdjustPointer@@YAPAXPAXABUPMD@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\frame.obj,,TAKP list: calculateExceptionOffset
+0x10045a40,39,__CallSettingFrame@12,library,library,,libcmt.lib:build\intel\mt_obj\lowhelpr.obj,,TAKP list: __CallSettingFrame@12
+0x10045a67,37,__NLG_Return,library,library,,libcmt.lib:build\intel\mt_obj\lowhelpr.obj,,
+0x10045a8c,84,__mtinit,library,library,,libcmt.lib:build\intel\mt_obj\tidtable.obj,,TAKP list: initializeThreadLocalStorage
+0x10045ae0,30,__mtterm,library,library,,libcmt.lib:build\intel\mt_obj\tidtable.obj,,TAKP list: CleanupThreadResources
+0x10045afe,19,__initptd,library,library,,libcmt.lib:build\intel\mt_obj\tidtable.obj,,TAKP list: initializeThreadContext
+0x10045b11,103,__getptd,library,library,,libcmt.lib:build\intel\mt_obj\tidtable.obj,,TAKP list: getThreadLocalStorage
+0x10045b78,160,__freeptd,library,library,,libcmt.lib:build\intel\mt_obj\tidtable.obj,,TAKP list: cleanupThreadLocalData
+0x10045c18,97,?terminate@@YAXXZ,library,library,,libcmt.lib:build\intel\mt_obj\hooks.obj,,TAKP list: executeTerminationHandler
+0x10045c79,86,?_inconsistency@@YAXXZ,library,library,,libcmt.lib:build\intel\mt_obj\hooks.obj,,TAKP list: handleFatalError
+0x10045ccf,82,_iswctype,library,library,,libcmt.lib:build\intel\mt_obj\iswctype.obj,,TAKP list: checkCharacterType
+0x10045d21,127,__isctype,library,library,,libcmt.lib:build\intel\mt_obj\isctype.obj,,TAKP list: checkCharacterClassification
+0x10045da0,52,__allmul,library,library,,libcmt.lib:build\intel\mt_obj\llmul.obj,,
+0x10045dd4,18,__setdefaultprecision,library,library,,libcmt.lib:build\intel\mt_obj\fp8.obj,,TAKP list: initializeResourceContext
+0x10045de6,62,__ms_p5_test_fdiv,library,library,,libcmt.lib:..\build\intel\mt_obj\testfdiv.obj,,TAKP list: CheckSystemMathThreshold
+0x10045e24,41,__ms_p5_mp_test_fdiv,library,library,,libcmt.lib:..\build\intel\mt_obj\testfdiv.obj,,TAKP list: getSystemHandle
+0x10045e4d,90,__forcdecpt,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: reverseStringAfterDigits
+0x10045ea7,78,__cropzeros,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: trimTrailingZerosAfterDecimal
+0x10045ef5,24,__positive,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: isPositiveOrZero
+0x10045f0d,62,__fassign,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,
+0x10045f4b,97,__cftoe,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: formatDoubleToExponential
+0x10045fac,194,__cftoe2,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: formatDoubleWithExponent
+0x1004606e,85,__cftof,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: formatDoubleToFixed
+0x100460c3,167,__cftof2,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: formatDecimalPart
+0x1004616a,147,__cftog,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: formatDoubleToGeneral
+0x100461fd,81,__cfltcvt,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,
+0x1004624e,50,__shift,library,library,,libcmt.lib:..\build\intel\mt_obj\cvt.obj,,TAKP list: insertSpaceInString
+0x10046280,132,_strcmp,library,library,,libcmt.lib:build\intel\mt_obj\strcmp.obj,,
+0x10046304,188,___initstdio,library,library,,libcmt.lib:build\intel\mt_obj\_file.obj,,
+0x100463c0,47,__lock_file,library,library,,libcmt.lib:build\intel\mt_obj\_file.obj,,10 matched library functions call it as __lock_file; TAKP list: acquireFileHandleLock
+0x100463ef,35,__lock_file2,library,library,,libcmt.lib:build\intel\mt_obj\_file.obj,,fflush.obj's _flsall and stream.obj's __getstream call it as __lock_file2; TAKP list: enterFileHandleCriticalSection
+0x10046412,47,__unlock_file,library,library,,libcmt.lib:build\intel\mt_obj\_file.obj,,11 matched library functions call it as __unlock_file; TAKP list: releaseFileHandleLock
+0x10046441,35,__unlock_file2,library,library,,libcmt.lib:build\intel\mt_obj\_file.obj,,fflush.obj's _flsall and stream.obj's __getstream call it as __unlock_file2; TAKP list: leaveFileHandleCriticalSection
+0x10046464,444,__ioinit,library,library,,libcmt.lib:build\intel\mt_obj\ioinit.obj,,TAKP list: initializeFileHandles
+0x10046620,84,__ioterm,library,library,,libcmt.lib:build\intel\mt_obj\ioinit.obj,,TAKP list: cleanupDeviceResources
+0x10046674,141,__stbuf,library,library,,libcmt.lib:build\intel\mt_obj\_sftbuf.obj,,TAKP list: prepareFileBufferForOutput
+0x10046701,42,__ftbuf,library,library,,libcmt.lib:build\intel\mt_obj\_sftbuf.obj,,TAKP list: restoreFileBufferState
+0x1004672b,200,__getstream,library,library,,libcmt.lib:build\intel\mt_obj\stream.obj,,TAKP list: allocateFileHandle
+0x100467f3,368,__openfile,library,library,,libcmt.lib:build\intel\mt_obj\_open.obj,,TAKP list: openFileWithModeFlags
+0x10046963,101,__write,library,library,,libcmt.lib:build\intel\mt_obj\write.obj,,"_flsbuf, _flswbuf, fflush and fwrite call it as __write; TAKP list: writeToDevice"
+0x100469c8,408,__write_lk,library,library,,libcmt.lib:build\intel\mt_obj\write.obj,,TAKP list: writeFileData
+0x10046b60,821,_memcpy,library,library,,libcmt.lib:build\intel\mt_obj\memcpy.obj,,"realloc, a_env, fread and fwrite call it as _memcpy"
+0x10046e95,220,__filbuf,library,library,,libcmt.lib:build\intel\mt_obj\_filbuf.obj,,TAKP list: readNextCharFromFileBuffer
+0x10046f71,43,__freebuf,library,library,,libcmt.lib:build\intel\mt_obj\_freebuf.obj,,
+0x10046f9c,148,__commit,library,library,,libcmt.lib:build\intel\mt_obj\commit.obj,,TAKP list: flushFileBuffersByHandle
+0x10047030,88,_memset,library,library,,libcmt.lib:build\intel\mt_obj\memset.obj,,
+0x10047088,238,__msize,library,library,,libcmt.lib:build\intel\mt_obj\msize.obj,,TAKP list: getMemoryBlockSize
+0x10047176,291,__alloc_osfhnd,library,library,,libcmt.lib:build\intel\mt_obj\osfinfo.obj,,TAKP list: allocateFileHandle
+0x10047299,124,__set_osfhnd,library,library,,libcmt.lib:build\intel\mt_obj\osfinfo.obj,,TAKP list: associateHandleWithFileDescriptor
+0x10047315,127,__free_osfhnd,library,library,,libcmt.lib:build\intel\mt_obj\osfinfo.obj,,TAKP list: resetFileHandle
+0x10047394,66,__get_osfhandle,library,library,,libcmt.lib:build\intel\mt_obj\osfinfo.obj,,TAKP list: getWindowsFileHandleFromFileDescriptor
+0x100473d6,95,__lock_fhandle,library,library,,libcmt.lib:build\intel\mt_obj\osfinfo.obj,,TAKP list: acquireFileHandleLock
+0x10047435,34,__unlock_fhandle,library,library,,libcmt.lib:build\intel\mt_obj\osfinfo.obj,,TAKP list: releaseFileHandleLock
+0x10047457,297,__chsize_lk,library,library,,libcmt.lib:build\intel\mt_obj\chsize.obj,,TAKP list: resizeFile
+0x10047580,117,__aullrem,library,library,,libcmt.lib:build\intel\mt_obj\ullrem.obj,,
+0x100475f5,46,___tzset,library,library,,libcmt.lib:build\intel\mt_obj\tzset.obj,,"dtoxtime, localtim and strftime call it as ___tzset; TAKP list: initializeTimeZoneData"
+0x10047623,647,__tzset_lk,library,library,,libcmt.lib:build\intel\mt_obj\tzset.obj,,TAKP list: initializeTimeZoneSettings
+0x100478aa,33,__isindst,library,library,,libcmt.lib:build\intel\mt_obj\tzset.obj,,dtoxtime.obj and localtim.obj call it as __isindst; TAKP list: isDaylightSavingsTime
+0x100478cb,428,__isindst_lk,library,library,,libcmt.lib:build\intel\mt_obj\tzset.obj,,TAKP list: checkDaylightSavingsTime
+0x10047a77,320,_cvtdate,library,library,,libcmt.lib:build\intel\mt_obj\tzset.obj,,TAKP list: calculateDSTTransitionDay
+0x10047bb7,266,_gmtime,library,library,,libcmt.lib:build\intel\mt_obj\gmtime.obj,,TAKP list: convertUnixTimeToTimeStruct
+0x10047cc1,2767,__winput,library,library,,libcmt.lib:build\intel\mt_obj\winput.obj,,TAKP list: parseFormattedText
+0x10048790,90,__hextodec,library,library,,libcmt.lib:build\intel\mt_obj\winput.obj,,TAKP list: convertCharToHexValue
+0x100487ea,11,__inc,library,library,,libcmt.lib:build\intel\mt_obj\winput.obj,,winput.obj's __winput (15 times) and __whiteout call it; TAKP list: readNextInputCharacter
+0x100487f5,9,__un_inc,library,library,,libcmt.lib:build\intel\mt_obj\winput.obj,,TAKP list: ungetInputCharacter
+0x100487fe,16,_is_wctype,library,library,,libcmt.lib:build\intel\mt_obj\iswctype.obj,,
+0x1004880e,37,__whiteout,library,library,,libcmt.lib:build\intel\mt_obj\winput.obj,,TAKP list: skipWhitespaceAndReadNextChar
+0x10048833,27,_strftime,library,library,,libcmt.lib:build\intel\mt_obj\strftime.obj,,TAKP list: formatTimeStringWrapper
+0x1004884e,250,__Strftime,library,library,,libcmt.lib:build\intel\mt_obj\strftime.obj,,TAKP list: formatTimeString
+0x10048948,1007,__expandtime,library,library,,libcmt.lib:build\intel\mt_obj\strftime.obj,,TAKP list: formatTimeComponent
+0x10048d37,39,__store_str,library,library,,libcmt.lib:build\intel\mt_obj\strftime.obj,,TAKP list: copyStringToBuffer
+0x10048d5e,111,__store_num,library,library,,libcmt.lib:build\intel\mt_obj\strftime.obj,,TAKP list: formatNumberWithWidth
+0x10048dcd,73,__store_number,library,library,,libcmt.lib:build\intel\mt_obj\strftime.obj,,TAKP list: formatNumberWithZeroPadding
+0x10048e16,719,__store_winword,library,library,,libcmt.lib:build\intel\mt_obj\strftime.obj,,TAKP list: parseTimeFormatString
+0x100490e5,194,___loctotime_t,library,library,,libcmt.lib:build\intel\mt_obj\dtoxtime.obj,,TAKP list: convertDateTimeToUnixTimestamp
+0x100491a7,521,___crtLCMapStringW,library,library,,libcmt.lib:build\intel\mt_obj\w_map.obj,,TAKP list: mapStringWithLocale
+0x100493b0,48,_wcsncnt,library,library,,libcmt.lib:build\intel\mt_obj\w_map.obj,,"twin of w_cmp.obj's copy: directly follows w_map's __crtLCMapStringW (0x100491a7+521), its only caller; TAKP list: calculateWideStringLength"
+0x100493e0,123,_strlen,library,library,,libcmt.lib:build\intel\mt_obj\strlen.obj,,
+0x1004945b,241,__getwc_lk,library,library,,libcmt.lib:build\intel\mt_obj\fgetwc.obj,,TAKP list: readCharacterFromStream
+0x1004954c,185,__setenvp,library,library,,libcmt.lib:build\intel\mt_obj\stdenvp.obj,,TAKP list: parseAndStoreConfigStrings
+0x10049605,153,__setargv,library,library,,libcmt.lib:build\intel\mt_obj\stdargv.obj,,TAKP list: initializeCommandLineArguments
+0x1004969e,436,_parse_cmdline,library,library,,libcmt.lib:build\intel\mt_obj\stdargv.obj,,TAKP list: parseCommandLine
+0x10049852,306,___crtGetEnvironmentStringsA,library,library,,libcmt.lib:build\intel\mt_obj\a_env.obj,,TAKP list: getEnvironmentStrings
+0x10049984,6,_DllMain@12,library,library,,libcmt.lib:build\intel\mt_obj\dllmain.obj,,dllcrt0.obj's __DllMainCRTStartup@12 calls it as _DllMain@12: the C library's own DllMain (return TRUE); TAKP list: AlwaysReturnTrue
+0x1004998a,57,__FF_MSGBANNER,library,library,,libcmt.lib:build\intel\mt_obj\crt0msg.obj,,TAKP list: handleTerminationHooks
+0x100499c3,339,__NMSG_WRITE,library,library,,libcmt.lib:build\intel\mt_obj\crt0msg.obj,,TAKP list: displayRuntimeError
+0x10049b16,318,__XcptFilter,library,library,,libcmt.lib:build\intel\mt_obj\winxfltr.obj,,TAKP list: handleCustomException
+0x10049c54,58,_xcptlookup,library,library,,libcmt.lib:build\intel\mt_obj\winxfltr.obj,,TAKP list: findExceptionHandlerByCode
+0x10049c8e,23,_strtol,library,library,,libcmt.lib:build\intel\mt_obj\strtol.obj,,TAKP list: parseHeapOptionWrapper
+0x10049ca5,517,_strtoxl,library,library,,libcmt.lib:build\intel\mt_obj\strtol.obj,,TAKP list: parseStringToInteger
+0x10049eaa,68,__getbuf,library,library,,libcmt.lib:build\intel\mt_obj\_getbuf.obj,,TAKP list: initializeFileBuffer
+0x10049eee,41,__isatty,library,library,,libcmt.lib:build\intel\mt_obj\isatty.obj,,TAKP list: isValidFileHandle
+0x10049f17,93,_mbtowc,library,library,,libcmt.lib:build\intel\mt_obj\mbtowc.obj,,"fgetwc.obj, winput.obj and woutput.obj call it as _mbtowc; TAKP list: convertMultiByteToWideCharThreadSafe"
+0x10049f74,201,__mbtowc_lk,library,library,,libcmt.lib:build\intel\mt_obj\mbtowc.obj,,TAKP list: convertSingleByteToWideChar
+0x1004a03d,249,__putwc_lk,library,library,,libcmt.lib:build\intel\mt_obj\fputwc.obj,,TAKP list: writeWideCharToBuffer
+0x1004a136,89,_wctomb,library,library,,libcmt.lib:build\intel\mt_obj\wctomb.obj,,TAKP list: convertWideCharToMultiByte
+0x1004a18f,105,__wctomb_lk,library,library,,libcmt.lib:build\intel\mt_obj\wctomb.obj,,TAKP list: convertSingleWideCharToMultiByte
+0x1004a1f8,100,?__CxxUnhandledExceptionFilter@@YGJPAU_EXCEPTION_POINTERS@@@Z,library,library,,libcmt.lib:build\intel\mt_obj\unhandld.obj,,TAKP list: handleMessageOrTermination
+0x1004a25c,28,?_ValidateRead@@YAHPBXI@Z,library,library,,libcmt.lib:build\intel\mt_obj\validate.obj,,frame.obj's FindHandler and BuildCatchObject call it as _ValidateRead; TAKP list: isMemoryReadable
+0x1004a278,28,?_ValidateWrite@@YAHPAXI@Z,library,library,,libcmt.lib:build\intel\mt_obj\validate.obj,,frame.obj's BuildCatchObject calls it as _ValidateWrite; TAKP list: isMemoryWritable
+0x1004a294,24,?_ValidateExecute@@YAHP6GHXZ@Z,library,library,,libcmt.lib:build\intel\mt_obj\validate.obj,,TAKP list: isValidFunctionPointer
+0x1004a2ac,23,_abort,library,library,,libcmt.lib:build\intel\mt_obj\abort.obj,,hooks.obj's terminate calls it as _abort; TAKP list: HandleFatalRuntimeError
+0x1004a2c3,453,___crtGetStringTypeW,library,library,,libcmt.lib:build\intel\mt_obj\w_str.obj,,TAKP list: getStringTypeWrapper
+0x1004a488,329,___crtGetStringTypeA,library,library,,libcmt.lib:build\intel\mt_obj\a_str.obj,,TAKP list: getStringTypeWrapper
+0x1004a5d1,53,__control87,library,library,,libcmt.lib:..\build\intel\mt_obj\ieee87.obj,,TAKP list: updateFPUControlFlags
+0x1004a606,22,__controlfp,library,library,,libcmt.lib:..\build\intel\mt_obj\ieee87.obj,,TAKP list: initializeResourceContextWithFlags
+0x1004a61c,146,__abstract_cw,library,library,,libcmt.lib:..\build\intel\mt_obj\ieee87.obj,,TAKP list: convertFPUControlWordToFlags
+0x1004a6ae,137,__hw_cw,library,library,,libcmt.lib:..\build\intel\mt_obj\ieee87.obj,,TAKP list: convertFlagsToFPUControlWord
+0x1004a737,111,_tolower,library,library,,libcmt.lib:build\intel\mt_obj\tolower.obj,,TAKP list: convertCharacterCase
+0x1004a7a6,203,__tolower_lk,library,library,,libcmt.lib:build\intel\mt_obj\tolower.obj,,TAKP list: convertCharacterToLowercase
+0x1004a871,73,__ZeroTail,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,TAKP list: isBitRangeEmpty
+0x1004a8ba,86,__IncMan,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,TAKP list: clearBitAndPropagateCarry
+0x1004a910,140,__RoundMan,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,TAKP list: roundBitsAfterPrecision
+0x1004a99c,27,__CopyMan,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,TAKP list: copyMemoryBlock
+0x1004a9b7,12,__FillZeroMan,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,intrncvt.obj's __ld12cvt calls it (3 times); TAKP list: clearMemoryBlock
+0x1004a9c3,27,__IsZeroMan,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,TAKP list: isMemoryBlockZero
+0x1004a9de,141,__ShrMan,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,TAKP list: shiftBitsRight
+0x1004aa6b,364,__ld12cvt,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,TAKP list: convertFloatingPointFormat
+0x1004abd7,22,__ld12tod,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,"__atodbl (0x1004ac03) calls it; in front of __ld12tof, in the object's order; TAKP list: convertToFloatFormat"
+0x1004abed,22,__ld12tof,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,__atoflt (0x1004ac30) calls it; TAKP list: convertFloatToUint
+0x1004ac03,45,__atodbl,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,cvt.obj's __fassign calls it as __atodbl; TAKP list: convertStringToFloat
+0x1004ac30,45,__atoflt,library,library,,libcmt.lib:..\build\intel\mt_obj\intrncvt.obj,,cvt.obj's __fassign calls it as __atoflt; TAKP list: convertStringToFloat
+0x1004ac5d,119,__fptostr,library,library,,libcmt.lib:build\intel\mt_obj\_fptostr.obj,,TAKP list: formatMantissaDigits
+0x1004acd4,92,__fltout2,library,library,,libcmt.lib:..\build\intel\mt_obj\cfout.obj,,TAKP list: parseDoubleComponents
+0x1004ad30,192,___dtold,library,library,,libcmt.lib:..\build\intel\mt_obj\cfout.obj,,TAKP list: convertDoubleToExtendedFloat
+0x1004adf0,16,_strcpy,library,library,,libcmt.lib:build\intel\mt_obj\strcat.obj,,"strcat.obj and mbscat.obj are the same 240 bytes; every caller (cvt, tzset, stdenvp, crt0msg, cfout, x10fout, setenv, strdup) names _strcpy in its relocations, none __mbscpy; TAKP list: copyStringToBuffer"
+0x1004ae00,224,_strcat,library,library,,libcmt.lib:build\intel\mt_obj\strcat.obj,,"as _strcpy 0x1004adf0: strcat.obj, not mbscat.obj; TAKP list: appendString"
+0x1004aee0,9,__fptrap,library,library,,libcmt.lib:build\intel\mt_obj\crt0fp.obj,,the only library function with these 9 bytes
+0x1004aee9,129,__fcloseall,library,library,,libcmt.lib:build\intel\mt_obj\closeall.obj,,
+0x1004af6a,97,__setmode_lk,library,library,,libcmt.lib:build\intel\mt_obj\setmode.obj,,TAKP list: setFileMode
+0x1004afcb,125,__getenv_lk,library,library,,libcmt.lib:build\intel\mt_obj\getenv.obj,,TAKP list: getEnvironmentVariable
+0x1004b048,248,__ungetwc_lk,library,library,,libcmt.lib:build\intel\mt_obj\ungetwc.obj,,TAKP list: pushCharacterToInputBuffer
+0x1004b140,208,__strcmpi,confirmed,library,,libcmt.lib:build\intel\mt_obj\stricmp.obj,,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid; TAKP list: compareStrings"
+0x1004b210,64,_strcspn,library,library,,libcmt.lib:build\intel\mt_obj\strcspn.obj,,TAKP list: findFirstCharInSet
+0x1004b250,58,_strpbrk,library,library,,libcmt.lib:build\intel\mt_obj\strpbrk.obj,,TAKP list: findFirstCharInSet
+0x1004b28a,231,__filwbuf,library,library,,libcmt.lib:build\intel\mt_obj\_filwbuf.obj,,TAKP list: readWideCharFromFileBuffer
+0x1004b371,41,_ungetc,library,library,,libcmt.lib:build\intel\mt_obj\ungetc.obj,,TAKP list: processFileOperationWithLock
+0x1004b39a,110,__ungetc_lk,library,library,,libcmt.lib:build\intel\mt_obj\ungetc.obj,,TAKP list: writeCharacterToFile
+0x1004b408,429,__setmbcp,library,library,,libcmt.lib:build\intel\mt_obj\mbctype.obj,,TAKP list: initializeCodePageCharacterTable
+0x1004b5b5,74,_getSystemCP,library,library,,libcmt.lib:build\intel\mt_obj\mbctype.obj,,TAKP list: resolveCodePageIdentifier
+0x1004b5ff,51,_CPtoLCID,library,library,,libcmt.lib:build\intel\mt_obj\mbctype.obj,,TAKP list: getCodePageLanguageIdentifier
+0x1004b632,41,_setSBCS,library,library,,libcmt.lib:build\intel\mt_obj\mbctype.obj,,mbctype.obj's __setmbcp calls it; TAKP list: resetCodePageCharacterTable
+0x1004b65b,389,_setSBUpLow,library,library,,libcmt.lib:build\intel\mt_obj\mbctype.obj,,TAKP list: populateCharacterCaseMapping
+0x1004b7e0,28,___initmbctable,library,library,,libcmt.lib:build\intel\mt_obj\mbctype.obj,,stdargv.obj's __setargv and stdenvp.obj's __setenvp call it as ___initmbctable; TAKP list: initializeSystemOnceEnsureCodePageInitialized
+0x1004b7fc,137,___crtMessageBoxA,library,library,,libcmt.lib:build\intel\mt_obj\crtmbox.obj,,TAKP list: showMessageBox
+0x1004b885,111,_toupper,library,library,,libcmt.lib:build\intel\mt_obj\toupper.obj,,TAKP list: convertToUpperCase
+0x1004b8f4,204,__toupper_lk,library,library,,libcmt.lib:build\intel\mt_obj\toupper.obj,,TAKP list: convertCharacterToUpperCase
+0x1004b9c0,295,__flswbuf,library,library,,libcmt.lib:build\intel\mt_obj\_flswbuf.obj,,TAKP list: flushAndWriteWideCharToBuffer
+0x1004bae7,386,_raise,library,library,,libcmt.lib:build\intel\mt_obj\winsig.obj,,TAKP list: handleExceptionByType
+0x1004bc69,61,_siglookup,library,library,,libcmt.lib:build\intel\mt_obj\winsig.obj,,TAKP list: findExceptionHandlerByType
+0x1004bca6,548,___crtLCMapStringA,library,library,,libcmt.lib:build\intel\mt_obj\a_map.obj,,TAKP list: mapStringWithLocale
+0x1004beca,43,_strncnt,library,library,,libcmt.lib:build\intel\mt_obj\a_map.obj,,twin of a_cmp.obj's copy (same code; the linker kept one): it directly follows a_map's __crtLCMapStringA (0x1004bca6+548) in a_map.obj's section order; called from __crtLCMapStringA and __crtCompareStringA; TAKP list: calculateStringLength
+0x1004bef5,33,___addl,library,library,,libcmt.lib:..\build\intel\mt_obj\mantold.obj,,TAKP list: addWithCarry
+0x1004bf16,94,___add_12,library,library,,libcmt.lib:..\build\intel\mt_obj\mantold.obj,,
+0x1004bf74,46,___shl_12,library,library,,libcmt.lib:..\build\intel\mt_obj\mantold.obj,,TAKP list: shiftLeft96Bit
+0x1004bfa2,45,___shr_12,library,library,,libcmt.lib:..\build\intel\mt_obj\mantold.obj,,TAKP list: shiftRight96Bit
+0x1004bfcf,199,___mtold12,library,library,,libcmt.lib:..\build\intel\mt_obj\mantold.obj,,TAKP list: convertDigitsToFloat96
+0x1004c096,1233,___strgtold12,library,library,,libcmt.lib:..\build\intel\mt_obj\strgtold.obj,,TAKP list: parseStringToFloat96
+0x1004c567,659,_$I10_OUTPUT,library,library,,libcmt.lib:..\build\intel\mt_obj\x10fout.obj,,TAKP list: formatExtendedFloatToString
+0x1004c7fa,63,__mbsnbicoll,library,library,,libcmt.lib:build\intel\mt_obj\mbsnbico.obj,,
+0x1004c839,119,___wtomb_environ,library,library,,libcmt.lib:build\intel\mt_obj\wtombenv.obj,,TAKP list: loadConfigFromEnvironmentVariables
+0x1004c8b0,257,__strnicmp,library,library,,libcmt.lib:build\intel\mt_obj\strnicmp.obj,,TAKP list: compareStringsIgnoreCase
+0x1004c9b1,544,___ld12mul,library,library,,libcmt.lib:..\build\intel\mt_obj\tenpow.obj,,TAKP list: multiplyExtendedFloat
+0x1004cbd1,124,___multtenpow12,library,library,,libcmt.lib:..\build\intel\mt_obj\tenpow.obj,,TAKP list: applyExponentToFloat96
+0x1004cc4d,637,___crtCompareStringA,library,library,,libcmt.lib:build\intel\mt_obj\a_cmp.obj,,TAKP list: compareStringsWithLocale
+0x1004ceca,391,___crtsetenv,library,library,,libcmt.lib:build\intel\mt_obj\setenv.obj,,TAKP list: processConfigEntry
+0x1004d051,88,_findenv,library,library,,libcmt.lib:build\intel\mt_obj\setenv.obj,,TAKP list: findConfigEntryIndex
+0x1004d0a9,103,_copy_environ,library,library,,libcmt.lib:build\intel\mt_obj\setenv.obj,,TAKP list: duplicateConfigEntries
+0x1004d110,151,__mbschr,library,library,,libcmt.lib:build\intel\mt_obj\mbschr.obj,,TAKP list: findCharacterInString
+0x1004d1a7,57,__strdup,library,library,,libcmt.lib:build\intel\mt_obj\strdup.obj,,"strdup.obj and mbsdup.obj are identical; its one caller, setenv.obj's copy_environ, names __strdup; TAKP list: duplicateString"
+0x1004d1e0,156,??0_Lockit@std@@QAE@XZ,library,library,,libcpmt.lib:build\intel\mt_obj\xlock.obj,,TAKP list: enterCriticalSectionWithInitialization
+0x1004d27c,22,??1_Lockit@std@@QAE@XZ,library,library,,libcpmt.lib:build\intel\mt_obj\xlock.obj,,the only library function with these bytes; after xlock.obj's constructor 0x1004d1e0; TAKP list: ReleaseCriticalSectionIfTarget
+0x1004d292,6,RtlUnwind,import,import,,,,import: RtlUnwind
+0x1004d298,223,__wcsicmp,confirmed,library,,libcmt.lib:build\intel\mt_obj\wcsicmp.obj,,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid; TAKP list: compareStringsIgnoreCase"
+0x1004d377,248,__wcsnicmp,confirmed,library,,libcmt.lib:build\intel\mt_obj\wcsnicmp.obj,,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid; TAKP list: compareStringsIgnoreCase"
+0x1004d46f,317,__wcslwr,confirmed,library,,libcmt.lib:build\intel\mt_obj\wcslwr.obj,,"OLDNAMES.lib's old name: the original called it so, and the linker then takes it in its second pass, which puts it where the DLL has it; both names stay valid; TAKP list: convertStringToLowercase"
+0x1004d5ac,132,__towlower_lk,library,library,,libcmt.lib:build\intel\mt_obj\towlower.obj,,TAKP list: convertCharacterToLowercase
+0x1004d630,32,"clean-up of 0x10001d90, state 0",table,clean-up,,,,
+0x1004d650,32,"clean-up of 0x10008080, state 0",table,clean-up,,,,
+0x1004d670,8,"clean-up of 0x10009080, state 0",table,clean-up,,,,
+0x1004d678,8,"clean-up of 0x10009080, state 1",table,clean-up,,,,
+0x1004d680,8,"clean-up of 0x10009080, state 2",table,clean-up,,,,
+0x1004d688,8,"clean-up of 0x10009080, state 3",table,clean-up,,,,
+0x1004d690,8,"clean-up of 0x10009080, state 4",table,clean-up,,,,
+0x1004d698,8,"clean-up of 0x10009080, state 5",table,clean-up,,,,
+0x1004d6a0,8,"clean-up of 0x10009080, state 6",table,clean-up,,,,
+0x1004d6a8,8,"clean-up of 0x10009080, state 7",table,clean-up,,,,
+0x1004d6b0,8,"clean-up of 0x10009080, state 8",table,clean-up,,,,
+0x1004d6b8,8,"clean-up of 0x10009080, state 9",table,clean-up,,,,
+0x1004d6c0,8,"clean-up of 0x10009080, state 10",table,clean-up,,,,
+0x1004d6c8,8,"clean-up of 0x10009080, state 11",table,clean-up,,,,
+0x1004d6d0,8,"clean-up of 0x10009080, state 12",table,clean-up,,,,
+0x1004d6d8,8,"clean-up of 0x10009080, state 13",table,clean-up,,,,
+0x1004d6e0,8,"clean-up of 0x10009080, state 14",table,clean-up,,,,
+0x1004d6e8,8,"clean-up of 0x10009080, state 15",table,clean-up,,,,
+0x1004d6f0,8,"clean-up of 0x10009080, state 16",table,clean-up,,,,
+0x1004d6f8,8,"clean-up of 0x10009080, state 17",table,clean-up,,,,
+0x1004d700,8,"clean-up of 0x10009080, state 18",table,clean-up,,,,
+0x1004d708,8,"clean-up of 0x10009080, state 19",table,clean-up,,,,
+0x1004d710,8,"clean-up of 0x10009080, state 20",table,clean-up,,,,
+0x1004d718,8,"clean-up of 0x10009080, state 21",table,clean-up,,,,
+0x1004d720,8,"clean-up of 0x10009080, state 22",table,clean-up,,,,
+0x1004d728,8,"clean-up of 0x10009080, state 23",table,clean-up,,,,
+0x1004d730,8,"clean-up of 0x10009080, state 24",table,clean-up,,,,
+0x1004d738,8,"clean-up of 0x10009080, state 25",table,clean-up,,,,
+0x1004d740,8,"clean-up of 0x10009080, state 26",table,clean-up,,,,
+0x1004d748,8,"clean-up of 0x10009080, state 27",table,clean-up,,,,
+0x1004d750,8,"clean-up of 0x10009080, state 28",table,clean-up,,,,
+0x1004d758,8,"clean-up of 0x10009080, state 29",table,clean-up,,,,
+0x1004d760,8,"clean-up of 0x10009080, state 30",table,clean-up,,,,
+0x1004d768,8,"clean-up of 0x10009080, state 31",table,clean-up,,,,
+0x1004d770,8,"clean-up of 0x10009080, state 32",table,clean-up,,,,
+0x1004d778,8,"clean-up of 0x10009080, state 33",table,clean-up,,,,
+0x1004d780,8,"clean-up of 0x10009080, state 34",table,clean-up,,,,
+0x1004d788,8,"clean-up of 0x10009080, state 35",table,clean-up,,,,
+0x1004d790,8,"clean-up of 0x10009080, state 36",table,clean-up,,,,
+0x1004d798,8,"clean-up of 0x10009080, state 37",table,clean-up,,,,
+0x1004d7a0,8,"clean-up of 0x10009080, state 38",table,clean-up,,,,
+0x1004d7a8,8,"clean-up of 0x10009080, state 39",table,clean-up,,,,
+0x1004d7b0,8,"clean-up of 0x10009080, state 40",table,clean-up,,,,
+0x1004d7b8,8,"clean-up of 0x10009080, state 41",table,clean-up,,,,
+0x1004d7c0,8,"clean-up of 0x10009080, state 42",table,clean-up,,,,
+0x1004d7c8,8,"clean-up of 0x10009080, state 43",table,clean-up,,,,
+0x1004d7d0,8,"clean-up of 0x10009080, state 44",table,clean-up,,,,
+0x1004d7d8,8,"clean-up of 0x10009080, state 45",table,clean-up,,,,
+0x1004d7e0,8,"clean-up of 0x10009080, state 46",table,clean-up,,,,
+0x1004d7e8,8,"clean-up of 0x10009080, state 47",table,clean-up,,,,
+0x1004d7f0,8,"clean-up of 0x10009080, state 48",table,clean-up,,,,
+0x1004d7f8,8,"clean-up of 0x10009080, state 49",table,clean-up,,,,
+0x1004d800,8,"clean-up of 0x10009080, state 50",table,clean-up,,,,
+0x1004d808,8,"clean-up of 0x10009080, state 51",table,clean-up,,,,
+0x1004d810,8,"clean-up of 0x10009080, state 52",table,clean-up,,,,
+0x1004d818,8,"clean-up of 0x10009080, state 53",table,clean-up,,,,
+0x1004d820,8,"clean-up of 0x10009080, state 54",table,clean-up,,,,
+0x1004d828,8,"clean-up of 0x10009080, state 55",table,clean-up,,,,
+0x1004d830,8,"clean-up of 0x10009080, state 56",table,clean-up,,,,
+0x1004d838,8,"clean-up of 0x10009080, state 57",table,clean-up,,,,
+0x1004d840,8,"clean-up of 0x10009080, state 58",table,clean-up,,,,
+0x1004d848,8,"clean-up of 0x10009080, state 59",table,clean-up,,,,
+0x1004d850,8,"clean-up of 0x10009080, state 60",table,clean-up,,,,
+0x1004d858,8,"clean-up of 0x10009080, state 61",table,clean-up,,,,
+0x1004d860,8,"clean-up of 0x10009080, state 62",table,clean-up,,,,
+0x1004d868,8,"clean-up of 0x10009080, state 63",table,clean-up,,,,
+0x1004d870,8,"clean-up of 0x10009080, state 64",table,clean-up,,,,
+0x1004d878,8,"clean-up of 0x10009080, state 65",table,clean-up,,,,
+0x1004d880,8,"clean-up of 0x10009080, state 66",table,clean-up,,,,
+0x1004d888,8,"clean-up of 0x10009080, state 67",table,clean-up,,,,
+0x1004d890,8,"clean-up of 0x10009080, state 68",table,clean-up,,,,
+0x1004d898,8,"clean-up of 0x10009080, state 69",table,clean-up,,,,
+0x1004d8a0,8,"clean-up of 0x10009080, state 70",table,clean-up,,,,
+0x1004d8a8,8,"clean-up of 0x10009080, state 71",table,clean-up,,,,
+0x1004d8b0,8,"clean-up of 0x10009080, state 72",table,clean-up,,,,
+0x1004d8b8,8,"clean-up of 0x10009080, state 73",table,clean-up,,,,
+0x1004d8c0,32,"clean-up of 0x10009080, state 74",table,clean-up,,,,
+0x1004d8e0,32,"clean-up of 0x10009fc0, state 0",table,clean-up,,,,
+0x1004d900,8,"clean-up of 0x1000a0d0, state 1",table,clean-up,,,,
+0x1004d908,8,"clean-up of 0x1000a0d0, state 2",table,clean-up,,,,
+0x1004d910,8,"clean-up of 0x1000a0d0, state 3",table,clean-up,,,,
+0x1004d918,8,"clean-up of 0x1000a0d0, state 4",table,clean-up,,,,
+0x1004d920,8,"clean-up of 0x1000a0d0, state 5",table,clean-up,,,,
+0x1004d928,8,"clean-up of 0x1000a0d0, state 6",table,clean-up,,,,
+0x1004d930,8,"clean-up of 0x1000a0d0, state 7",table,clean-up,,,,
+0x1004d938,24,"clean-up of 0x1000a0d0, state 8",table,clean-up,,,,
+0x1004d950,8,"clean-up of 0x1000a2f0, state 0",table,clean-up,,,,
+0x1004d958,8,"clean-up of 0x1000a2f0, state 1",table,clean-up,,,,
+0x1004d960,11,"clean-up of 0x1000a2f0, state 2",table,clean-up,,,,
+0x1004d96b,8,"clean-up of 0x1000a2f0, state 3",table,clean-up,,,,
+0x1004d973,8,"clean-up of 0x1000a2f0, state 4",table,clean-up,,,,
+0x1004d97b,21,"clean-up of 0x1000a2f0, state 5",table,clean-up,,,,
+0x1004d990,32,"clean-up of 0x1000a960, state 0",table,clean-up,,,,
+0x1004d9b0,32,"clean-up of 0x1000aa80, state 0",table,clean-up,,,,
+0x1004d9d0,8,"clean-up of 0x10011a90, state 0",table,clean-up,,,,
+0x1004d9d8,11,"clean-up of 0x10011a90, state 1",table,clean-up,,,,
+0x1004d9e3,8,"clean-up of 0x10011a90, state 2",table,clean-up,,,,
+0x1004d9eb,11,"clean-up of 0x10011a90, state 3",table,clean-up,,,,
+0x1004d9f6,11,"clean-up of 0x10011a90, state 4",table,clean-up,,,,
+0x1004da01,11,"clean-up of 0x10011a90, state 5",table,clean-up,,,,
+0x1004da0c,11,"clean-up of 0x10011a90, state 6",table,clean-up,,,,
+0x1004da17,11,"clean-up of 0x10011a90, state 7",table,clean-up,,,,
+0x1004da22,8,"clean-up of 0x10011a90, state 8",table,clean-up,,,,
+0x1004da2a,11,"clean-up of 0x10011a90, state 9",table,clean-up,,,,
+0x1004da35,8,"clean-up of 0x10011a90, state 10",table,clean-up,,,,
+0x1004da3d,8,"clean-up of 0x10011a90, state 11",table,clean-up,,,,
+0x1004da45,8,"clean-up of 0x10011a90, state 12",table,clean-up,,,,
+0x1004da4d,19,"clean-up of 0x10011a90, state 13",table,clean-up,,,,
+0x1004da60,8,"clean-up of 0x10011ec0, state 0",table,clean-up,,,,
+0x1004da68,8,"clean-up of 0x10011ec0, state 1",table,clean-up,,,,
+0x1004da70,8,"clean-up of 0x10011ec0, state 2",table,clean-up,,,,
+0x1004da78,24,"clean-up of 0x10011ec0, state 3",table,clean-up,,,,
+0x1004da90,32,"clean-up of 0x100120b0, state 0",table,clean-up,,,,
+0x1004dab0,8,"clean-up of 0x10012100, state 0",table,clean-up,,,,
+0x1004dab8,8,"clean-up of 0x10012100, state 1",table,clean-up,,,,
+0x1004dac0,8,"clean-up of 0x10012100, state 2",table,clean-up,,,,
+0x1004dac8,24,"clean-up of 0x10012100, state 3",table,clean-up,,,,
+0x1004dae0,32,"clean-up of 0x10013620, state 0",table,clean-up,,,,
+0x1004db00,32,"clean-up of 0x10013c80, state 0",table,clean-up,,,,
+0x1004db20,32,"clean-up of 0x10013d30, state 0",table,clean-up,,,,
+0x1004db40,8,"clean-up of 0x10013e80, state 0",table,clean-up,,,,
+0x1004db48,8,"clean-up of 0x10013e80, state 1",table,clean-up,,,,
+0x1004db50,11,"clean-up of 0x10013e80, state 2",table,clean-up,,,,
+0x1004db5b,21,"clean-up of 0x10013e80, state 3",table,clean-up,,,,
+0x1004db70,32,"clean-up of 0x1001d3c0, state 0",table,clean-up,,,,
+0x1004db90,14,"clean-up of 0x1001fc80, state 0",table,clean-up,,,,
+0x1004db9e,14,"clean-up of 0x1001fc80, state 1",table,clean-up,,,,
+0x1004dbac,20,exception handler of 0x1001fc80,table,clean-up,,,,
+0x1004dbc0,8,"clean-up of 0x100235c0, state 0",table,clean-up,,,,
+0x1004dbc8,8,"clean-up of 0x100235c0, state 1",table,clean-up,,,,
+0x1004dbd0,8,"clean-up of 0x100235c0, state 2",table,clean-up,,,,
+0x1004dbd8,8,"clean-up of 0x100235c0, state 3",table,clean-up,,,,
+0x1004dbe0,8,"clean-up of 0x100235c0, state 4",table,clean-up,,,,
+0x1004dbe8,8,"clean-up of 0x100235c0, state 5",table,clean-up,,,,
+0x1004dbf0,8,"clean-up of 0x100235c0, state 6",table,clean-up,,,,
+0x1004dbf8,8,"clean-up of 0x100235c0, state 7",table,clean-up,,,,
+0x1004dc00,8,"clean-up of 0x100235c0, state 8",table,clean-up,,,,
+0x1004dc08,8,"clean-up of 0x100235c0, state 9",table,clean-up,,,,
+0x1004dc10,8,"clean-up of 0x100235c0, state 10",table,clean-up,,,,
+0x1004dc18,8,"clean-up of 0x100235c0, state 11",table,clean-up,,,,
+0x1004dc20,8,"clean-up of 0x100235c0, state 12",table,clean-up,,,,
+0x1004dc28,8,"clean-up of 0x100235c0, state 13",table,clean-up,,,,
+0x1004dc30,8,"clean-up of 0x100235c0, state 14",table,clean-up,,,,
+0x1004dc38,8,"clean-up of 0x100235c0, state 15",table,clean-up,,,,
+0x1004dc40,8,"clean-up of 0x100235c0, state 16",table,clean-up,,,,
+0x1004dc48,8,"clean-up of 0x100235c0, state 17",table,clean-up,,,,
+0x1004dc50,8,"clean-up of 0x100235c0, state 18",table,clean-up,,,,
+0x1004dc58,8,"clean-up of 0x100235c0, state 19",table,clean-up,,,,
+0x1004dc60,8,"clean-up of 0x100235c0, state 20",table,clean-up,,,,
+0x1004dc68,8,"clean-up of 0x100235c0, state 21",table,clean-up,,,,
+0x1004dc70,8,"clean-up of 0x100235c0, state 22",table,clean-up,,,,
+0x1004dc78,8,"clean-up of 0x100235c0, state 23",table,clean-up,,,,
+0x1004dc80,8,"clean-up of 0x100235c0, state 24",table,clean-up,,,,
+0x1004dc88,8,"clean-up of 0x100235c0, state 25",table,clean-up,,,,
+0x1004dc90,8,"clean-up of 0x100235c0, state 26",table,clean-up,,,,
+0x1004dc98,8,"clean-up of 0x100235c0, state 27",table,clean-up,,,,
+0x1004dca0,8,"clean-up of 0x100235c0, state 28",table,clean-up,,,,
+0x1004dca8,8,"clean-up of 0x100235c0, state 29",table,clean-up,,,,
+0x1004dcb0,8,"clean-up of 0x100235c0, state 30",table,clean-up,,,,
+0x1004dcb8,8,"clean-up of 0x100235c0, state 31",table,clean-up,,,,
+0x1004dcc0,8,"clean-up of 0x100235c0, state 32",table,clean-up,,,,
+0x1004dcc8,8,"clean-up of 0x100235c0, state 33",table,clean-up,,,,
+0x1004dcd0,8,"clean-up of 0x100235c0, state 34",table,clean-up,,,,
+0x1004dcd8,8,"clean-up of 0x100235c0, state 35",table,clean-up,,,,
+0x1004dce0,8,"clean-up of 0x100235c0, state 36",table,clean-up,,,,
+0x1004dce8,8,"clean-up of 0x100235c0, state 37",table,clean-up,,,,
+0x1004dcf0,8,"clean-up of 0x100235c0, state 38",table,clean-up,,,,
+0x1004dcf8,8,"clean-up of 0x100235c0, state 39",table,clean-up,,,,
+0x1004dd00,8,"clean-up of 0x100235c0, state 40",table,clean-up,,,,
+0x1004dd08,8,"clean-up of 0x100235c0, state 41",table,clean-up,,,,
+0x1004dd10,8,"clean-up of 0x100235c0, state 42",table,clean-up,,,,
+0x1004dd18,8,"clean-up of 0x100235c0, state 43",table,clean-up,,,,
+0x1004dd20,8,"clean-up of 0x100235c0, state 44",table,clean-up,,,,
+0x1004dd28,8,"clean-up of 0x100235c0, state 45",table,clean-up,,,,
+0x1004dd30,8,"clean-up of 0x100235c0, state 46",table,clean-up,,,,
+0x1004dd38,24,"clean-up of 0x100235c0, state 47",table,clean-up,,,,
+0x1004dd50,14,"clean-up of 0x10024080, state 0",table,clean-up,,,,
+0x1004dd5e,11,"clean-up of 0x10024080, state 1",table,clean-up,,,,
+0x1004dd69,11,"clean-up of 0x10024080, state 2",table,clean-up,,,,
+0x1004dd74,11,"clean-up of 0x10024080, state 3",table,clean-up,,,,
+0x1004dd7f,11,"clean-up of 0x10024080, state 4",table,clean-up,,,,
+0x1004dd8a,14,"clean-up of 0x10024080, state 5",table,clean-up,,,,
+0x1004dd98,11,"clean-up of 0x10024080, state 6",table,clean-up,,,,
+0x1004dda3,11,"clean-up of 0x10024080, state 7",table,clean-up,,,,
+0x1004ddae,11,"clean-up of 0x10024080, state 8",table,clean-up,,,,
+0x1004ddb9,11,"clean-up of 0x10024080, state 9",table,clean-up,,,,
+0x1004ddc4,14,"clean-up of 0x10024080, state 10",table,clean-up,,,,
+0x1004ddd2,11,"clean-up of 0x10024080, state 11",table,clean-up,,,,
+0x1004dddd,11,"clean-up of 0x10024080, state 12",table,clean-up,,,,
+0x1004dde8,11,"clean-up of 0x10024080, state 13",table,clean-up,,,,
+0x1004ddf3,11,"clean-up of 0x10024080, state 14",table,clean-up,,,,
+0x1004ddfe,14,"clean-up of 0x10024080, state 15",table,clean-up,,,,
+0x1004de0c,11,"clean-up of 0x10024080, state 16",table,clean-up,,,,
+0x1004de17,11,"clean-up of 0x10024080, state 17",table,clean-up,,,,
+0x1004de22,11,"clean-up of 0x10024080, state 18",table,clean-up,,,,
+0x1004de2d,11,"clean-up of 0x10024080, state 19",table,clean-up,,,,
+0x1004de38,14,"clean-up of 0x10024080, state 20",table,clean-up,,,,
+0x1004de46,11,"clean-up of 0x10024080, state 21",table,clean-up,,,,
+0x1004de51,11,"clean-up of 0x10024080, state 22",table,clean-up,,,,
+0x1004de5c,11,"clean-up of 0x10024080, state 23",table,clean-up,,,,
+0x1004de67,11,"clean-up of 0x10024080, state 24",table,clean-up,,,,
+0x1004de72,14,"clean-up of 0x10024080, state 25",table,clean-up,,,,
+0x1004de80,11,"clean-up of 0x10024080, state 26",table,clean-up,,,,
+0x1004de8b,11,"clean-up of 0x10024080, state 27",table,clean-up,,,,
+0x1004de96,11,"clean-up of 0x10024080, state 28",table,clean-up,,,,
+0x1004dea1,11,"clean-up of 0x10024080, state 29",table,clean-up,,,,
+0x1004deac,14,"clean-up of 0x10024080, state 30",table,clean-up,,,,
+0x1004deba,11,"clean-up of 0x10024080, state 31",table,clean-up,,,,
+0x1004dec5,11,"clean-up of 0x10024080, state 32",table,clean-up,,,,
+0x1004ded0,11,"clean-up of 0x10024080, state 33",table,clean-up,,,,
+0x1004dedb,11,"clean-up of 0x10024080, state 34",table,clean-up,,,,
+0x1004dee6,14,"clean-up of 0x10024080, state 35",table,clean-up,,,,
+0x1004def4,11,"clean-up of 0x10024080, state 36",table,clean-up,,,,
+0x1004deff,11,"clean-up of 0x10024080, state 37",table,clean-up,,,,
+0x1004df0a,11,"clean-up of 0x10024080, state 38",table,clean-up,,,,
+0x1004df15,11,"clean-up of 0x10024080, state 39",table,clean-up,,,,
+0x1004df20,14,"clean-up of 0x10024080, state 40",table,clean-up,,,,
+0x1004df2e,11,"clean-up of 0x10024080, state 41",table,clean-up,,,,
+0x1004df39,11,"clean-up of 0x10024080, state 42",table,clean-up,,,,
+0x1004df44,11,"clean-up of 0x10024080, state 43",table,clean-up,,,,
+0x1004df4f,11,"clean-up of 0x10024080, state 44",table,clean-up,,,,
+0x1004df5a,14,"clean-up of 0x10024080, state 45",table,clean-up,,,,
+0x1004df68,11,"clean-up of 0x10024080, state 46",table,clean-up,,,,
+0x1004df73,11,"clean-up of 0x10024080, state 47",table,clean-up,,,,
+0x1004df7e,11,"clean-up of 0x10024080, state 48",table,clean-up,,,,
+0x1004df89,11,"clean-up of 0x10024080, state 49",table,clean-up,,,,
+0x1004df94,14,"clean-up of 0x10024080, state 50",table,clean-up,,,,
+0x1004dfa2,11,"clean-up of 0x10024080, state 51",table,clean-up,,,,
+0x1004dfad,11,"clean-up of 0x10024080, state 52",table,clean-up,,,,
+0x1004dfb8,11,"clean-up of 0x10024080, state 53",table,clean-up,,,,
+0x1004dfc3,11,"clean-up of 0x10024080, state 54",table,clean-up,,,,
+0x1004dfce,14,"clean-up of 0x10024080, state 55",table,clean-up,,,,
+0x1004dfdc,11,"clean-up of 0x10024080, state 56",table,clean-up,,,,
+0x1004dfe7,11,"clean-up of 0x10024080, state 57",table,clean-up,,,,
+0x1004dff2,11,"clean-up of 0x10024080, state 58",table,clean-up,,,,
+0x1004dffd,11,"clean-up of 0x10024080, state 59",table,clean-up,,,,
+0x1004e008,14,"clean-up of 0x10024080, state 60",table,clean-up,,,,
+0x1004e016,11,"clean-up of 0x10024080, state 61",table,clean-up,,,,
+0x1004e021,11,"clean-up of 0x10024080, state 62",table,clean-up,,,,
+0x1004e02c,11,"clean-up of 0x10024080, state 63",table,clean-up,,,,
+0x1004e037,11,"clean-up of 0x10024080, state 64",table,clean-up,,,,
+0x1004e042,14,"clean-up of 0x10024080, state 65",table,clean-up,,,,
+0x1004e050,11,"clean-up of 0x10024080, state 66",table,clean-up,,,,
+0x1004e05b,11,"clean-up of 0x10024080, state 67",table,clean-up,,,,
+0x1004e066,11,"clean-up of 0x10024080, state 68",table,clean-up,,,,
+0x1004e071,11,"clean-up of 0x10024080, state 69",table,clean-up,,,,
+0x1004e07c,14,"clean-up of 0x10024080, state 70",table,clean-up,,,,
+0x1004e08a,11,"clean-up of 0x10024080, state 71",table,clean-up,,,,
+0x1004e095,11,"clean-up of 0x10024080, state 72",table,clean-up,,,,
+0x1004e0a0,11,"clean-up of 0x10024080, state 73",table,clean-up,,,,
+0x1004e0ab,14,"clean-up of 0x10024080, state 74",table,clean-up,,,,
+0x1004e0b9,11,"clean-up of 0x10024080, state 75",table,clean-up,,,,
+0x1004e0c4,11,"clean-up of 0x10024080, state 76",table,clean-up,,,,
+0x1004e0cf,11,"clean-up of 0x10024080, state 77",table,clean-up,,,,
+0x1004e0da,14,"clean-up of 0x10024080, state 78",table,clean-up,,,,
+0x1004e0e8,11,"clean-up of 0x10024080, state 79",table,clean-up,,,,
+0x1004e0f3,11,"clean-up of 0x10024080, state 80",table,clean-up,,,,
+0x1004e0fe,11,"clean-up of 0x10024080, state 81",table,clean-up,,,,
+0x1004e109,39,"clean-up of 0x10024080, state 82",table,clean-up,,,,
+0x1004e130,11,"clean-up of 0x1002e050, state 0",table,clean-up,,,,
+0x1004e13b,21,"clean-up of 0x1002e050, state 1",table,clean-up,,,,
+0x1004e150,32,"clean-up of 0x10030c50, state 0",table,clean-up,,,,
+0x1004e170,21,"clean-up of 0x10033ac0, state 0",table,clean-up,,,,

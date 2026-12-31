@@ -1,0 +1,23 @@
+# eqgfx_dx8.dll's build record: what link 8447 cannot produce for our set of objects (one function per file).
+# Read by tools/post_link_manifest.py (entry kind "build_record"), as eqgame's (TAKPv0.1/eqgame_build_record.txt).
+#
+timestamp 0x3da31740   # 17:34:56 UTC
+pe_header 0x120        # the Rich block 0x80..0x118 and 8 zero bytes
+#
+# rich <product id> <build> <count>, in the DLL's order
+rich 12 7291 1      # OLDNAMES
+rich 11 8047 15     # C++, libcmt / libcpmt
+rich 10 8047 168    # C, libcmt
+rich 28 9178 1      # d3dx8
+rich 0 0 9          # objects without a stamp: 8 of d3dx8 (SSE), 1 of UUID
+rich 18 8444 1      # MASM, d3dx8's math.obj
+rich 29 9178 76     # d3dx8
+rich 25 9210 2      # d3d8
+rich 1 0 176        # imports, short kind
+rich 19 8034 11     # the system's import libraries
+rich 11 8168 3      # C++, older compiler: a library of the original's own
+rich 10 8168 12     # C, older compiler: the same
+rich 10 8966 72     # C, the original's own files
+rich 11 8966 21     # C++, the original's own files
+rich 14 7299 38     # MASM: 37 of libcmt and RenderFunctions.asm
+rich 4 8447 30      # dpvs.lib, long kind of import library

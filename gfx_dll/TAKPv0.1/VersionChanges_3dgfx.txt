@@ -1,0 +1,26 @@
+TAKPv0.1 (= Secrets v1.1 = EQMule 2.1) -- eqgfx_dx8.dll, what changed from the previous version
+===============================================================================================
+
+This file is about eqgfx_dx8.dll, the 3D graphics DLL. For eqgame.exe see
+TAKPv0.1/VersionChanges.txt.
+
+Previous version: none. This is the oldest eqgfx_dx8.dll we have; the later ones are this file with patches.
+
+After:  TAKPv0.1 (= Secrets v1.1 = EQMule 2.1)    1,134,592 bytes, md5 1a7aaf2c5451119a482b15af0883a737
+Files:  TAKPv0.1/TAKPvSecretsEdition1.1/eqgfx_dx8.dll
+        TAKPv0.1/TAKPvEQMuleEdition2.1/eqgfx_dx8.dll
+
+Both clients ship this same file. EQMule 2.1 has TAKPv1.0's eqgame.exe, so for eqgame.exe it counts as v1.0; its
+eqgfx_dx8.dll is still this one.
+The PE header's link date is, and later versions keep it. We have no untouched SOE copy, so whether this
+file is exactly what SOE shipped is not checked.
+build.py does not build eqgfx_dx8.dll.
+
+In plain words
+--------------
+
+This is the DLL before any of the patches. It uses hardware TnL (the card doing the 3D geometry math) on cards that
+support it, tries to reset the graphics device while it is still lost, retries a failed reset with fallback settings,
+and does nothing when asked for the video mode it is already in. TAKPv1.0 changes all of these.
+
+Next version: TAKPv1.0 -- see TAKPv1.0/VersionChanges_3dgfx.txt.

@@ -1,0 +1,82 @@
+{
+ "layer": "TAKPv2.0 -> TAKPv2.1",
+ "base": {
+  "name": "TAKPv2.0 (= v2.2 = TAKPv22/eqgame.exe)",
+  "md5": "bbf3b339c65dc494f5f9b6a5648ba098",
+  "size": 2863104
+ },
+ "result": {
+  "name": "TAKPv2.1",
+  "md5": "b86646f1a48990a9355644b6e146e70c",
+  "size": 2863104
+ },
+ "rule": "apply only to a file whose md5 equals base.md5; each patch entry: the bytes at file_offset must equal from_hex, then write to_hex; the result must have result.md5",
+ "notes": [
+  "the stored PE CheckSum 0x2bd025 is the same in both files and is not recomputed by this layer",
+  "no other byte differs between the two files"
+ ],
+ "decided": "edition change record",
+ "entries": [
+  {
+   "id": "L21-1",
+   "kind": "patch",
+   "file_offset": "0x000146",
+   "va": null,
+   "length": 1,
+   "bytes_changed": 1,
+   "from_hex": "0f",
+   "to_hex": "2f",
+   "what": "PE header Characteristics low byte: 0x010f -> 0x012f, sets IMAGE_FILE_LARGE_ADDRESS_AWARE (0x0020)",
+   "evidence": "measured (v2.0 vs v2.1 whole-file diff: 72 bytes, 10 runs, same size)"
+  },
+  {
+   "id": "L21-2",
+   "kind": "patch",
+   "file_offset": "0x159c87",
+   "va": "0x00559c87",
+   "length": 10,
+   "bytes_changed": 7,
+   "from_hex": "e94c8708009090909090",
+   "to_hex": "e91e8a0800e947870800",
+   "what": "code, v2.0: jmp 0x5e23d8; nop ; nop ; nop ; nop ; nop   ->  v2.1: jmp 0x5e26aa; jmp 0x5e23d8",
+   "evidence": "measured (v2.0 vs v2.1 whole-file diff: 72 bytes, 10 runs, same size)"
+  },
+  {
+   "id": "L21-3",
+   "kind": "patch",
+   "file_offset": "0x1e25f2",
+   "va": "0x005e25f2",
+   "length": 10,
+   "bytes_changed": 10,
+   "from_hex": "00000000000000000000",
+   "to_hex": "7573657233322e646c6c",
+   "what": "string \"user32.dll\" (terminating 0 already present)",
+   "evidence": "measured (v2.0 vs v2.1 whole-file diff: 72 bytes, 10 runs, same size)"
+  },
+  {
+   "id": "L21-4",
+   "kind": "patch",
+   "file_offset": "0x1e2622",
+   "va": "0x005e2622",
+   "length": 18,
+   "bytes_changed": 18,
+   "from_hex": "000000000000000000000000000000000000",
+   "to_hex": "53657450726f636573734450494177617265",
+   "what": "string \"SetProcessDPIAware\" (terminating 0 already present)",
+   "evidence": "measured (v2.0 vs v2.1 whole-file diff: 72 bytes, 10 runs, same size)"
+  },
+  {
+   "id": "L21-5",
+   "kind": "patch",
+   "file_offset": "0x1e26aa",
+   "va": "0x005e26aa",
+   "length": 40,
+   "bytes_changed": 36,
+   "from_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "to_hex": "68f2255e00ff1520315e0085c074148b3524315e006822265e0050ffd685c07402ffd0e9ba75f7ff",
+   "what": "code (DPI-aware prelude), v2.0: 40 zero bytes  ->  v2.1: push 0x5e25f2; call dword ptr [0x5e3120]; test eax, eax; je 0x5e26cd; mov esi, dword ptr [0x5e3124]; push 0x5e2622; push eax; call esi; test eax, eax; je 0x5e26cd; call eax; jmp 0x559c8c",
+   "evidence": "measured (v2.0 vs v2.1 whole-file diff: 72 bytes, 10 runs, same size)"
+  }
+ ],
+ "total_bytes_changed": 72
+}

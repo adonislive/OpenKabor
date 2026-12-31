@@ -1,0 +1,5 @@
+{
+  "target": {"name": "eqmain.dll", "size": 421888, "md5": "23668aad4890ffd914c2c9933187b1cc"},
+  "entries": [{"id": "H01", "kind": "build_record", "record": "eqmain_build_record.txt"}],
+  "fields_expected_from_the_link": []
+}

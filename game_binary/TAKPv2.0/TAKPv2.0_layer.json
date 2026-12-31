@@ -1,0 +1,180 @@
+{
+ "layer": "TAKPv1.0 -> TAKPv2.0",
+ "base": {
+  "name": "TAKPv1.0 (= EQMule 2.1 / 2.2)",
+  "md5": "3b44c6cd42313cb80c323647bcb296ef",
+  "size": 2297856
+ },
+ "result": {
+  "name": "TAKPv2.0 (= v2.2 = TAKPv22/eqgame.exe)",
+  "md5": "bbf3b339c65dc494f5f9b6a5648ba098",
+  "size": 2863104
+ },
+ "rule": "apply only to a file whose md5 equals base.md5; patch entries as in the other layers (from_hex must match); then L20-R: the bytes from file_offset to the end must have old_md5, replace them with the .rsrc section built from rc_file (build_rsrc; it must have new_md5); then L20-O: append the given range of the output so far plus then_zeros zero bytes (md5); the result must have result.md5",
+ "notes": [
+  "the CheckSum written (0x2bd025) is TAKP's stale value, not the standard PE checksum of the result; it is stored, not computed"
+ ],
+ "decided": "edition change record",
+ "entries": [
+  {
+   "id": "L20-1",
+   "kind": "patch",
+   "file_offset": "0x000151",
+   "va": null,
+   "length": 2,
+   "bytes_changed": 2,
+   "from_hex": "b022",
+   "to_hex": "0027",
+   "what": "PE header: SizeOfInitializedData",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-2",
+   "kind": "patch",
+   "file_offset": "0x000181",
+   "va": null,
+   "length": 10,
+   "bytes_changed": 5,
+   "from_hex": "e0400000100000000000",
+   "to_hex": "3045000010000025d02b",
+   "what": "PE header: SizeOfImage, CheckSum",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-3",
+   "kind": "patch",
+   "file_offset": "0x0001bc",
+   "va": null,
+   "length": 3,
+   "bytes_changed": 3,
+   "from_hex": "a00900",
+   "to_hex": "3a5004",
+   "what": "PE header: resource directory Size",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-4",
+   "kind": "patch",
+   "file_offset": "0x0002a8",
+   "va": null,
+   "length": 11,
+   "bytes_changed": 5,
+   "from_hex": "a009000000d04000001000",
+   "to_hex": "3a50040000d04000006004",
+   "what": "PE header: .rsrc VirtualSize, .rsrc SizeOfRawData",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-5",
+   "kind": "patch",
+   "file_offset": "0x158f2c",
+   "va": "0x00558f2c",
+   "length": 6,
+   "bytes_changed": 6,
+   "from_hex": "e9a794080090",
+   "to_hex": "5668105c6200",
+   "what": "TAKP reverts EQMule's hook: the original 6 bytes come back",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-6",
+   "kind": "patch",
+   "file_offset": "0x1596d5",
+   "va": "0x005596d5",
+   "length": 8,
+   "bytes_changed": 8,
+   "from_hex": "85c07509c645ff01",
+   "to_hex": "9090909090909090",
+   "what": "TAKP A1: PreInitEverQuest \"Please run EverQuest.exe\" guard, 8 bytes NOP",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-7",
+   "kind": "patch",
+   "file_offset": "0x1598cc",
+   "va": "0x005598cc",
+   "length": 5,
+   "bytes_changed": 5,
+   "from_hex": "807dff0075",
+   "to_hex": "90909090eb",
+   "what": "TAKP A2: PreInitEverQuest, NOP + jmp over the failure path",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-8",
+   "kind": "patch",
+   "file_offset": "0x159c87",
+   "va": "0x00559c87",
+   "length": 17,
+   "bytes_changed": 17,
+   "from_hex": "558bec81ec8800000053e891ffffff33db",
+   "to_hex": "e94c870800909090909090909090909090",
+   "what": "TAKP A3: WinMain prologue replaced by jmp 0x5e23d8 + 12 NOPs",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-9",
+   "kind": "patch",
+   "file_offset": "0x1e23d8",
+   "va": "0x005e23d8",
+   "length": 112,
+   "bytes_changed": 105,
+   "from_hex": "68cc235e00ff1520315e005668105c6200e9446bf7ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "to_hex": "5589e581ec8800000053e84078f7ff31db9090909090909090909090688a255e00ff1520315e0085c0a3509c7f000f848c78f7ff8b3524315e006a0190909050ffd685c090909090909090a3509c7f0090909090900f846578f7ffffd090909068cc235e00ff1520315e00e95078f7ff",
+   "what": "TAKP loader (eqw.dll / ordinal 1 / eqgame.dll), replays WinMain's prologue in GNU encoding, jmp 0x559c98",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-10",
+   "kind": "patch",
+   "file_offset": "0x1e258a",
+   "va": "0x005e258a",
+   "length": 7,
+   "bytes_changed": 7,
+   "from_hex": "00000000000000",
+   "to_hex": "6571772e646c6c",
+   "what": "string \"eqw.dll\"",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-11",
+   "kind": "patch",
+   "file_offset": "0x1e25a1",
+   "va": "0x005e25a1",
+   "length": 5,
+   "bytes_changed": 5,
+   "from_hex": "0000000000",
+   "to_hex": "6571775f31",
+   "what": "string \"eqw_1\"",
+   "evidence": "measured"
+  },
+  {
+   "id": "L20-R",
+   "kind": "build_rsrc",
+   "file_offset": "0x230000",
+   "old_length": 4096,
+   "old_md5": "9178c5978a2e5f9ccb9abe379792db6d",
+   "rc_exe": "../toolchain_matched/RC.EXE",
+   "rc_args": [
+    "/l",
+    "0x409"
+   ],
+   "rc_file": "TAKPv2.0_resources.rc",
+   "new_length": 286720,
+   "new_md5": "95bc5796ae7730e5247e35026669f8ee",
+   "what": "TAKP's .rsrc section (raw 0x46000, VirtualSize 0x4503a), BUILT from source: TAKPv2.0_resources.rc (SOE's 3 dialogs, as in TAKPv0.1's .rc) + TAKPv2.0_icon1.ico (the 14-image icon set, group 107) compiled by the matched RC.EXE, laid out the way TAKP's resource editor did (apply_layer.layout_rsrc_takp: tables breadth first, data right after the entries, blocks padded to 4); replaces SOE's 0x1000-byte raw .rsrc to the end of the TAKPv1.0 file. Was a stored copy (TAKPv2.0_rsrc_raw.bin) before",
+   "evidence": "layout measured on TAKPv2.0's .rsrc; .rc + .ico decoded, RC.EXE's .res: 18 / 18 resources' data equal TAKPv2.0's"
+  },
+  {
+   "id": "L20-O",
+   "kind": "append_copy",
+   "copy_from_output": "0x231000..0x27503a",
+   "then_zeros": 4038,
+   "length": 282624,
+   "md5": "bb71d3587c92788d1a309669e463822f",
+   "what": "the 282,624-byte overlay: a byte-exact second copy of the new .rsrc[0x1000:0x4503a] followed by 4,038 zero bytes (leftover of TAKP's resource edit; never mapped)",
+   "evidence": "measured (the overlay = a byte-exact second copy of the new .rsrc + zeros)"
+  }
+ ],
+ "total_patch_bytes_changed": 168
+}

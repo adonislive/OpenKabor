@@ -1,0 +1,66 @@
+TAKPv1.0 (= EQMule 2.1 / 2.2) -- what changed from TAKPv0.1 (= Secrets v1.1)
+============================================================================
+
+Before: TAKPv0.1 (= Secrets v1.1)      2,297,856 bytes, md5 407c65c30fa4e1791d8fbebb8422d5f3
+After:  TAKPv1.0 (= EQMule 2.1 / 2.2)  2,297,856 bytes, md5 3b44c6cd42313cb80c323647bcb296ef
+Made by: tools/apply_layer.py with TAKPv1.0_layer.json (build.py --edition v1.0 does it in order).
+Patches: 8, 44 bytes changed.
+
+In short (EQMule's fixes):
+  1. Bazaar search fix -- CBazaarSearchWnd::HandleBazaarMsg reads the item fields at the right offsets.
+  2. "%" in chat fix -- CEverQuest::DoPercentConvert: a conditional jump made unconditional.
+  3. Login packet 0x1858 grows from 196 to 200 bytes and its version word goes 0xc2 -> 0xc3 (WorldAuthenticate).
+  4. EQMule hook -- LoadEQMainDLL's first 6 bytes jump to new code placed in .text's zero padding, which loads
+     eqgame.dll (LoadLibraryA), runs the two instructions it overwrote, and jumps back.
+The file size does not change.
+
+Every change, in the order it is applied
+----------------------------------------
+
+L10-1  CBazaarSearchWnd::HandleBazaarMsg (0x004060b5) +0x4d
+    file offset 0x006102, address 0x00406102, 1 bytes, 1 of them change
+    what: EQMule Bazaar Search fix: mov ax,[esi+8] -> [esi+6] (in CBazaarSearchWnd_HandleBazaarMsg)
+    from: 08
+    to:   06
+
+L10-2  CBazaarSearchWnd::HandleBazaarMsg (0x004060b5) +0x86
+    file offset 0x00613b, address 0x0040613b, 5 bytes, 2 of them change
+    what: EQMule Bazaar Search fix: add esi,0x14 -> 0xc; push [esi-8] -> [esi-4]
+    from: 1450ff76f8
+    to:   0c50ff76fc
+
+L10-3  CEverQuest::DoPercentConvert (0x00538110) +0x2b1
+    file offset 0x1383c1, address 0x005383c1, 1 bytes, 1 of them change
+    what: EQMule %-in-chat fix: je -> jmp (in DoPercentConvert)
+    from: 74
+    to:   eb
+
+L10-4  WorldAuthenticate (0x0054c9ac) +0xe6
+    file offset 0x14ca92, address 0x0054ca92, 1 bytes, 1 of them change
+    what: EQMule packet 0x1858 196 -> 200 bytes: lea [ebp-0xd0] -> [ebp-0xd4] (in WorldAuthenticate)
+    from: 30
+    to:   2c
+
+L10-5  WorldAuthenticate (0x0054c9ac) +0x104
+    file offset 0x14cab0, address 0x0054cab0, 6 bytes, 2 of them change
+    what: EQMule packet 0x1858: byte field [ebp-0x16] -> [ebp-0x18]; version word 0xc2 -> 0xc3
+    from: ea66c745f0c2
+    to:   e866c745f0c3
+
+L10-6  WorldAuthenticate (0x0054c9ac) +0x11c
+    file offset 0x14cac8, address 0x0054cac8, 6 bytes, 2 of them change
+    what: EQMule packet 0x1858: lea [ebp-0xd0] -> [ebp-0xd4]; push 0xc4 -> 0xc8 (send size)
+    from: 30ffffff68c4
+    to:   2cffffff68c8
+
+L10-7  LoadEQMainDLL (0x00558f2c), its first 6 bytes
+    file offset 0x158f2c, address 0x00558f2c, 6 bytes, 6 of them change
+    what: EQMule hook: jmp 0x5e23d8 over 6 bytes (calls the code cave below)
+    from: 5668105c6200
+    to:   e9a794080090
+
+L10-8  .text padding after the end of the code (0x005e23ca)
+    file offset 0x1e23cc, address 0x005e23cc, 34 bytes, 29 of them change
+    what: EQMule code cave past .text end: "eqgame.dll" + LoadLibraryA + the two overwritten instructions + jmp back
+    from: 00000000000000000000000000000000000000000000000000000000000000000000
+    to:   657167616d652e646c6c000068cc235e00ff1520315e005668105c6200e9446bf7ff

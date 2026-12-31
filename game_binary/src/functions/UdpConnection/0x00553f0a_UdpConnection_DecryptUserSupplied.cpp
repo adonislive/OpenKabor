@@ -1,0 +1,16 @@
+#include "UdpManager.h"   // UdpLibrary (UDP)
+#include "UdpConnection.h"   // UdpLibrary (UDP)
+#include "UdpReliableChannel.h"   // UdpLibrary (UDP)
+#include "UdpConnectionHandler.h"
+
+// 0x00553f0a UdpConnection::DecryptUserSupplied
+// member function, 3 stack params (RET 0xC): the connection handler's OnUserSuppliedDecrypt (slot 5), when there is a handler
+
+// 0x00553f0a
+int UdpLibrary::UdpConnection::DecryptUserSupplied(unsigned char* destData, const unsigned char* sourceData, int sourceLen)
+{
+    UdpConnectionHandler* h = mHandler;
+    if (h)
+        return h->OnUserSuppliedDecrypt(this, destData, sourceData, sourceLen);   // 0x005511c6
+    return 0;
+}

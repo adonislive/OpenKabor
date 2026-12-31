@@ -1,0 +1,103 @@
+TAKPv2.0 (= v2.2 = TAKPv22/eqgame.exe) -- what changed from TAKPv1.0 (= EQMule 2.1 / 2.2)
+=========================================================================================
+
+Before: TAKPv1.0 (= EQMule 2.1 / 2.2)  2,297,856 bytes, md5 3b44c6cd42313cb80c323647bcb296ef
+After:  TAKPv2.0 (= v2.2 = TAKPv22/eqgame.exe) 2,863,104 bytes, md5 bbf3b339c65dc494f5f9b6a5648ba098
+Made by: tools/apply_layer.py with TAKPv2.0_layer.json (build.py --edition v2.0 does it in order).
+Patches: 11, 168 bytes changed + L20-R, L20-O.
+
+In short (TAKP's changes):
+  1. New icon: 14 images -- 16, 24, 32, 48, 64, 96 and 128 px, two colour variants each, all 32-bit -- built from
+     TAKPv2.0_resources.rc + TAKPv2.0_icon1.ico. The .rsrc section grows from 4,096 to 286,720 bytes; the three
+     dialogs are unchanged; the resources are laid out the way TAKP's resource editor did.
+  2. The PE header follows the bigger section: SizeOfInitializedData, SizeOfImage, the resource directory size,
+     .rsrc VirtualSize and SizeOfRawData. The CheckSum is set to 0x2bd025, TAKP's stored value (not the real
+     checksum of the file).
+  3. EQMule's LoadEQMainDLL hook is removed: TAKPv0.1's original 6 bytes come back.
+  4. PreInitEverQuest: the "Please run EverQuest.exe" check is NOPed (A1) and its failure path jumped over (A2).
+  5. WinMain's start jumps to a new loader in .text's padding (A3): it loads eqw.dll and its export #1, loads
+     eqgame.dll (reusing TAKPv1.0's "eqgame.dll" string), replays WinMain's original first instructions, and
+     jumps back into WinMain. New strings "eqw.dll" and "eqw_1".
+  6. An overlay is appended after the last section: 282,624 bytes = a second copy of the new .rsrc (from its
+     0x1000 offset on) followed by 4,038 zero bytes -- left over from TAKP's resource edit; Windows never loads it.
+The file grows from 2,297,856 to 2,863,104 bytes.
+
+Every change, in the order it is applied
+----------------------------------------
+
+L20-1  PE optional header
+    file offset 0x000151, 2 bytes, 2 of them change
+    what: PE header: SizeOfInitializedData
+    from: b022
+    to:   0027
+
+L20-2  PE optional header
+    file offset 0x000181, 10 bytes, 5 of them change
+    what: PE header: SizeOfImage, CheckSum
+    from: e0400000100000000000
+    to:   3045000010000025d02b
+
+L20-3  PE data directory 2 (resources)
+    file offset 0x0001bc, 3 bytes, 3 of them change
+    what: PE header: resource directory Size
+    from: a00900
+    to:   3a5004
+
+L20-4  .rsrc section header
+    file offset 0x0002a8, 11 bytes, 5 of them change
+    what: PE header: .rsrc VirtualSize, .rsrc SizeOfRawData
+    from: a009000000d04000001000
+    to:   3a50040000d04000006004
+
+L20-5  LoadEQMainDLL (0x00558f2c), its first 6 bytes
+    file offset 0x158f2c, address 0x00558f2c, 6 bytes, 6 of them change
+    what: TAKP reverts EQMule's hook: the original 6 bytes come back
+    from: e9a794080090
+    to:   5668105c6200
+
+L20-6  PreInitEverQuest (0x00559113) +0x5c2
+    file offset 0x1596d5, address 0x005596d5, 8 bytes, 8 of them change
+    what: TAKP A1: PreInitEverQuest "Please run EverQuest.exe" guard, 8 bytes NOP
+    from: 85c07509c645ff01
+    to:   9090909090909090
+
+L20-7  PreInitEverQuest (0x00559113) +0x7b9
+    file offset 0x1598cc, address 0x005598cc, 5 bytes, 5 of them change
+    what: TAKP A2: PreInitEverQuest, NOP + jmp over the failure path
+    from: 807dff0075
+    to:   90909090eb
+
+L20-8  WinMain (0x00559c87), its first 17 bytes
+    file offset 0x159c87, address 0x00559c87, 17 bytes, 17 of them change
+    what: TAKP A3: WinMain prologue replaced by jmp 0x5e23d8 + 12 NOPs
+    from: 558bec81ec8800000053e891ffffff33db
+    to:   e94c870800909090909090909090909090
+
+L20-9  .text padding (from 0x005e23d8)
+    file offset 0x1e23d8, address 0x005e23d8, 112 bytes, 105 of them change
+    what: TAKP loader (eqw.dll / ordinal 1 / eqgame.dll), replays WinMain's prologue in GNU encoding, jmp 0x559c98
+    from: 68cc235e00ff1520315e005668105c6200e9446bf7ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    to:   5589e581ec8800000053e84078f7ff31db9090909090909090909090688a255e00ff1520315e0085c0a3509c7f000f848c78f7ff8b3524315e006a0190909050ffd685c090909090909090a3509c7f0090909090900f846578f7ffffd090909068cc235e00ff1520315e00e95078f7ff
+
+L20-10  .text padding
+    file offset 0x1e258a, address 0x005e258a, 7 bytes, 7 of them change
+    what: string "eqw.dll"
+    from: 00000000000000
+    to:   6571772e646c6c
+
+L20-11  .text padding
+    file offset 0x1e25a1, address 0x005e25a1, 5 bytes, 5 of them change
+    what: string "eqw_1"
+    from: 0000000000
+    to:   6571775f31
+
+L20-R  .rsrc section (file 0x230000 to the end)
+    file offset 0x230000 to the end: the old 4096-byte .rsrc is replaced by a 286720-byte one built from TAKPv2.0_resources.rc
+    what: TAKP's .rsrc section (raw 0x46000, VirtualSize 0x4503a), BUILT from source: TAKPv2.0_resources.rc (SOE's 3 dialogs, as in TAKPv0.1's .rc) + TAKPv2.0_icon1.ico (the 14-image icon set, group 107) compiled by the matched RC.EXE, laid out the way TAKP's resource editor did (apply_layer.layout_rsrc_takp: tables breadth first, data right after the entries, blocks padded to 4); replaces SOE's 0x1000-byte raw .rsrc to the end of the TAKPv1.0 file. Was a stored copy (TAKPv2.0_rsrc_raw.bin)
+    the built section must have md5 95bc5796ae7730e5247e35026669f8ee
+
+L20-O  appended after the last section (file 0x276000)
+    282624 bytes appended: the output's own bytes 0x231000..0x27503a, then 4038 zero bytes (md5 bb71d3587c92788d1a309669e463822f)
+    what: the 282,624-byte overlay: a byte-exact second copy of the new .rsrc[0x1000:0x4503a] followed by 4,038 zero bytes (leftover of TAKP's resource edit; never mapped)
+
+Note: the CheckSum written (0x2bd025) is TAKP's stale value, not the standard PE checksum of the result; it is stored, not computed

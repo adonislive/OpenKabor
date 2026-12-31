@@ -1,0 +1,24 @@
+TAKPv2.0 (= v2.2) -- what changed in eqgfx_dx8.dll from TAKPv1.0
+================================================================
+
+This file is about eqgfx_dx8.dll, the 3D graphics DLL. For eqgame.exe see
+TAKPv2.0/VersionChanges.txt.
+
+Nothing changed: TAKPv2.0 and TAKPv2.2 ship the same eqgfx_dx8.dll as the TAKPv1.0 client.
+
+Before: TAKPv1.0                       1,134,592 bytes, md5 886b9dc550d779844033b290fb930202
+After:  TAKPv2.0 (= v2.2)              1,134,592 bytes, md5 886b9dc550d779844033b290fb930202
+Patches: none.
+File:   TAKPv2.0/eqgfx_dx8.dll
+
+In plain words
+--------------
+
+TAKPv2.0 and TAKPv2.2 have no eqgfx patches of their own. They have everything the TAKPv1.0 client has:
+  - Hardware TnL is off, which works around a graphics glitch on Nvidia cards.
+  - When the game loses the graphics device (for example on alt-tab), it waits until the device is ready, then tries
+    the reset once. Setting a video mode always resets the device.
+The full explanation is in TAKPv1.0/VersionChanges_3dgfx.txt.
+
+Compared with EQMule 2.2's eqgfx_dx8.dll it does differ, by TAKP's 6 bytes -- see layer 2 in
+TAKPv1.0/VersionChanges_3dgfx.txt.

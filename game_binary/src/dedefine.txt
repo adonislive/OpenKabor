@@ -1,0 +1,987 @@
+# The de-define list
+# keeper name: a link.rsp keeper object -> only earlier link.rsp definers; a UI-member keeper object or an alias row -> every other definer;
+# other group names: every definer + renamed references; side copies of staged files: always; then the section-reorder rows
+# 0x0056f460 ??_GCRadioGroup@@UAEPAXI@Z (tsv; keeper ??_GCRadioGroup@@UAEPAXI@Z from 0x0056f480_CRadioGroup_~CRadioGroup.obj)
+dedefine 0x0056f390_CRadioGroup_CRadioGroup.obj ??_GCRadioGroup@@UAEPAXI@Z ??_GCRadioGroup@@UAEPAXI@Z
+# 0x005705e0 ??1?$ArrayClass@PAVCButtonDrawTemplate@@@@QAE@XZ (tsv; keeper ?clearArrayResources@ArrayRes_t@@QAEXXZ from 0x005705e0_clearArrayResources.obj)
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCXWndDrawTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0056f390_CRadioGroup_CRadioGroup.obj ??1?$ArrayClass@PAVCButtonWnd@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0059dcf0_CXWndManager_CXWndManager.obj ??1?$ArrayClass@PAVCXWnd@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0059dcf0_CXWndManager_CXWndManager.obj ??1?$ArrayClass@PAVCTextureFont@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0059de80_CXWndManager_~CXWndManager.obj ??1?$ArrayClass@PAVCXWnd@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0059de80_CXWndManager_~CXWndManager.obj ??1?$ArrayClass@PAVCTextureFont@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x005808e0_CScreenTemplate_CScreenTemplate.obj ??1?$ArrayClass@PAVCScreenPieceTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00580390_CPageTemplate_CPageTemplate.obj ??1?$ArrayClass@PAVCScreenPieceTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCScrollbarTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCTAFrameDraw@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCTextureAnimation@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0056e0e0_CSidlScreenWnd_CSidlScreenWnd.obj ??1ArrayClass_CRadioGroupPtr@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0056e1e0_CSidlScreenWnd_CSidlScreenWnd2.obj ??1ArrayClass_CRadioGroupPtr@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0056e2b0_CSidlScreenWnd_CSidlScreenWnd3.obj ??1ArrayClass_CRadioGroupPtr@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x0056e680_CSidlScreenWnd_~CSidlScreenWnd.obj ??1ArrayClass_CRadioGroupPtr@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCUITextureInfo@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x005934f0_CTabWnd_CTabWnd.obj ??1?$ArrayClass@PAVCPageWnd@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCSliderDrawTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??1DelMem@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00580670_CTabBoxTemplate_CTabBoxTemplate.obj ??1?$ArrayClass@PAVCScreenPieceTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCButtonDrawTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@PAVCScreenPieceTemplate@@@@QAE@XZ ?clearArrayResources@ArrayRes_t@@QAEXXZ
+# 0x00570af0 ??1Block190@@QAE@XZ (tsv; keeper ?Empty@CXStr@@QAEXXZ from 0x00570af0_CXStr_Empty.obj)
+dedefine 0x0057eed0_CButtonTemplate_CButtonTemplate.obj ??1ColorScheme_ue@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0057f210_CGaugeTemplate_CGaugeTemplate.obj ??1UIElementProperties@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x005974c0_CSidlManager_GetSpellGemDrawTemplateFromParamSpellGemDrawTemplate.obj ??1CSpellGemDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00581d40_SAmpersandEntry_SAmpersandEntry.obj ??1SAmpersandEntry@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x005a5be0_CSpellGemWnd_CSpellGemWnd.obj ??1GaugeState@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0057f440_CSpellGemTemplate_CSpellGemTemplate.obj ??1UIElem_uis@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0059aa10_InitializeDisplayProperties.obj ??1StrArr_aa10@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00570880_initializeGameObject.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00570af0_CXStr_Empty.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00570c10_CXWndDrawTemplate_~CXWndDrawTemplate.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00597220_CSidlManager_GetButtonDrawTemplateFromParamButtonDrawTemplate.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00599eb0_CSidlManager_GetScrollbarTemplateFromParamScrollbarTemplate.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0059a330_CSidlManager_GetSliderDrawTemplateFromParamSliderDrawTemplate.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0059a5a0_CSidlManager_CreateDrawTemplateFromParamWindowDrawTemplate.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x005a1420_CComboWnd_CComboWnd.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+rename 0x0059aad0_CXWndDrawTemplate_CXWndDrawTemplate.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x005894a0_ArrayClass2_STempTableCell_Assure.obj ??1STempTableCell@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00589ec0_STempTableRow_~STempTableRow.obj ??1STempTableCell@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x005a69d0_CSliderWnd_CSliderWnd.obj ??1CButtonDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x005973a0_CSidlManager_GetGaugeDrawTemplateFromParamGaugeDrawTemplate.obj ??1CGaugeDrawTemplate@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0059aad0_CXWndDrawTemplate_CXWndDrawTemplate.obj ??1Block190@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0059aad0_CXWndDrawTemplate_CXWndDrawTemplate.obj ??1Block214@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00580090_CComboboxTemplate_CComboboxTemplate.obj ??1NameBlock_uilv@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00570880_initializeGameObject.obj ??1CTAFrameDraw@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00570af0_CXStr_Empty.obj ??1CTAFrameDraw@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00570c10_CXWndDrawTemplate_~CXWndDrawTemplate.obj ??1CTAFrameDraw@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00599c60_CSidlManager_CreateTAFrameDrawFromSidlFrame.obj ??1CTAFrameDraw@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x00599eb0_CSidlManager_GetScrollbarTemplateFromParamScrollbarTemplate.obj ??1CTAFrameDraw@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+dedefine 0x0059a5a0_CSidlManager_CreateDrawTemplateFromParamWindowDrawTemplate.obj ??1CTAFrameDraw@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+# 0x00570b10 ??1CScrollbarTemplate@@QAE@XZ (tsv; keeper ??1CScrollbarTemplate@@QAE@XZ from 0x00570af0_CXStr_Empty.obj)
+dedefine 0x00570c10_CXWndDrawTemplate_~CXWndDrawTemplate.obj ??1CScrollbarTemplate@@QAE@XZ ??1CScrollbarTemplate@@QAE@XZ
+dedefine 0x00599eb0_CSidlManager_GetScrollbarTemplateFromParamScrollbarTemplate.obj ??1CScrollbarTemplate@@QAE@XZ ??1CScrollbarTemplate@@QAE@XZ
+# 0x00579760 ??1SListWndLine@@QAE@XZ (tsv; keeper ??1SListWndLine@@QAE@XZ from 0x00579570_CListWnd_AddLine.obj)
+dedefine 0x005797a0_CListWnd_AddString.obj ??1SListWndLine@@QAE@XZ ??1SListWndLine@@QAE@XZ
+# 0x00579950 ??1SListWndCell@@QAE@XZ (tsv; keeper ??1SListWndCell_AS@@QAE@XZ from 0x005797a0_CListWnd_AddString.obj)
+dedefine 0x0057d0f0_ClistWnd_ResizeItemArray.obj ??1ListItem@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+dedefine 0x0057d0f0_ClistWnd_ResizeItemArray.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x00579570_CListWnd_AddLine.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x00579970_CListWnd_RemoveString.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x0057d260_ArrayClass_SListWndLine_AssureExact.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x0057d510_CListWnd_copyListItem.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x0057d540_SListWndLine_operator=.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x0057d610_CListItemArray_CopyListItems.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x0057d6c0_ArrayClass_SListWndLine_Assure.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+rename 0x0057d890_resizeArrayIfNeeded.obj ??1SListWndCell@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+dedefine 0x005ad3c0_CParseTokensXML_StartFileBased.obj ??1Head_ad3c0@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+dedefine 0x005ad890_XMLRead.obj ??1Head_ad3c0@@QAE@XZ ??1SListWndCell_AS@@QAE@XZ
+# 0x0057d430 ??1?$ArrayClass@USListWndLine@@@@QAE@XZ (tsv; keeper ??1?$ArrayClass@USListWndLine@@@@QAE@XZ from 0x0057d260_ArrayClass_SListWndLine_AssureExact.obj)
+dedefine 0x0057cb00_CListWnd_Sort.obj ??1TempArrayClass_S@@QAE@XZ ??1?$ArrayClass@USListWndLine@@@@QAE@XZ
+dedefine 0x00578a60_CListWnd_CListWnd.obj ??1?$ArrayClass@USListWndLine@@@@QAE@XZ ??1?$ArrayClass@USListWndLine@@@@QAE@XZ
+dedefine 0x00578d50_CListWnd_~CListWnd.obj ??1?$ArrayClass@USListWndLine@@@@QAE@XZ ??1?$ArrayClass@USListWndLine@@@@QAE@XZ
+# 0x0057d470 ??1?$ArrayClass@USListWndColumn@@@@QAE@XZ (tsv; keeper ?key@dtor_ArrayClass_SListWndColumn_key@@QAEXXZ from 0x0057d260_ArrayClass_SListWndLine_AssureExact.obj)
+dedefine 0x00578a60_CListWnd_CListWnd.obj ??1?$ArrayClass@USListWndColumn@@@@QAE@XZ ?key@dtor_ArrayClass_SListWndColumn_key@@QAEXXZ
+dedefine 0x00578d50_CListWnd_~CListWnd.obj ??1?$ArrayClass@USListWndColumn@@@@QAE@XZ ?key@dtor_ArrayClass_SListWndColumn_key@@QAEXXZ
+# 0x0057d4b0 ??_ESListWndCell@@QAEPAXI@Z (tsv; keeper ??_ESListWndCell@@QAEPAXI@Z from 0x0057d510_CListWnd_copyListItem.obj)
+dedefine 0x00579570_CListWnd_AddLine.obj ??_ESListWndCell@@QAEPAXI@Z ??_ESListWndCell@@QAEPAXI@Z
+dedefine 0x0057d260_ArrayClass_SListWndLine_AssureExact.obj ??_ESListWndCell@@QAEPAXI@Z ??_ESListWndCell@@QAEPAXI@Z
+dedefine 0x0057d6c0_ArrayClass_SListWndLine_Assure.obj ??_ESListWndCell@@QAEPAXI@Z ??_ESListWndCell@@QAEPAXI@Z
+dedefine 0x0057d890_resizeArrayIfNeeded.obj ??_ESListWndCell@@QAEPAXI@Z ??_ESListWndCell@@QAEPAXI@Z
+# 0x0057e0d0 ??1CStaticScreenPieceTemplate@@UAE@XZ (tsv; keeper ??1CStaticScreenPieceTemplate@@UAE@XZ from 0x0057e0e0_CStaticAnimationTemplate_CStaticAnimationTemplate.obj)
+dedefine 0x0057e280_CStaticTextTemplate_CStaticTextTemplate.obj ??1CStaticTextTemplate@@UAE@XZ ??1CStaticAnimationTemplate@@UAE@XZ
+dedefine 0x0057e4d0_CStaticFrameTemplate_CStaticFrameTemplate.obj ??1CStaticFrameTemplate@@UAE@XZ ??1CStaticAnimationTemplate@@UAE@XZ
+dedefine 0x0057e280_CStaticTextTemplate_CStaticTextTemplate.obj ??1CStaticScreenPieceTemplate@@UAE@XZ ??1CStaticAnimationTemplate@@UAE@XZ
+dedefine 0x0057e4d0_CStaticFrameTemplate_CStaticFrameTemplate.obj ??1CStaticScreenPieceTemplate@@UAE@XZ ??1CStaticAnimationTemplate@@UAE@XZ
+dedefine 0x0057e680_CStaticHeaderTemplate_CStaticHeaderTemplate.obj ??1CStaticScreenPieceTemplate@@UAE@XZ ??1CStaticAnimationTemplate@@UAE@XZ
+# removed -- dedefine 0x0057e0e0_CStaticAnimationTemplate_CStaticAnimationTemplate.obj ??1CStaticAnimationTemplate@@UAE@XZ ??1CStaticScreenPieceTemplate@@UAE@XZ
+# 0x0057edd0 ??1CListboxColumnTemplate@@QAE@XZ (tsv; keeper ??1CListboxColumnTemplate@@QAE@XZ from 0x0057ec00_CListboxTemplate_CListboxTemplate.obj)
+dedefine 0x00580c00_ArrayClass_CListboxColumnTemplate_Assure.obj ??1CListboxColumnTemplate@@QAE@XZ ??1CListboxColumnTemplate@@QAE@XZ
+# 0x00580b70 ?Destroy@HashTable_0x00580b70@@QAEXXZ (tsv; keeper ??1?$ArrayClass2@H@@QAE@XZ from 0x005808e0_CScreenTemplate_CScreenTemplate.obj)
+dedefine 0x00590ce0_CXMLSOMDocumentBase_ValidateData.obj ?Destroy@HashTable_0x00580b70@@QAEXXZ ??1?$ArrayClass2@H@@QAE@XZ
+rename 0x00578a60_CListWnd_CListWnd.obj ?Destroy@HashTable_0x00580b70@@QAEXXZ ??1?$ArrayClass2@H@@QAE@XZ
+rename 0x005c3040_CCheckBoxWnd_CCheckBoxWnd.obj ?Destroy@HashTable_0x00580b70@@QAEXXZ ??1?$ArrayClass2@H@@QAE@XZ
+rename 0x005c4ec0_CMemoryStream_GetUInt32.obj ?Destroy@HashTable_0x00580b70@@QAEXXZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x00570e20_CXWnd_CXWnd.obj ??1ArrayClass2_int@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x005711e0_CXWnd_~CXWnd.obj ??1ArrayClass2_int@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x0057de00_CScreenPieceTemplate_~CScreenPieceTemplate.obj ??1ArrHolder_uic@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x0057dbe0_CScreenPieceTemplate_CScreenPieceTemplate.obj ??1ArrayClass2_local@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x00590ce0_CXMLSOMDocumentBase_ValidateData.obj ??1HashTable@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x0057b8f0_CListWnd_CalculateVSBRange.obj ??1?$ArrayClass2@H@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x0059e780_CXWndManager_HandleKeyboardMsg.obj ??1?$ArrayClass2@H@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x005bf740_CParamPage_CParamPage.obj ??1?$ArrayClass2@H@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x005c0450_CParamTabBox_CParamTabBox.obj ??1?$ArrayClass2@H@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x005c09c0_CParamScreen_CParamScreen.obj ??1?$ArrayClass2@H@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+# 0x00580bc0 ??1TabArray@@QAE@XZ (tsv; keeper ?key@dtor_TabArray_key@@QAEXXZ from 0x005808e0_CScreenTemplate_CScreenTemplate.obj)
+dedefine 0x0057ec00_CListboxTemplate_CListboxTemplate.obj ??1TabArray@@QAE@XZ ?key@dtor_TabArray_key@@QAEXXZ
+# 0x00584160 ??1Layout@@QAE@XZ (tsv; keeper ??1Layout@@QAE@XZ from 0x00584130_CStmlWnd_IsCharacterNotASpaceAndNotNULL.obj)
+dedefine 0x005826a0_CStmlWnd_ParseSTML.obj ??1Layout@@QAE@XZ ??1Layout@@QAE@XZ
+# 0x005841e0 ??1SLinkInfo@@QAE@XZ (tsv; keeper ??1SLinkInfo@@QAE@XZ from 0x00584130_CStmlWnd_IsCharacterNotASpaceAndNotNULL.obj)
+dedefine 0x00589ca0_ArrayClass2_SHistoryElement_Assure.obj ??1Head_1c0@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x0058a230_ArrayClass2_STextLine_GetElementRefIdx.obj ??1Head_1c0@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x0057d9e0_resizeArrayBuffer.obj ??1SLinkInfo@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x0057c530_CListWnd_CloseAndUpdateEditWindow.obj ??1Loc_cu@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x00588be0_CStmlWnd_AddLinkToHistory.obj ??1HistLink_8be0@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x0057a070_CListWnd_AddColumn1.obj ??1ColProps_t@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x0058aee0_ArrayClass2_SLinkInfo_Assure.obj ??1StmlPageEntry_0x588fa0@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x005889b0_CStmlWnd_LoadPage.obj ??1PageData_lp@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x005885b0_CStmlWnd_ActivateLinkFile.obj ??1LoadPageArgs_5885b0@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x0057d9e0_resizeArrayBuffer.obj ??1StmlElement_57d9e0@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x00578d50_CListWnd_~CListWnd.obj ??1SListWndColumn@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+rename 0x00578a60_CListWnd_CListWnd.obj ??1SListWndColumn@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+rename 0x0057d260_ArrayClass_SListWndLine_AssureExact.obj ??1SListWndColumn@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x00589130_CStmlWnd_IsLinkActive.obj ??1StmlCmd_589130@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x005826a0_CStmlWnd_ParseSTML.obj ??1StyledElem@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x005887f0_CStmlWnd_ActivateLinkWndNotify.obj ??1StmlCommand_5887f0@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x00588640_CStmlWnd_ActivateLinkReport.obj ??1PageReqArgs_pr@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x00588640_CStmlWnd_ActivateLinkReport.obj ??1PageData_pr@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+dedefine 0x00588410_CStmlWnd_ActivateLink.obj ??1ActionArgs_588410@@QAE@XZ ??1SLinkInfo@@QAE@XZ
+# 0x00584200 ??1StyledTextElement_2d0@@QAE@XZ (tsv; keeper ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ from 0x00584130_CStmlWnd_IsCharacterNotASpaceAndNotNULL.obj)
+dedefine 0x005826a0_CStmlWnd_ParseSTML.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x005811f0_CStmlWnd_InitializeTextLine.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x005812d0_CStmlWnd_AddNewTextLine.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00582360_CStmlWnd_ResetLinesStructure.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00584130_CStmlWnd_IsCharacterNotASpaceAndNotNULL.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00584540_CStmlWnd_ParseSTMLTable.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00586090_CStmlWnd_GetVisiableText.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x005862d0_CStmlWnd_DrawInRect.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00587090_CStmlWnd_AppendSTML.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00587540_CStmlWnd_HandleLButtonDownLinesInRect.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00587a80_CStmlWnd_HandleLButtonUpLinesInRect.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00587f90_CStmlWnd_HandleMouseMoveLinesInRect.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00589440_STextLine_STextLine.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00589e30_ArrayClass2_SHistoryElement_GetElementRefIdx.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x00589f30_STextLine_operator=.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x0058a2d0_resizeStyledTextArray.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x0058a460_ArrayClass2_STextLine_SetElementIdx.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x0058a840_resizeTextLayoutStateArray.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x0058a9c0_ArrayClass2_STextLine_operator=.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+rename 0x0058ab70_ArrayClass2_STextLine_Assure.obj ??1StyledTextElement_2d0@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+dedefine 0x00587f90_CStmlWnd_HandleMouseMoveLinesInRect.obj ??1StyledTextElement_587f90@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+dedefine 0x00586090_CStmlWnd_GetVisiableText.obj ??1StyledTextItem_586@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+dedefine 0x005826a0_CStmlWnd_ParseSTML.obj ??1STextLine_l@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+dedefine 0x00584130_CStmlWnd_IsCharacterNotASpaceAndNotNULL.obj ??1STextLine_l@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+dedefine 0x00587a80_CStmlWnd_HandleLButtonUpLinesInRect.obj ??1StyledSubElem@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+dedefine 0x005862d0_CStmlWnd_DrawInRect.obj ??1StyledTextElement@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+dedefine 0x00587540_CStmlWnd_HandleLButtonDownLinesInRect.obj ??1StyledTextElement@@QAE@XZ ?key@dtor_StyledTextElement_2d0_key@@QAEXXZ
+# 0x00585c30 ??1STable@@QAE@XZ (tsv; keeper ??1STable@@QAE@XZ from 0x00585bf0_STable_STable.obj)
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ??1STable@@QAE@XZ ??1STable@@QAE@XZ
+# 0x00589460 ??1STextLine@@QAE@XZ (tsv; keeper ??1STextLine@@QAE@XZ from 0x00589440_STextLine_STextLine.obj)
+dedefine 0x00587540_CStmlWnd_HandleLButtonDownLinesInRect.obj ??1StyledArrayLocal@@QAE@XZ ??1STextLine@@QAE@XZ
+dedefine 0x00587f90_CStmlWnd_HandleMouseMoveLinesInRect.obj ??1StyledArray_587f90@@QAE@XZ ??1STextLine@@QAE@XZ
+dedefine 0x00586090_CStmlWnd_GetVisiableText.obj ??1StmlLine_586@@QAE@XZ ??1STextLine@@QAE@XZ
+dedefine 0x005862d0_CStmlWnd_DrawInRect.obj ??1STextLine@@QAE@XZ ??1STextLine@@QAE@XZ
+dedefine 0x00587a80_CStmlWnd_HandleLButtonUpLinesInRect.obj ??1STextLine@@QAE@XZ ??1STextLine@@QAE@XZ
+dedefine 0x0058ab70_ArrayClass2_STextLine_Assure.obj ??1HE28b@@QAE@XZ ??1STextLine@@QAE@XZ
+dedefine 0x00582360_CStmlWnd_ResetLinesStructure.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x00580dd0_CStmlWnd_CStmlWnd.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x00580f90_CStmlWnd_~CStmlWnd.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x00584540_CStmlWnd_ParseSTMLTable.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x00586d70_CStmlWnd_StripFirstSTMLLines.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x00587090_CStmlWnd_AppendSTML.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x005898b0_ArrayClass2_STempTableRow_GetElementRefIdx.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x00589f30_STextLine_operator=.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+rename 0x0058a5a0_ArrayClass2_STableCell_~ArrayClass2.obj ??1stub_destroyStyledTextElementsArray@@QAE@XZ ??1STextLine@@QAE@XZ
+# 0x00589660 ??1RowArr@@QAE@XZ (tsv; keeper ??1RowArr@@QAE@XZ from 0x005894a0_ArrayClass2_STempTableCell_Assure.obj)
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ??1RowArr@@QAE@XZ ??1RowArr@@QAE@XZ
+# 0x005898e0 ??1?$ArrayClass2@Ustub_destroyStyledTextElementsAr (tsv; keeper ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ from 0x005898b0_ArrayClass2_STempTableRow_GetElementRefIdx.obj)
+dedefine 0x00586d70_CStmlWnd_StripFirstSTMLLines.obj ??1HTContainer_6d70@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+dedefine 0x0058a5a0_ArrayClass2_STableCell_~ArrayClass2.obj ??1HT44@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+rename 0x0058ad00_ArrayClass2_STableCell_Assure.obj ??1HT44@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ??1ContB1@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+dedefine 0x00580dd0_CStmlWnd_CStmlWnd.obj ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+dedefine 0x00580f90_CStmlWnd_~CStmlWnd.obj ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+dedefine 0x00587090_CStmlWnd_AppendSTML.obj ??1StyledTextHash@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ??1ContB2@@QAE@XZ ??1?$ArrayClass2@Ustub_destroyStyledTextElementsArray@@@@QAE@XZ
+# 0x00589950 ??1ContArr@@QAE@XZ (tsv; keeper ?key@dtor_ContArr_key@@QAEXXZ from 0x005898b0_ArrayClass2_STempTableRow_GetElementRefIdx.obj)
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ??1ContArr@@QAE@XZ ?key@dtor_ContArr_key@@QAEXXZ
+dedefine 0x00585bf0_STable_STable.obj ??1ContArr@@QAE@XZ ?key@dtor_ContArr_key@@QAEXXZ
+# 0x00589b50 ??1?$ArrayClass2@USLinkInfo@@@@QAE@XZ (tsv; keeper ??1?$ArrayClass2@USLinkInfo@@@@QAE@XZ from 0x005899c0_ArrayClass2_ArrayClass2_STableCell_Assure.obj)
+dedefine 0x00580dd0_CStmlWnd_CStmlWnd.obj ??1?$ArrayClass2@USLinkInfo@@@@QAE@XZ ??1?$ArrayClass2@USLinkInfo@@@@QAE@XZ
+dedefine 0x00580f90_CStmlWnd_~CStmlWnd.obj ??1?$ArrayClass2@USLinkInfo@@@@QAE@XZ ??1?$ArrayClass2@USLinkInfo@@@@QAE@XZ
+# 0x00589bf0 ??1SmallList_st@@QAE@XZ (tsv; keeper ??1SmallList_st@@QAE@XZ from 0x00589bc0_ArrayClass2_SLinkInfo_GetElementRefIdx.obj)
+dedefine 0x00580f90_CStmlWnd_~CStmlWnd.obj ??1SmallList_st@@QAE@XZ ??1SmallList_st@@QAE@XZ
+# 0x00589c30 ??1?$ArrayClass2@Ustub_0x0058a1c0@@@@QAE@XZ (tsv; keeper ?key@dtor_ArrayClass2_stub_0x0058a1c0_key@@QAEXXZ from 0x00589bc0_ArrayClass2_SLinkInfo_GetElementRefIdx.obj)
+dedefine 0x00580dd0_CStmlWnd_CStmlWnd.obj ??1?$ArrayClass2@Ustub_0x0058a1c0@@@@QAE@XZ ?key@dtor_ArrayClass2_stub_0x0058a1c0_key@@QAEXXZ
+# 0x00589e60 ??_EStyledTextElement_2d0@@QAEPAXI@Z (tsv; keeper ??_EStyledTextElement_2d0@@QAEPAXI@Z from 0x00589e30_ArrayClass2_SHistoryElement_GetElementRefIdx.obj)
+dedefine 0x005862d0_CStmlWnd_DrawInRect.obj ??_EStyledTextElement_2d0@@QAEPAXI@Z ??_EStyledTextElement_2d0@@QAEPAXI@Z
+dedefine 0x00587540_CStmlWnd_HandleLButtonDownLinesInRect.obj ??_EStyledTextElement_2d0@@QAEPAXI@Z ??_EStyledTextElement_2d0@@QAEPAXI@Z
+dedefine 0x00587a80_CStmlWnd_HandleLButtonUpLinesInRect.obj ??_EStyledTextElement_2d0@@QAEPAXI@Z ??_EStyledTextElement_2d0@@QAEPAXI@Z
+dedefine 0x0058a2d0_resizeStyledTextArray.obj ??_EStyledTextElement_2d0@@QAEPAXI@Z ??_EStyledTextElement_2d0@@QAEPAXI@Z
+dedefine 0x0058a840_resizeTextLayoutStateArray.obj ??_EStyledTextElement_2d0@@QAEPAXI@Z ??_EStyledTextElement_2d0@@QAEPAXI@Z
+# 0x0058a020 ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z (tsv; keeper ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z from 0x00589f30_STextLine_operator=.obj)
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z
+dedefine 0x00586d70_CStmlWnd_StripFirstSTMLLines.obj ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z
+dedefine 0x00587090_CStmlWnd_AppendSTML.obj ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z ??_Estub_destroyStyledTextElementsArray@@QAEPAXI@Z
+# 0x0058a080 ??_ESTable@@QAEPAXI@Z (tsv; keeper ??_ESTable@@QAEPAXI@Z from 0x00589f30_STextLine_operator=.obj)
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ??_ESTable@@QAEPAXI@Z ??_ESTable@@QAEPAXI@Z
+# 0x0058a0e0 ??_Estub_0x0058a1c0@@QAEPAXI@Z (tsv; keeper ??_Estub_0x0058a1c0@@QAEPAXI@Z from 0x00589f30_STextLine_operator=.obj)
+dedefine 0x00580f90_CStmlWnd_~CStmlWnd.obj ??_Estub_0x0058a1c0@@QAEPAXI@Z ??_Estub_0x0058a1c0@@QAEPAXI@Z
+dedefine 0x00589ca0_ArrayClass2_SHistoryElement_Assure.obj ??_Estub_0x0058a1c0@@QAEPAXI@Z ??_Estub_0x0058a1c0@@QAEPAXI@Z
+# 0x0058a1c0 ??1stub_0x0058a1c0@@QAE@XZ (tsv; keeper ??1stub_0x0058a1c0@@QAE@XZ from 0x0058a230_ArrayClass2_STextLine_GetElementRefIdx.obj)
+dedefine 0x00589ca0_ArrayClass2_SHistoryElement_Assure.obj ??1stub_0x0058a1c0@@QAE@XZ ??1stub_0x0058a1c0@@QAE@XZ
+# 0x0058a260 ??1?$ArrayClass2@VCXStr@@@@QAE@XZ (tsv; keeper ??1?$ArrayClass2@VCXStr@@@@QAE@XZ from 0x0058a230_ArrayClass2_STextLine_GetElementRefIdx.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1Cont08_ff40@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1Cont40_f9d0@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x005c5150_CXMLSOMDocument_GetValueObjectId1.obj ??1HT@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x0058fd40_CXMLSOMDocumentBase_ValidateSchemaSimpleType.obj ?Reset@?$ArrayClass2@VCXStr@@@@QAEXXZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x005ad890_XMLRead.obj ?Reset@?$ArrayClass2@VCXStr@@@@QAEXXZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x005c5720_CXMLSOMDocument_SetValueObjectId1.obj ?Reset@?$ArrayClass2@VCXStr@@@@QAEXXZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj ??1?$ArrayClass2@VCXStr@@@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x0058fd40_CXMLSOMDocumentBase_ValidateSchemaSimpleType.obj ??1?$ArrayClass2@VCXStr@@@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x00592920_ArrayClass2_CXMLSOMSimpleType_Assure.obj ??1?$ArrayClass2@VCXStr@@@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x00592b00_ArrayClass2_CXMLSOMElementType_Assure.obj ??1?$ArrayClass2@VCXStr@@@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x005ad890_XMLRead.obj ??1?$ArrayClass2@VCXStr@@@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x005bf280_CParamCombobox_CParamCombobox.obj ??1?$ArrayClass2@VCXStr@@@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x00580090_CComboboxTemplate_CComboboxTemplate.obj ??1StrArr_uilv@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x005c5720_CXMLSOMDocument_SetValueObjectId1.obj ??1ChoicesHashTable@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+# 0x0058b990 ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z (tsv; keeper ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z from 0x0058b990_CXMLSOMNodePtr_operator=.obj)
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ??4HashEntry@@QAEAAU0@ABU0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005b2ca0_CParamTextureInfo_ReadFromXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005b2fe0_CParamTextureInfo_WriteToXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005b4940_CParamUi2DAnimation_WriteToXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005b8160_CParamSliderDrawTemplate_ReadFromXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005b8450_CParamSliderDrawTemplate_WriteToXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005ba610_CParamStaticHeader_ReadFromXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005ba8a0_CParamStaticHeader_WriteToXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005bbae0_CParamListbox_WriteToXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005bc040_CParamButton_ReadFromXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005bcf50_CParamGauge_ReadFromXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005bdc30_CParamSpellGem_ReadFromXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+dedefine 0x005bfc30_CParamPage_ReadFromXMLSOM.obj ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z ??4CXMLSOMNodePtr@@QAEAAV0@ABV0@@Z
+# 0x0058e0b0 ??1CXMLSOMDocumentBase@@UAE@XZ (tsv; keeper ??1CXMLSOMDocumentBase@@UAE@XZ from 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj)
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1CXMLSOMDocumentBase@@UAE@XZ ??1CXMLSOMDocumentBase@@UAE@XZ
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??1CXMLSOMDocumentBase@@UAE@XZ ??1CXMLSOMDocumentBase@@UAE@XZ
+# 0x0058e340 ??_GCXMLSOMDocumentBase@@UAEPAXI@Z (tsv; keeper ??_GCXMLSOMDocumentBase@@UAEPAXI@Z from 0x0058e300_CXMLSOMDocumentBase_GetErrorMsg.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??_GCXMLSOMDocumentBase@@UAEPAXI@Z ??_GCXMLSOMDocumentBase@@UAEPAXI@Z
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??_GCXMLSOMDocumentBase@@UAEPAXI@Z ??_GCXMLSOMDocumentBase@@UAEPAXI@Z
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??_GCXMLSOMDocumentBase@@UAEPAXI@Z ??_GCXMLSOMDocumentBase@@UAEPAXI@Z
+# 0x0058e3d0 ??1CXMLSOMSchema@@QAE@XZ (tsv; keeper ??1CXMLSOMSchema@@QAE@XZ from 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1CXMLSOMSchema@@QAE@XZ ??1CXMLSOMSchema@@QAE@XZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1CXMLSOMSchema@@QAE@XZ ??1CXMLSOMSchema@@QAE@XZ
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??1CXMLSOMSchema@@QAE@XZ ??1CXMLSOMSchema@@QAE@XZ
+# 0x0058e4b0 ??1CXMLSOMCursorTraverseChildren@@QAE@XZ (tsv; keeper ??1CXMLSOMCursorTraverseChildren@@QAE@XZ from 0x0058e4c0_CXMLSOMDocumentBase_XMLMerge.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1CXMLSOMCursorTraverseChildren@@QAE@XZ ??1CXMLSOMCursorTraverseChildren@@QAE@XZ
+dedefine 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj ??1CXMLSOMCursorTraverseChildren@@QAE@XZ ??1CXMLSOMCursorTraverseChildren@@QAE@XZ
+dedefine 0x00590b60_CXMLSOMDocumentBase_ValidateDataElements.obj ??1CXMLSOMCursorTraverseChildren@@QAE@XZ ??1CXMLSOMCursorTraverseChildren@@QAE@XZ
+# 0x0058f9d0 ??1CXMLSOMElementType@@QAE@XZ (tsv; keeper ??1CXMLSOMElementType@@QAE@XZ from 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1CXMLSOMElementType@@QAE@XZ ??1CXMLSOMElementType@@QAE@XZ
+dedefine 0x00592b00_ArrayClass2_CXMLSOMElementType_Assure.obj ??1CXMLSOMElementType@@QAE@XZ ??1CXMLSOMElementType@@QAE@XZ
+# 0x0058fb50 ??1CXMLSOMElement@@QAE@XZ (tsv; keeper ??1CXMLSOMElement@@QAE@XZ from 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj)
+dedefine 0x00593040_CXMLSOMElement_operator=.obj ??1CXMLSOMElement@@QAE@XZ ??1CXMLSOMElement@@QAE@XZ
+dedefine 0x005932e0_ArrayClass2_CXMLSOMElement_Assure.obj ??1CXMLSOMElement@@QAE@XZ ??1CXMLSOMElement@@QAE@XZ
+# 0x0058fc70 ??1CXMLSOMAttributeType@@QAE@XZ (tsv; keeper ??1CXMLSOMAttributeType@@QAE@XZ from 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj)
+dedefine 0x00593130_ArrayClass2_CXMLSOMAttributeType_Assure.obj ??1CXMLSOMAttributeType@@QAE@XZ ??1CXMLSOMAttributeType@@QAE@XZ
+# 0x0058ff40 ??1CXMLSOMSimpleType@@QAE@XZ (tsv; keeper ??1CXMLSOMSimpleType@@QAE@XZ from 0x0058fd40_CXMLSOMDocumentBase_ValidateSchemaSimpleType.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1CXMLSOMSimpleType@@QAE@XZ ??1CXMLSOMSimpleType@@QAE@XZ
+dedefine 0x00592920_ArrayClass2_CXMLSOMSimpleType_Assure.obj ??1CXMLSOMSimpleType@@QAE@XZ ??1CXMLSOMSimpleType@@QAE@XZ
+# 0x00591c40 ??3ChoiceObj@@SAXPAX@Z (tsv; keeper ??3CXMLSOMNode@@SAXPAX@Z from 0x00591c40_CXMLSOMNode_operator_delete.obj)
+dedefine 0x0058d440_CXMLSOMDocumentBase_SetValue3.obj ??3ChoiceObj@@SAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+# 0x00591cb0 ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSO (tsv; keeper ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z from 0x00591cb0_ArrayClass2_CXMLSOMCursor_CXMLSOMNode_resizeHashTable.obj)
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+dedefine 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+dedefine 0x005bc040_CParamButton_ReadFromXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+dedefine 0x005bcf50_CParamGauge_ReadFromXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+dedefine 0x005bd470_CParamGauge_WriteToXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+dedefine 0x005bfc30_CParamPage_ReadFromXMLSOM.obj ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?CXMLSOMNode_resizeHashTable@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z
+# 0x00591cf0 ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ (tsv; keeper ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ from 0x00591cd0_ArrayClass2_CXMLSOMNodePtr_GetElementRefIdx.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1Cont08_f9d0@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ
+dedefine 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ
+dedefine 0x00592b00_ArrayClass2_CXMLSOMElementType_Assure.obj ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ
+# 0x00591d60 ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ (tsv; keeper ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ from 0x00591cd0_ArrayClass2_CXMLSOMNodePtr_GetElementRefIdx.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1Cont24_f9d0@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ
+dedefine 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ
+dedefine 0x00592b00_ArrayClass2_CXMLSOMElementType_Assure.obj ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ
+# 0x00591f60 ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ (tsv; keeper ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ from 0x00591dd0_ArrayClass2_CXMLSOMNodePtr_Assure.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMSimpleType@@@@QAE@XZ
+# 0x00591fd0 ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ (tsv; keeper ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ from 0x00591dd0_ArrayClass2_CXMLSOMNodePtr_Assure.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXXZ
+# 0x00592040 ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z (tsv; keeper ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z from 0x00592040_ArrayClass2_CXMLSOMCursor_operator=.obj)
+dedefine 0x0058c700_CXMLSOMDocumentBase_GetValue.obj ??4HashTable_ct@@QAEAAU0@ABU0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x0058d440_CXMLSOMDocumentBase_SetValue3.obj ??4HashTable_ct@@QAEAAU0@ABU0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x0058cec0_CXMLSOMDocumentBase_GetValue3.obj ??4HashTable_cec0@@QAEAAU0@ABU0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x0058d0e0_CXMLSOMDocumentBase_SetValue.obj ??4HashTable_8d@@QAEAAU0@ABU0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x005b3640_CParamFrame_ReadFromXMLSOM.obj ??4Container@@QAEAAU0@ABU0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x005b6c50_CParamScrollbarDrawTemplate_WriteToXMLSOM.obj ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ??4HashTable@@QAEAAU0@ABU0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+dedefine 0x005bc550_CParamButton_WriteToXMLSOM.obj ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z ??4?$ArrayClass2@VCXMLSOMCursor@@@@QAEAAV0@ABV0@@Z
+# 0x005922d0 ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ (tsv; keeper ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ from 0x00592130_ArrayClass2_CXMLSOMCursor_Assure.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x00597ad0_CParamUi2DAnimation_~CParamUi2DAnimation.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x00598c50_CParamButton_~CParamButton.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b45b0_CParamUi2DAnimation_ReadFromXMLSOM.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b6fa0_CParamWindowDrawTemplate_CParamWindowDrawTemplate.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b99f0_CParamStaticAnimation_CParamStaticAnimation.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b9b90_CParamStaticText_CParamStaticText.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b9f70_CParamStaticFrame_CParamStaticFrame.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005ba280_CParamStaticHeader_CParamStaticHeader.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bb7c0_CParamListbox_ReadFromXMLSOM.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bbd50_CParamButton_CParamButton.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bca90_CParamGauge_CParamGauge.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bcbb0_CParamGauge_~CParamGauge.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bd8c0_CParamSpellGem_CParamSpellGem.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005be100_CParamInvSlot_CParamInvSlot.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005be5a0_CParamEditbox_CParamEditbox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005be8a0_CParamSlider_CParamSlider.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bebf0_CParamLabel_CParamLabel.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bf030_CParamSTMLbox_CParamSTMLbox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bf280_CParamCombobox_CParamCombobox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bf360_CParamCombobox_~CParamCombobox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bf740_CParamPage_CParamPage.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005c0450_CParamTabBox_CParamTabBox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005c0560_CParamTabBox_~CParamTabBox.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005c09c0_CParamScreen_CParamScreen.obj ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x0058cec0_CXMLSOMDocumentBase_GetValue3.obj ??1HashTable_cec0@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b2b80_CParamTextureInfo_CParamTextureInfo.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b31e0_CParamFrame_CParamFrame.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b42c0_CParamUi2DAnimation_CParamUi2DAnimation.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b65d0_CParamScrollbarDrawTemplate_CParamScrollbarDrawTemplate.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b6fa0_CParamWindowDrawTemplate_CParamWindowDrawTemplate.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b7fd0_CParamSliderDrawTemplate_CParamSliderDrawTemplate.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b8710_CParamScreenPiece_CParamScreenPiece.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005ba280_CParamStaticHeader_CParamStaticHeader.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bbd50_CParamButton_CParamButton.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bca90_CParamGauge_CParamGauge.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bd8c0_CParamSpellGem_CParamSpellGem.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005bf740_CParamPage_CParamPage.obj ??1?$ArrayClass2@VCXMLSOMCursor@@@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x0058d0e0_CXMLSOMDocumentBase_SetValue.obj ??1HashTable_8d@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x005b3640_CParamFrame_ReadFromXMLSOM.obj ?Reset@PagesView@@QAEXXZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x0058c480_CXMLSOMCursorSave_~CXMLSOMCursorSave.obj ??1HashTable_ct@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x0058c700_CXMLSOMDocumentBase_GetValue.obj ??1HashTable_ct@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+dedefine 0x0058d440_CXMLSOMDocumentBase_SetValue3.obj ??1HashTable_ct@@QAE@XZ ?Reset@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXXZ
+# 0x00592370 ??_ECXMLSOMSimpleType@@QAEPAXI@Z (tsv; keeper ??_ECXMLSOMSimpleType@@QAEPAXI@Z from 0x00592340_CXMLSOMAttribute_operator=.obj)
+dedefine 0x0058b070_CXMLSOMDocumentBase_Init.obj ??_ECXMLSOMSimpleType@@QAEPAXI@Z ??_ECXMLSOMSimpleType@@QAEPAXI@Z
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??_ECXMLSOMSimpleType@@QAEPAXI@Z ??_ECXMLSOMSimpleType@@QAEPAXI@Z
+dedefine 0x00592920_ArrayClass2_CXMLSOMSimpleType_Assure.obj ??_ECXMLSOMSimpleType@@QAEPAXI@Z ??_ECXMLSOMSimpleType@@QAEPAXI@Z
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??_ECXMLSOMSimpleType@@QAEPAXI@Z ??_ECXMLSOMSimpleType@@QAEPAXI@Z
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??_ECXMLSOMSimpleType@@QAEPAXI@Z ??_ECXMLSOMSimpleType@@QAEPAXI@Z
+# 0x005923d0 ??_ECXMLSOMElementType@@QAEPAXI@Z (tsv; keeper ??_ECXMLSOMElementType@@QAEPAXI@Z from 0x00592340_CXMLSOMAttribute_operator=.obj)
+dedefine 0x0058b070_CXMLSOMDocumentBase_Init.obj ??_ECXMLSOMElementType@@QAEPAXI@Z ??_ECXMLSOMElementType@@QAEPAXI@Z
+dedefine 0x00592b00_ArrayClass2_CXMLSOMElementType_Assure.obj ??_ECXMLSOMElementType@@QAEPAXI@Z ??_ECXMLSOMElementType@@QAEPAXI@Z
+# 0x00592490 ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@ (tsv; keeper ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z from 0x00592490_ArrayClass2_CXMLSOMCursor_GetElementRefIdx.obj)
+dedefine 0x005bc550_CParamButton_WriteToXMLSOM.obj ?GetElementRefIdx@HashTable@@QBEPAUCollObj@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b45b0_CParamUi2DAnimation_ReadFromXMLSOM.obj ?GetElementRefIdx@Hash@@QAEPAUHTEntry_5922c0@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ?GetElementRefIdx@Hash@@QBEPAHH@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ?GetElementRefIdx@HashTable@@QBEPAXH@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ?GetElementRefIdx@HashTable@@QAEPAUHTEntry_5922c0@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b6c50_CParamScrollbarDrawTemplate_WriteToXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b8ae0_CParamScreenPiece_ReadFromXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005bc040_CParamButton_ReadFromXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005bc550_CParamButton_WriteToXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005bcf50_CParamGauge_ReadFromXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005bd470_CParamGauge_WriteToXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005bfc30_CParamPage_ReadFromXMLSOM.obj ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x00592490_ArrayClass2_CXMLSOMCursor_GetElementRefIdx.obj ?key@GetElementRefIdx_ArrayClass2_CXMLSOMCursor_key@@QAEAAVCXMLSOMCursor@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005b3640_CParamFrame_ReadFromXMLSOM.obj ?GetElementRefIdx@PagesView@@QAEPAUHTEntry_5922c0@@H@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+dedefine 0x005bd470_CParamGauge_WriteToXMLSOM.obj ?GetElementRefIdx@Hash_g@@QBEPAHH@Z ?GetElementRefIdx@?$ArrayClass2@VCXMLSOMCursor@@@@QBEAAVCXMLSOMCursor@@H@Z
+# 0x00592840 ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@ (tsv; keeper ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z from 0x005926a0_ArrayClass2_CXMLSOMAttribute_Assure.obj)
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ?Init@?$ArrayClass2@VCXMLSOMElementType@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ?Init@?$ArrayClass2@VCXMLSOMCursor@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+# 0x00584540 on ArrayClass2.h emits this copy too; its keeper is the same as for the objects below
+dedefine 0x00584540_CStmlWnd_ParseSTMLTable.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x00587090_CStmlWnd_AppendSTML.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x0058bed0_CXMLSOMDocumentBase_CursorFind.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x0058c700_CXMLSOMDocumentBase_GetValue.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x0058cec0_CXMLSOMDocumentBase_GetValue3.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x0058d0e0_CXMLSOMDocumentBase_SetValue.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x0058d440_CXMLSOMDocumentBase_SetValue3.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x0058fd40_CXMLSOMDocumentBase_ValidateSchemaSimpleType.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x00590030_CXMLSOMDocumentBase_ValidateSchemaDefinition.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x00590ce0_CXMLSOMDocumentBase_ValidateData.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005ad890_XMLRead.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005b4940_CParamUi2DAnimation_WriteToXMLSOM.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005ba610_CParamStaticHeader_ReadFromXMLSOM.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005ba8a0_CParamStaticHeader_WriteToXMLSOM.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005bbae0_CParamListbox_WriteToXMLSOM.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005bdc30_CParamSpellGem_ReadFromXMLSOM.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005c5150_CXMLSOMDocument_GetValueObjectId1.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x005c5720_CXMLSOMDocument_SetValueObjectId1.obj ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ?Init@?$ArrayClass2@VCXMLSOMSimpleType@@@@QAEXH@Z ?Init@?$ArrayClass2@VCXStr@@@@QAEXH@Z
+# 0x00592fe0 ??_ECXMLSOMAttributeType@@QAEPAXI@Z (tsv; keeper ??_ECXMLSOMAttributeType@@QAEPAXI@Z from 0x00592f90_CXMLSOMAttributeType_operator=.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??_ECXMLSOMAttributeType@@QAEPAXI@Z ??_ECXMLSOMAttributeType@@QAEPAXI@Z
+dedefine 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj ??_ECXMLSOMAttributeType@@QAEPAXI@Z ??_ECXMLSOMAttributeType@@QAEPAXI@Z
+dedefine 0x00592b00_ArrayClass2_CXMLSOMElementType_Assure.obj ??_ECXMLSOMAttributeType@@QAEPAXI@Z ??_ECXMLSOMAttributeType@@QAEPAXI@Z
+dedefine 0x00593130_ArrayClass2_CXMLSOMAttributeType_Assure.obj ??_ECXMLSOMAttributeType@@QAEPAXI@Z ??_ECXMLSOMAttributeType@@QAEPAXI@Z
+# 0x005930d0 ??_ECXMLSOMElement@@QAEPAXI@Z (tsv; keeper ??_ECXMLSOMElement@@QAEPAXI@Z from 0x00593040_CXMLSOMElement_operator=.obj)
+dedefine 0x0058dc90_CXMLSOMDocumentBase_XMLProcessComposite.obj ??_ECXMLSOMElement@@QAEPAXI@Z ??_ECXMLSOMElement@@QAEPAXI@Z
+dedefine 0x0058edc0_CXMLSOMDocumentBase_ValidateSchemaElementType.obj ??_ECXMLSOMElement@@QAEPAXI@Z ??_ECXMLSOMElement@@QAEPAXI@Z
+dedefine 0x00592b00_ArrayClass2_CXMLSOMElementType_Assure.obj ??_ECXMLSOMElement@@QAEPAXI@Z ??_ECXMLSOMElement@@QAEPAXI@Z
+dedefine 0x005932e0_ArrayClass2_CXMLSOMElement_Assure.obj ??_ECXMLSOMElement@@QAEPAXI@Z ??_ECXMLSOMElement@@QAEPAXI@Z
+# 0x00596590 ??1StrArray_959b0@@QAE@XZ (tsv; keeper ??1StrArray_959b0@@QAE@XZ from 0x00596530_CTextureAnimation_Preload.obj)
+dedefine 0x005959b0_CTextureAnimation_CTextureAnimation2.obj ??1StrArray_959b0@@QAE@XZ ??1StrArray_959b0@@QAE@XZ
+# 0x00596a10 ??1CXMLSOMDocument@@UAE@XZ (tsv; keeper ??1CXMLSOMDocument@@UAE@XZ from 0x00596850_CSidlManager_CSidlManager.obj)
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??1CXMLSOMDocument@@UAE@XZ ??1CXMLSOMDocument@@UAE@XZ
+# 0x00596f20 ??_GCXMLParamManager@@UAEPAXI@Z (tsv; keeper ??_GCXMLParamManager@@UAEPAXI@Z from 0x00596f00_CXMLParamManager_XMLDataCopy.obj, alias of ?twin@tu_context_00596f00@@QAEPAXI@Z)
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??_GCXMLParamManager@@UAEPAXI@Z ??_GCXMLParamManager@@UAEPAXI@Z
+alias 0x00596f00_CXMLParamManager_XMLDataCopy.obj ?twin@tu_context_00596f00@@QAEPAXI@Z ??_GCXMLParamManager@@UAEPAXI@Z
+# 0x00596f40 ??_GCSidlManager@@UAEPAXI@Z (tsv; keeper ??_GCSidlManager@@UAEPAXI@Z from 0x00596f60_CSidlManager_~CSidlManager.obj)
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??_GCSidlManager@@UAEPAXI@Z ??_GCSidlManager@@UAEPAXI@Z
+# 0x005978c0 ??_GCParamClass@@UAEPAXI@Z (tsv; keeper ??_GCParamClass@@UAEPAXI@Z from 0x00597910_CParamFrame_~CParamFrame.obj)
+dedefine 0x00597ad0_CParamUi2DAnimation_~CParamUi2DAnimation.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005985f0_CParamSliderDrawTemplate_~CParamSliderDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x00598c50_CParamButton_~CParamButton.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x0059d3e0_ArrayClass2_CParamRGB_Assure.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x0059d770_ArrayClass_CXStr_Assure.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b2540_CParamClass_CParamClass.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b2670_CParamRGB_CParamRGB.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b31e0_CParamFrame_CParamFrame.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b42c0_CParamUi2DAnimation_CParamUi2DAnimation.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b4c10_CParamButtonDrawTemplate_CParamButtonDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b5300_CParamGaugeDrawTemplate_CParamGaugeDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b5390_CParamGaugeDrawTemplate_~CParamGaugeDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b5850_CParamSpellGemDrawTemplate_CParamSpellGemDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b58d0_CParamSpellGemDrawTemplate_~CParamSpellGemDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b5bd0_CParamFrameTemplate_CParamFrameTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b65d0_CParamScrollbarDrawTemplate_CParamScrollbarDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b6fa0_CParamWindowDrawTemplate_CParamWindowDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b7fd0_CParamSliderDrawTemplate_CParamSliderDrawTemplate.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b8710_CParamScreenPiece_CParamScreenPiece.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b9870_CParamStaticScreenPiece_CParamStaticScreenPiece.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b99f0_CParamStaticAnimation_CParamStaticAnimation.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b9b90_CParamStaticText_CParamStaticText.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005b9f70_CParamStaticFrame_CParamStaticFrame.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005ba280_CParamStaticHeader_CParamStaticHeader.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bab20_CParamControl_CParamControl.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005baf70_CParamListboxColumn_CParamListboxColumn.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bbd50_CParamButton_CParamButton.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bca90_CParamGauge_CParamGauge.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bcbb0_CParamGauge_~CParamGauge.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bd8c0_CParamSpellGem_CParamSpellGem.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005be100_CParamInvSlot_CParamInvSlot.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005be5a0_CParamEditbox_CParamEditbox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005be8a0_CParamSlider_CParamSlider.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bebf0_CParamLabel_CParamLabel.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bf030_CParamSTMLbox_CParamSTMLbox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bf280_CParamCombobox_CParamCombobox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bf360_CParamCombobox_~CParamCombobox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005bf740_CParamPage_CParamPage.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005c0450_CParamTabBox_CParamTabBox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005c0560_CParamTabBox_~CParamTabBox.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005c09c0_CParamScreen_CParamScreen.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005c0e10_CParamSuiteDefaults_CParamSuiteDefaults.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+dedefine 0x005c18a0_CParamListboxColumn_~CParamListboxColumn.obj ??_GCParamClass@@UAEPAXI@Z ??_GCParamClass@@UAEPAXI@Z
+# 0x005978e0 ??1CParam@@UAE@XZ (tsv; keeper ??1CParam@@UAE@XZ from 0x00597910_CParamFrame_~CParamFrame.obj)
+dedefine 0x00597910_CParamFrame_~CParamFrame.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00598c50_CParamButton_~CParamButton.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b2a30_CParamSize_CParamSize.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b2b80_CParamTextureInfo_CParamTextureInfo.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b31e0_CParamFrame_CParamFrame.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b8710_CParamScreenPiece_CParamScreenPiece.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9870_CParamStaticScreenPiece_CParamStaticScreenPiece.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b99f0_CParamStaticAnimation_CParamStaticAnimation.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9b90_CParamStaticText_CParamStaticText.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9f70_CParamStaticFrame_CParamStaticFrame.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005ba280_CParamStaticHeader_CParamStaticHeader.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bab20_CParamControl_CParamControl.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bbd50_CParamButton_CParamButton.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bca90_CParamGauge_CParamGauge.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bcbb0_CParamGauge_~CParamGauge.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bd8c0_CParamSpellGem_CParamSpellGem.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be100_CParamInvSlot_CParamInvSlot.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be5a0_CParamEditbox_CParamEditbox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be8a0_CParamSlider_CParamSlider.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bebf0_CParamLabel_CParamLabel.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf030_CParamSTMLbox_CParamSTMLbox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf280_CParamCombobox_CParamCombobox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf360_CParamCombobox_~CParamCombobox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf740_CParamPage_CParamPage.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c0450_CParamTabBox_CParamTabBox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c0560_CParamTabBox_~CParamTabBox.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c09c0_CParamScreen_CParamScreen.obj ??1CParamSize@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00597ad0_CParamUi2DAnimation_~CParamUi2DAnimation.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005985f0_CParamSliderDrawTemplate_~CParamSliderDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00598c50_CParamButton_~CParamButton.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x0059d3e0_ArrayClass2_CParamRGB_Assure.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x0059d770_ArrayClass_CXStr_Assure.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b2540_CParamClass_CParamClass.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b2670_CParamRGB_CParamRGB.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b28d0_CParamPoint_CParamPoint.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b2a30_CParamSize_CParamSize.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b2b80_CParamTextureInfo_CParamTextureInfo.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b31e0_CParamFrame_CParamFrame.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b42c0_CParamUi2DAnimation_CParamUi2DAnimation.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b4c10_CParamButtonDrawTemplate_CParamButtonDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b5300_CParamGaugeDrawTemplate_CParamGaugeDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b5390_CParamGaugeDrawTemplate_~CParamGaugeDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b5850_CParamSpellGemDrawTemplate_CParamSpellGemDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b58d0_CParamSpellGemDrawTemplate_~CParamSpellGemDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b5bd0_CParamFrameTemplate_CParamFrameTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b65d0_CParamScrollbarDrawTemplate_CParamScrollbarDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b6fa0_CParamWindowDrawTemplate_CParamWindowDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b7fd0_CParamSliderDrawTemplate_CParamSliderDrawTemplate.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b8710_CParamScreenPiece_CParamScreenPiece.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9870_CParamStaticScreenPiece_CParamStaticScreenPiece.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b99f0_CParamStaticAnimation_CParamStaticAnimation.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9b90_CParamStaticText_CParamStaticText.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9f70_CParamStaticFrame_CParamStaticFrame.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005ba280_CParamStaticHeader_CParamStaticHeader.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bab20_CParamControl_CParamControl.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005baf70_CParamListboxColumn_CParamListboxColumn.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bbd50_CParamButton_CParamButton.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bca90_CParamGauge_CParamGauge.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bcbb0_CParamGauge_~CParamGauge.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bd8c0_CParamSpellGem_CParamSpellGem.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be100_CParamInvSlot_CParamInvSlot.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be5a0_CParamEditbox_CParamEditbox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be8a0_CParamSlider_CParamSlider.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bebf0_CParamLabel_CParamLabel.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf030_CParamSTMLbox_CParamSTMLbox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf280_CParamCombobox_CParamCombobox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf360_CParamCombobox_~CParamCombobox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf740_CParamPage_CParamPage.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c0450_CParamTabBox_CParamTabBox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c0560_CParamTabBox_~CParamTabBox.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c09c0_CParamScreen_CParamScreen.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c0e10_CParamSuiteDefaults_CParamSuiteDefaults.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c18a0_CParamListboxColumn_~CParamListboxColumn.obj ??1CParam@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00597910_CParamFrame_~CParamFrame.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00598c50_CParamButton_~CParamButton.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b28d0_CParamPoint_CParamPoint.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b31e0_CParamFrame_CParamFrame.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b8710_CParamScreenPiece_CParamScreenPiece.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9870_CParamStaticScreenPiece_CParamStaticScreenPiece.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b99f0_CParamStaticAnimation_CParamStaticAnimation.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9b90_CParamStaticText_CParamStaticText.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005b9f70_CParamStaticFrame_CParamStaticFrame.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005ba280_CParamStaticHeader_CParamStaticHeader.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bab20_CParamControl_CParamControl.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bbd50_CParamButton_CParamButton.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bca90_CParamGauge_CParamGauge.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bcbb0_CParamGauge_~CParamGauge.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bd8c0_CParamSpellGem_CParamSpellGem.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be100_CParamInvSlot_CParamInvSlot.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be5a0_CParamEditbox_CParamEditbox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005be8a0_CParamSlider_CParamSlider.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bebf0_CParamLabel_CParamLabel.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf030_CParamSTMLbox_CParamSTMLbox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf280_CParamCombobox_CParamCombobox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf360_CParamCombobox_~CParamCombobox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005bf740_CParamPage_CParamPage.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c0450_CParamTabBox_CParamTabBox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c0560_CParamTabBox_~CParamTabBox.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+dedefine 0x005c09c0_CParamScreen_CParamScreen.obj ??1CParamPoint@@UAE@XZ ??1CParam@@UAE@XZ
+# 0x005978f0 ??_GCParamSize@@UAEPAXI@Z (tsv; keeper ??_GCParam@@UAEPAXI@Z from 0x00597910_CParamFrame_~CParamFrame.obj)
+dedefine 0x00597ad0_CParamUi2DAnimation_~CParamUi2DAnimation.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005985f0_CParamSliderDrawTemplate_~CParamSliderDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x00598c50_CParamButton_~CParamButton.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x0059d3e0_ArrayClass2_CParamRGB_Assure.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x0059d770_ArrayClass_CXStr_Assure.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b2540_CParamClass_CParamClass.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b2670_CParamRGB_CParamRGB.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b28d0_CParamPoint_CParamPoint.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b2a30_CParamSize_CParamSize.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b2b80_CParamTextureInfo_CParamTextureInfo.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b31e0_CParamFrame_CParamFrame.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b42c0_CParamUi2DAnimation_CParamUi2DAnimation.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b4c10_CParamButtonDrawTemplate_CParamButtonDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b5300_CParamGaugeDrawTemplate_CParamGaugeDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b5390_CParamGaugeDrawTemplate_~CParamGaugeDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b5850_CParamSpellGemDrawTemplate_CParamSpellGemDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b58d0_CParamSpellGemDrawTemplate_~CParamSpellGemDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b5bd0_CParamFrameTemplate_CParamFrameTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b65d0_CParamScrollbarDrawTemplate_CParamScrollbarDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b6fa0_CParamWindowDrawTemplate_CParamWindowDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b7fd0_CParamSliderDrawTemplate_CParamSliderDrawTemplate.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b8710_CParamScreenPiece_CParamScreenPiece.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b9870_CParamStaticScreenPiece_CParamStaticScreenPiece.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b99f0_CParamStaticAnimation_CParamStaticAnimation.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b9b90_CParamStaticText_CParamStaticText.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b9f70_CParamStaticFrame_CParamStaticFrame.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005ba280_CParamStaticHeader_CParamStaticHeader.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bab20_CParamControl_CParamControl.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005baf70_CParamListboxColumn_CParamListboxColumn.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bbd50_CParamButton_CParamButton.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bca90_CParamGauge_CParamGauge.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bcbb0_CParamGauge_~CParamGauge.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bd8c0_CParamSpellGem_CParamSpellGem.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005be100_CParamInvSlot_CParamInvSlot.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005be5a0_CParamEditbox_CParamEditbox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005be8a0_CParamSlider_CParamSlider.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bebf0_CParamLabel_CParamLabel.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bf030_CParamSTMLbox_CParamSTMLbox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bf280_CParamCombobox_CParamCombobox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bf360_CParamCombobox_~CParamCombobox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bf740_CParamPage_CParamPage.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005c0450_CParamTabBox_CParamTabBox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005c0560_CParamTabBox_~CParamTabBox.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005c09c0_CParamScreen_CParamScreen.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005c0e10_CParamSuiteDefaults_CParamSuiteDefaults.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005c18a0_CParamListboxColumn_~CParamListboxColumn.obj ??_GCParam@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x00598c50_CParamButton_~CParamButton.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b2a30_CParamSize_CParamSize.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x00598c50_CParamButton_~CParamButton.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x005b2a30_CParamSize_CParamSize.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??_GCParamSize@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005b28d0_CParamPoint_CParamPoint.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x00599040_CParamTextureInfo_~CParamTextureInfo.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x005b28d0_CParamPoint_CParamPoint.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x005ba370_CParamStaticHeader_~CParamStaticHeader.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x005bb440_CParamListbox_~CParamListbox.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+rename 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??_GCParamPoint@@UAEPAXI@Z ??_GCParam@@UAEPAXI@Z
+# 0x0059a4c0 ??0CButtonDrawTemplate@@QAE@ABV0@@Z (tsv; keeper ??0CButtonDrawTemplate@@QAE@ABV0@@Z from 0x0059a330_CSidlManager_GetSliderDrawTemplateFromParamSliderDrawTemplate.obj)
+dedefine 0x0059bc40_CSidlManager_CreateXWndFromTemplate.obj ??0CButtonDrawTemplate@@QAE@ABV0@@Z ??0CButtonDrawTemplate@@QAE@ABV0@@Z
+# 0x0059ce30 ??1?$ArrayClass2@VCXMLEnumInfo@@@@QAE@XZ (tsv; keeper ?key@tu_context_0059cbf0_1@@QAEXXZ from 0x0059cbf0_CSidlManager_TranslateString.obj)
+dedefine 0x00596c10_CXMLParamManager_~CXMLParamManager.obj ??1?$ArrayClass2@VCXMLEnumInfo@@@@QAE@XZ ?key@tu_context_0059cbf0_1@@QAEXXZ
+dedefine 0x005a9630_CXMLDataManager_CXMLDataManager.obj ??1?$ArrayClass2@VCXMLEnumInfo@@@@QAE@XZ ?key@tu_context_0059cbf0_1@@QAEXXZ
+rename 0x00596f60_CSidlManager_~CSidlManager.obj ??1?$ArrayClass2@VCXMLEnumInfo@@@@QAE@XZ ?key@tu_context_0059cbf0_1@@QAEXXZ
+# 0x0059cea0 ??1?$ArrayClass@VCXStr@@@@QAE@XZ (tsv; keeper ?FreeArray@FreeArray_t@@QAEXXZ from 0x0059cea0_ArrayClass_CXStr_~ArrayClass.obj)
+dedefine 0x005abac0_CStmlReport_CreateReport.obj ??1StrArray@@QAE@XZ ?FreeArray@FreeArray_t@@QAEXXZ
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??1StrMem@@QAE@XZ ?FreeArray@FreeArray_t@@QAEXXZ
+dedefine 0x00596850_CSidlManager_CSidlManager.obj ??1?$ArrayClass@VCXStr@@@@QAE@XZ ?FreeArray@FreeArray_t@@QAEXXZ
+# 0x0059d1e0 ??1CXMLEnumInfo@@QAE@XZ (tsv; keeper ??1CXMLEnumInfo@@QAE@XZ from 0x0059d0e0_ArrayClass2_CParamRGB_operator=.obj)
+dedefine 0x00596c10_CXMLParamManager_~CXMLParamManager.obj ??1CXMLEnumInfo@@QAE@XZ ??1CXMLEnumInfo@@QAE@XZ
+dedefine 0x005a9630_CXMLDataManager_CXMLDataManager.obj ??1CXMLEnumInfo@@QAE@XZ ??1CXMLEnumInfo@@QAE@XZ
+dedefine 0x005aadb0_ArrayClass2_CXMLEnumInfo_Assure.obj ??1CXMLEnumInfo@@QAE@XZ ??1CXMLEnumInfo@@QAE@XZ
+# 0x0059d280 ??1CXMLDataClass@@QAE@XZ (tsv; keeper ??1CXMLDataClass@@QAE@XZ from 0x0059d0e0_ArrayClass2_CParamRGB_operator=.obj)
+dedefine 0x00596c10_CXMLParamManager_~CXMLParamManager.obj ??1CXMLDataClass@@QAE@XZ ??1CXMLDataClass@@QAE@XZ
+dedefine 0x005a9630_CXMLDataManager_CXMLDataManager.obj ??1CXMLDataClass@@QAE@XZ ??1CXMLDataClass@@QAE@XZ
+dedefine 0x005ab120_ArrayClass2_CXMLDataClass_Assure.obj ??1CXMLDataClass@@QAE@XZ ??1CXMLDataClass@@QAE@XZ
+# 0x0059d370 ??1?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@X (tsv; keeper ??1?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ from 0x0059d350_ArrayClass2_CParamRGB_CXMLSOMNode_resizeHashTable.obj)
+dedefine 0x00596c10_CXMLParamManager_~CXMLParamManager.obj ??1?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+dedefine 0x005a9630_CXMLDataManager_CXMLDataManager.obj ??1?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+dedefine 0x005a9630_CXMLDataManager_CXMLDataManager.obj ??1?$ArrayClass2@V?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@@@QAE@XZ ??1?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+# 0x0059d890 ??_ECParamRGB@@UAEPAXI@Z (tsv; keeper ??_ECParamRGB@@UAEPAXI@Z from 0x0059d770_ArrayClass_CXStr_Assure.obj)
+dedefine 0x0059d3e0_ArrayClass2_CParamRGB_Assure.obj ??_ECParamRGB@@UAEPAXI@Z ??_ECParamRGB@@UAEPAXI@Z
+# 0x0059d8f0 ??_ECParamFrame@@UAEPAXI@Z (tsv; keeper ??_ECParamFrame@@UAEPAXI@Z from 0x0059d770_ArrayClass_CXStr_Assure.obj)
+dedefine 0x0059d560_ArrayClass2_CParamFrame_Assure.obj ??_ECParamFrame@@UAEPAXI@Z ??_ECParamFrame@@UAEPAXI@Z
+# 0x0059d950 ??1?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStr (tsv; keeper ?key@tu_context_0059d770_1@@QAEXXZ from 0x0059d770_ArrayClass_CXStr_Assure.obj)
+dedefine 0x00596c10_CXMLParamManager_~CXMLParamManager.obj ??1?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAE@XZ ?key@tu_context_0059d770_1@@QAEXXZ
+dedefine 0x0059d350_ArrayClass2_CParamRGB_CXMLSOMNode_resizeHashTable.obj ??1?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAE@XZ ?key@tu_context_0059d770_1@@QAEXXZ
+dedefine 0x005a9630_CXMLDataManager_CXMLDataManager.obj ??1?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAE@XZ ?key@tu_context_0059d770_1@@QAEXXZ
+dedefine 0x005ab4e0_ArrayClass2_ArrayClass2_CKeyCXStrElementType_Assure.obj ??1?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAE@XZ ?key@tu_context_0059d770_1@@QAEXXZ
+# 0x0059d9c0 ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDa (tsv; keeper ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ from 0x0059d770_ArrayClass_CXStr_Assure.obj)
+dedefine 0x00596c10_CXMLParamManager_~CXMLParamManager.obj ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+dedefine 0x0059d350_ArrayClass2_CParamRGB_CXMLSOMNode_resizeHashTable.obj ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+dedefine 0x005a9630_CXMLDataManager_CXMLDataManager.obj ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+dedefine 0x005aaf40_HashCXStrElement_Insert.obj ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+dedefine 0x005ab4e0_ArrayClass2_ArrayClass2_CKeyCXStrElementType_Assure.obj ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+dedefine 0x005ab710_ArrayClass2_CKeyCXStrElementType_Assure.obj ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ ??1CKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@QAE@XZ
+# 0x0059de60 ??_GCXWndManager@@UAEPAXI@Z (tsv; keeper ??_GCXWndManager@@UAEPAXI@Z from 0x0059dcf0_CXWndManager_CXWndManager.obj)
+dedefine 0x0059de80_CXWndManager_~CXWndManager.obj ??_GCXWndManager@@UAEPAXI@Z ??_GCXWndManager@@UAEPAXI@Z
+# 0x005a1630 ??_GCComboWnd@@UAEPAXI@Z (tsv; keeper ??_GCComboWnd@@UAEPAXI@Z from 0x005a1650_CComboWnd_~CComboWnd.obj, alias of ?twin@tu_context_005a1650@@QAEPAXI@Z)
+dedefine 0x005a1420_CComboWnd_CComboWnd.obj ??_GCComboWnd@@UAEPAXI@Z ??_GCComboWnd@@UAEPAXI@Z
+dedefine 0x005a1650_CComboWnd_~CComboWnd.obj ??_GCComboWnd@@UAEPAXI@Z ??_GCComboWnd@@UAEPAXI@Z
+alias 0x005a1650_CComboWnd_~CComboWnd.obj ?twin@tu_context_005a1650@@QAEPAXI@Z ??_GCComboWnd@@UAEPAXI@Z
+# 0x005a2200 ??_GCEditWnd@@UAEPAXI@Z (tsv; keeper ??_GCEditWnd@@UAEPAXI@Z from 0x005a2220_CEditWnd_~CEditWnd.obj, alias of ?twin@tu_context_005a2220@@QAEPAXI@Z)
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ??_GCEditWnd@@UAEPAXI@Z ??_GCEditWnd@@UAEPAXI@Z
+dedefine 0x005a2220_CEditWnd_~CEditWnd.obj ??_GCEditWnd@@UAEPAXI@Z ??_GCEditWnd@@UAEPAXI@Z
+alias 0x005a2220_CEditWnd_~CEditWnd.obj ?twin@tu_context_005a2220@@QAEPAXI@Z ??_GCEditWnd@@UAEPAXI@Z
+# 0x005a6be0 ??_GCSliderWnd@@UAEPAXI@Z (tsv; keeper ??_GCSliderWnd@@UAEPAXI@Z from 0x005a6c00_CSliderWnd_~CSliderWnd.obj, alias of ?twin@tu_context_005a6c00@@QAEPAXI@Z)
+dedefine 0x005a69d0_CSliderWnd_CSliderWnd.obj ??_GCSliderWnd@@UAEPAXI@Z ??_GCSliderWnd@@UAEPAXI@Z
+dedefine 0x005a6c00_CSliderWnd_~CSliderWnd.obj ??_GCSliderWnd@@UAEPAXI@Z ??_GCSliderWnd@@UAEPAXI@Z
+alias 0x005a6c00_CSliderWnd_~CSliderWnd.obj ?twin@tu_context_005a6c00@@QAEPAXI@Z ??_GCSliderWnd@@UAEPAXI@Z
+# 0x005ab330 ??_ECXMLDataPtr@@UAEPAXI@Z (tsv; keeper ??_ECXMLDataPtr@@UAEPAXI@Z from 0x005ab300_ArrayClass2_CXMLDataClass_GetElementRefIdx.obj)
+dedefine 0x005aac10_ArrayClass2_CXMLDataPtr_Assure.obj ??_ECXMLDataPtr@@UAEPAXI@Z ??_ECXMLDataPtr@@UAEPAXI@Z
+# 0x005ab3f0 ??_ECXMLDataClass@@QAEPAXI@Z (tsv; keeper ??_ECXMLDataClass@@QAEPAXI@Z from 0x005ab3b0_CXMLEnumInfo_CXMLEnumInfo.obj)
+dedefine 0x005aa2c0_CXMLDataManager_ReadFromXMLSOM.obj ??_ECXMLDataClass@@QAEPAXI@Z ??_ECXMLDataClass@@QAEPAXI@Z
+dedefine 0x005ab120_ArrayClass2_CXMLDataClass_Assure.obj ??_ECXMLDataClass@@QAEPAXI@Z ??_ECXMLDataClass@@QAEPAXI@Z
+# 0x005adf60 ??1?$ArrayClass2@V?$ArrayClass2@VCKeyCXStrValueInt (tsv; keeper ??1?$ArrayClass2@V?$ArrayClass2@VCKeyCXStrValueInt32@@@@@@QAE@XZ from 0x005adec0_CHashCXStrInt32_Reset.obj)
+dedefine 0x005adac0_CHashCXStrInt32_CHashCXStrInt32.obj ??1?$ArrayClass2@V?$ArrayClass2@VCKeyCXStrValueInt32@@@@@@QAE@XZ ??1?$ArrayClass2@V?$ArrayClass2@VCKeyCXStrValueInt32@@@@@@QAE@XZ
+# 0x005b2ef0 ??1AGuard@@QAE@XZ (tsv; keeper ?copyHashTable@Wrapper_5b@@QAEXXZ from 0x005b2ef0_copyHashTable.obj)
+dedefine 0x005bfc30_CParamPage_ReadFromXMLSOM.obj ??1MergeGuardB@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ??1ListGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b2fe0_CParamTextureInfo_WriteToXMLSOM.obj ??1CopyBackGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bdeb0_CParamSpellGem_WriteToXMLSOM.obj ??1CopyBackGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bcf50_CParamGauge_ReadFromXMLSOM.obj ??1HtScopeC@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005c0060_CParamPage_WriteToXMLSOM.obj ??1GuardI@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005ba610_CParamStaticHeader_ReadFromXMLSOM.obj ??1CopyBack@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b3640_CParamFrame_ReadFromXMLSOM.obj ??1HashGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bd470_CParamGauge_WriteToXMLSOM.obj ??1MergeGuard2_g@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ??1HTSync@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bc040_CParamButton_ReadFromXMLSOM.obj ??1BlockA@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b3640_CParamFrame_ReadFromXMLSOM.obj ??1CopyGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b8ae0_CParamScreenPiece_ReadFromXMLSOM.obj ??1GuardC@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ??1HashGuardA@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bc550_CParamButton_WriteToXMLSOM.obj ??1HashGuardA@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ??1GuardMergeA@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ??1DeepMergeGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b2ca0_CParamTextureInfo_ReadFromXMLSOM.obj ??1Guard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bb7c0_CParamListbox_ReadFromXMLSOM.obj ??1Guard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005c0060_CParamPage_WriteToXMLSOM.obj ??1Guard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bc040_CParamButton_ReadFromXMLSOM.obj ??1BlockC@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ??1MergeGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b8160_CParamSliderDrawTemplate_ReadFromXMLSOM.obj ??1MergeGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bdc30_CParamSpellGem_ReadFromXMLSOM.obj ??1MergeGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bfc30_CParamPage_ReadFromXMLSOM.obj ??1MergeGuardA@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ??1HTSyncI@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b45b0_CParamUi2DAnimation_ReadFromXMLSOM.obj ??1HashSwapper@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bc040_CParamButton_ReadFromXMLSOM.obj ??1BlockB@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bcf50_CParamGauge_ReadFromXMLSOM.obj ??1HtScopeA@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ??1SaveGuardN@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ??1AGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b6c50_CParamScrollbarDrawTemplate_WriteToXMLSOM.obj ??1HashGuard2@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ??1GuardMergeB@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b8ae0_CParamScreenPiece_ReadFromXMLSOM.obj ??1GuardA@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ??1GuardCopy@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b6c50_CParamScrollbarDrawTemplate_WriteToXMLSOM.obj ??1HashGuard_6c50@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bd470_CParamGauge_WriteToXMLSOM.obj ??1MergeGuard3_g@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ??1HashGuardC@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bc550_CParamButton_WriteToXMLSOM.obj ??1HashGuardC@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bd470_CParamGauge_WriteToXMLSOM.obj ??1MergeGuard1_g@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ??1FinalGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bcf50_CParamGauge_ReadFromXMLSOM.obj ??1HtScopeB@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b8450_CParamSliderDrawTemplate_WriteToXMLSOM.obj ??1HtCopier_8450@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ??1HTSyncD@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b4940_CParamUi2DAnimation_WriteToXMLSOM.obj ??1CollGuard_cg@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005ba8a0_CParamStaticHeader_WriteToXMLSOM.obj ??1ReverseGuard_ft@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bbae0_CParamListbox_WriteToXMLSOM.obj ??1BlockGuard@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b8ae0_CParamScreenPiece_ReadFromXMLSOM.obj ??1GuardB@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ??1HashGuardB@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+dedefine 0x005bc550_CParamButton_WriteToXMLSOM.obj ??1HashGuardB@@QAE@XZ ?copyHashTable@Wrapper_5b@@QAEXXZ
+# 0x005b5390 ??1CParamGaugeDrawTemplate@@UAE@XZ (tsv; keeper ??1CParamGaugeDrawTemplate@@UAE@XZ from 0x005b5390_CParamGaugeDrawTemplate_~CParamGaugeDrawTemplate.obj)
+dedefine 0x005bcbb0_CParamGauge_~CParamGauge.obj ??1CParamGaugeDrawTemplate@@UAE@XZ ??1CParamGaugeDrawTemplate@@UAE@XZ
+# 0x005b58d0 ??1CParamSpellGemDrawTemplate@@UAE@XZ (tsv; keeper ??1CParamSpellGemDrawTemplate@@UAE@XZ from 0x005b58d0_CParamSpellGemDrawTemplate_~CParamSpellGemDrawTemplate.obj)
+dedefine 0x005bd9a0_CParamSpellGem_~CParamSpellGem.obj ??1CParamSpellGemDrawTemplate@@UAE@XZ ??1CParamSpellGemDrawTemplate@@UAE@XZ
+# 0x005c16d0 ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ (tsv; keeper ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ from 0x005c15c0_ArrayClass2_CParamListboxColumn_operator=.obj)
+dedefine 0x00597910_CParamFrame_~CParamFrame.obj ??1ContB_7910@@QAE@XZ ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ
+dedefine 0x005b42c0_CParamUi2DAnimation_CParamUi2DAnimation.obj ??1?$ArrayClass2@VCParamFrame@@@@QAE@XZ ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ
+dedefine 0x00597910_CParamFrame_~CParamFrame.obj ??1ContA_7910@@QAE@XZ ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ
+dedefine 0x005bb320_CParamListbox_CParamListbox.obj ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ
+dedefine 0x005bb440_CParamListbox_~CParamListbox.obj ??1ContF4_b440@@QAE@XZ ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ
+dedefine 0x005b31e0_CParamFrame_CParamFrame.obj ??1?$ArrayClass2@VCParamRGB@@@@QAE@XZ ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ
+dedefine 0x00597ad0_CParamUi2DAnimation_~CParamUi2DAnimation.obj ??1ContB_7ad0@@QAE@XZ ??1?$ArrayClass2@VCParamListboxColumn@@@@QAE@XZ
+# 0x005c1950 ??_ECParamListboxColumn@@UAEPAXI@Z (tsv; keeper ??_ECParamListboxColumn@@UAEPAXI@Z from 0x005c18a0_CParamListboxColumn_~CParamListboxColumn.obj)
+dedefine 0x005c1720_ArrayClass2_CParamListboxColumn_Assure.obj ??_ECParamListboxColumn@@UAEPAXI@Z ??_ECParamListboxColumn@@UAEPAXI@Z
+# 0x00402460 ??1?$ArrayClass2@VCXMLSOMAttribute@@@@QAE@XZ (keeper ??1?$ArrayClass2@VCXMLSOMAttribute@@@@QAE@XZ from 0x00402377_CXWnd_SetWindowTextA.obj)
+dedefine 0x0058c480_CXMLSOMCursorSave_~CXMLSOMCursorSave.obj ??1Collection1_res@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMAttribute@@@@QAE@XZ
+# side copies
+dedefine 0x00585bf0_STable_STable.obj ??1CXStrF28@@QAE@XZ ??1CXStrF28@@QAE@XZ
+dedefine 0x0058a230_ArrayClass2_STextLine_GetElementRefIdx.obj ??1CXStr@@QAE@XZ ??1CXStr@@QAE@XZ
+dedefine 0x0058e300_CXMLSOMDocumentBase_GetErrorMsg.obj ??_7CXMLSOMDocumentBase@@6B@ ??_7CXMLSOMDocumentBase@@6B@
+dedefine 0x00593040_CXMLSOMElement_operator=.obj ??1CXStr@@QAE@XZ ??1CXStr@@QAE@XZ
+dedefine 0x0059d0e0_ArrayClass2_CParamRGB_operator=.obj ??1CXStr@@QAE@XZ ??1CXStr@@QAE@XZ
+dedefine 0x0059d350_ArrayClass2_CParamRGB_CXMLSOMNode_resizeHashTable.obj ??1CXStr@@QAE@XZ ??1CXStr@@QAE@XZ
+dedefine 0x0059d350_ArrayClass2_CParamRGB_CXMLSOMNode_resizeHashTable.obj ??_7CXMLDataPtr@@6B@ ??_7CXMLDataPtr@@6B@
+dedefine 0x0059d350_ArrayClass2_CParamRGB_CXMLSOMNode_resizeHashTable.obj ??_GCXMLDataPtr@@UAEPAXI@Z ??_GCXMLDataPtr@@UAEPAXI@Z
+dedefine 0x0059d350_ArrayClass2_CParamRGB_CXMLSOMNode_resizeHashTable.obj ?Reset@?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAEXXZ ?Reset@?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAEXXZ
+dedefine 0x0059d770_ArrayClass_CXStr_Assure.obj ??1CParamClass@@UAE@XZ ??1CParamClass@@UAE@XZ
+dedefine 0x0059d770_ArrayClass_CXStr_Assure.obj ??1CParamRGB@@UAE@XZ ??1CParamRGB@@UAE@XZ
+dedefine 0x0059d770_ArrayClass_CXStr_Assure.obj ??_7CParam@@6B@ ??_7CParam@@6B@
+dedefine 0x0059d770_ArrayClass_CXStr_Assure.obj ??_7CParamClass@@6B@ ??_7CParamClass@@6B@
+dedefine 0x005ab300_ArrayClass2_CXMLDataClass_GetElementRefIdx.obj ??0CXMLDataPtr@@QAE@XZ ??0CXMLDataPtr@@QAE@XZ
+dedefine 0x005ab300_ArrayClass2_CXMLDataClass_GetElementRefIdx.obj ??1CXMLDataPtr@@UAE@XZ ??1CXMLDataPtr@@UAE@XZ
+dedefine 0x005ab300_ArrayClass2_CXMLDataClass_GetElementRefIdx.obj ??_7CXMLDataPtr@@6B@ ??_7CXMLDataPtr@@6B@
+dedefine 0x005adec0_CHashCXStrInt32_Reset.obj ??1?$ArrayClass2@VCKeyCXStrValueInt32@@@@QAE@XZ ??1?$ArrayClass2@VCKeyCXStrValueInt32@@@@QAE@XZ
+dedefine 0x005c18a0_CParamListboxColumn_~CParamListboxColumn.obj ??0CParamListboxColumn@@QAE@XZ ??0CParamListboxColumn@@QAE@XZ
+# helper-row ops that the list generator cannot derive from the live map (their twins exist only in staged files)
+# 0x005a21f0 ?ResetWnd@CEditWnd@@UAEHXZ (keeper from 0x005a21e0_CEditWnd_OnMove.obj, as a second name of the staged twin ?stub@tu_context_005a21e0@@QAEHXZ)
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?ResetWnd@CEditWnd@@UAEHXZ ?ResetWnd@CEditWnd@@UAEHXZ
+alias 0x005a21e0_CEditWnd_OnMove.obj ?stub@tu_context_005a21e0@@QAEHXZ ?ResetWnd@CEditWnd@@UAEHXZ
+# section-reorder rows; eqgame order in brackets
+# 0x0057ec00: [??_GCListboxTemplate 0x0057edb0, ??1CListboxColumnTemplate 0x0057edd0, ~CListboxTemplate]
+order 0x0057ec00_CListboxTemplate_CListboxTemplate.obj ??_GCListboxTemplate@@UAEPAXI@Z ??1CListboxColumnTemplate@@QAE@XZ
+# 0x00597910: [??_GCParamClass 0x005978c0, ??1CParam 0x005978e0, ??_GCParam(Size) 0x005978f0, ~CParamFrame 0x00597910]
+order 0x00597910_CParamFrame_~CParamFrame.obj ??_GCParamClass@@UAEPAXI@Z ??1CParam@@UAE@XZ
+# game-range row 0x00402465 (fold pair with ??1Collection2_res; keeper = 0x00402377's copy, the cg line's kept producer)
+dedefine 0x0058c480_CXMLSOMCursorSave_~CXMLSOMCursorSave.obj ??1Collection2_res@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMNodePtr@@@@QAE@XZ
+# 0x0058c480 loses its last unique name (its UI /INCLUDE key) to the 0x00402460 / 0x00402465 rows; a second public name on its own ~CXMLSOMCursorSave section gives it a key again (no bytes)
+alias 0x0058c480_CXMLSOMCursorSave_~CXMLSOMCursorSave.obj ??1CXMLSOMCursorSave@@QAE@XZ ?key@tu_context_0058c480@@QAEXXZ
+# rows added after the first set
+# 0x00592130 and 0x00592430 without their key twins;
+# both members keep a unique key (0x00592130: ?Reset@?$ArrayClass2@VCXMLSOMCursor; 0x00592430: its own ??4CXMLSOMCursor once the others are de-defined).
+# 0x004023b4 (~CXMLSOMNodePtr) needs no row: with 0x00592130's twin gone its group holds only ??1CXMLSOMNodePtr (0x0058b070).
+# 0x00592430 -- keeper ??4CXMLSOMCursor from 0x00592430_CXMLSOMCursor_operator=.obj (the key twin removed from the source);
+# 0x005b3640's HTTail copy (the same code, eqgame 0x00592430) de-defined onto it
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b45b0_CParamUi2DAnimation_ReadFromXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b67e0_CParamScrollbarDrawTemplate_ReadFromXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b6c50_CParamScrollbarDrawTemplate_WriteToXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b7a40_CParamWindowDrawTemplate_WriteToXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b8ae0_CParamScreenPiece_ReadFromXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005bc040_CParamButton_ReadFromXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005bc550_CParamButton_WriteToXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005bcf50_CParamGauge_ReadFromXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005bd470_CParamGauge_WriteToXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005bfc30_CParamPage_ReadFromXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005c0060_CParamPage_WriteToXMLSOM.obj ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+dedefine 0x005b3640_CParamFrame_ReadFromXMLSOM.obj ?CursorAssign@HTTail@@QAEAAU1@ABUHTEntry_5922c0@@@Z ??4CXMLSOMCursor@@QAEAAV0@ABV0@@Z
+# the ArrayUnwindFilter static pair, keeper = eqgame's survivor libcmt__frame
+export libcmt__frame.obj ?FrameUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z __w1keep_FrameUnwindFilter
+sdedefine libcmt__ehvecdtr.obj ?ArrayUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z __w1keep_FrameUnwindFilter
+# the other 3 static pairs (round4_statics.txt)
+export libcmt__a_map.obj _strncnt __w1keep__strncnt
+sdedefine libcmt__a_cmp.obj _strncnt __w1keep__strncnt
+export libcmt__w_map.obj _wcsncnt __w1keep__wcsncnt
+sdedefine libcmt__w_cmp.obj _wcsncnt __w1keep__wcsncnt
+export libcmt__initnum.obj _fix_grouping __w1keep__fix_grouping
+sdedefine libcmt__initmon.obj _fix_grouping __w1keep__fix_grouping
+# 0x005922c0: keeper ??0CXMLSOMCursor from 0x00592130 (only 0x00591dd0 loads earlier)
+dedefine 0x00591dd0_ArrayClass2_CXMLSOMNodePtr_Assure.obj ??0CXMLSOMNodePtr@@QAE@XZ ??0CXMLSOMCursor@@QAE@XZ
+# 0x0058e360 maxState fix -- its side copies
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??1CXMLSOMElementType@@QAE@XZ ??1CXMLSOMElementType@@QAE@XZ
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??1CXMLSOMSimpleType@@QAE@XZ ??1CXMLSOMSimpleType@@QAE@XZ
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMAttributeType@@@@QAE@XZ
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ ??1?$ArrayClass2@VCXMLSOMElement@@@@QAE@XZ
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??1?$ArrayClass2@VCXStr@@@@QAE@XZ ??1?$ArrayClass2@VCXStr@@@@QAE@XZ
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??1CXStr@@QAE@XZ ??1CXStr@@QAE@XZ
+dedefine 0x0058e360_CXMLSOMSchema_CXMLSOMSchema.obj ??_ECXStr@@QAEPAXI@Z ??_ECXStr@@QAEPAXI@Z
+# library keeper rows, the member lines written as ops
+dedefine 0x00403118_CActionsWnd_RedirectDeactivateTo.obj ?SocialsPageDeactivate@CActionsWnd@@QAEHXZ _ReturnZero
+rename 0x00403118_CActionsWnd_RedirectDeactivateTo.obj ?MainPageDeactivate@CActionsWnd@@QAEHXZ _ReturnZero
+dedefine 0x004030d0_CActionsWnd_RedirectActivateTo.obj ?SocialsPageActivate@CActionsWnd@@QAEHXZ _ReturnZero
+rename 0x004030d0_CActionsWnd_RedirectActivateTo.obj ?MainPageActivate@CActionsWnd@@QAEHXZ _ReturnZero
+rename 0x0042b3e3_COptionsWnd_RedirectOnProcessFrameTo.obj ?KeyboardPageOnProcessFrame@COptionsWnd@@QAEHXZ _ReturnZero
+dedefine libcmt__matherr.obj __matherr _ReturnZero
+dedefine libcmt__setlocal.obj ___init_dummy _ReturnZero
+rename libcmt__setlocal.obj ___init_collate _ReturnZero
+dedefine libcmt__initcoll.obj ___init_collate _ReturnZero
+rename libcmt__fpexcept.obj __matherr _ReturnZero
+rename libcmt__87except.obj __matherr _ReturnZero
+dedefine 0x0046bf09_EQ_Main_EQ_Main.obj ??1InitializeOverlayProperties_t@@QAE@XZ ?EmptyFunction@@YAXXZ
+dedefine 0x0046bf09_EQ_Main_EQ_Main.obj ??1WindowPlacement@@QAE@XZ ?EmptyFunction@@YAXXZ
+rename 0x00470b56_EQ_Main_~EQ_Main.obj ??1InitializeOverlayProperties_t@@QAE@XZ ?EmptyFunction@@YAXXZ
+rename 0x00470b56_EQ_Main_~EQ_Main.obj ??1WindowPlacement@@QAE@XZ ?EmptyFunction@@YAXXZ
+dedefine libcmt__fpinit.obj __fpclear ?EmptyFunction@@YAXXZ
+dedefine 0x00000002_w3steer_ibrp.obj _w3_steer_ibrp ?EmptyFunction@@YAXXZ
+# ~CRaid is the same empty body; a copy of it in any object moves the 0x00570af0 fold group's keeper
+# (measured: also when dedefined), so CRaid.h declares it with no body and its one call goes to the shared ret by name
+rename 0x005240d2_RaidInfo_AtexitDestructor.obj ??1CRaid@@QAE@XZ ?EmptyFunction@@YAXXZ
+# (EQ_Overlay family): ~EQ_Button is the same empty body, declared with no body as ~CRaid; DelButtons' call goes to the shared ret by name
+rename 0x0046a4a6_EQ_Overlay_DelButtons.obj ??1EQ_Button@@QAE@XZ ?EmptyFunction@@YAXXZ
+# ~SkillManager is the same empty body, declared with no body as ~EQ_Button; ~CEverQuest's call goes to the shared ret by name
+rename 0x00528318_CEverQuest_~CEverQuest.obj ??1SkillManager@@QAE@XZ ?EmptyFunction@@YAXXZ
+# group (d)
+dedefine 0x005899c0_ArrayClass2_ArrayClass2_STableCell_Assure.obj ??0HT_5ab670@@QAE@XZ ??0?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAE@XZ
+dedefine 0x005adac0_CHashCXStrInt32_CHashCXStrInt32.obj ??0?$ArrayClass2@VCKeyCXStrValueInt32@@@@QAE@XZ ??0?$ArrayClass2@VCKeyCXStrElementType@?$HashCXStrElement@VCXMLDataPtr@@$0EAAA@@@@@QAE@XZ
+# group (g)
+alias 0x005aac00_CXMLDataManager_IndexAll.obj ?list_destroy@@YAXH@Z ?IndexAll@CXMLDataManager@@UAEXXZ
+dedefine 0x00596c00_CXMLDataManager_DataValidate.obj ?IndexAll@CXMLDataManager@@UAEXXZ ?IndexAll@CXMLDataManager@@UAEXXZ
+# ---- further rows
+# (a) 0x0057d240 ctor group: keeper ??0ListItem from 0x0057d0f0 (right after its main)
+dedefine 0x0057d890_resizeArrayIfNeeded.obj ??0SListWndCell@@QAE@XZ ??0ListItem@@QAE@XZ
+# (b) 0x0057e0d0 dtor group: keeper ??1CStaticAnimationTemplate@@UAE@XZ from 0x0057e0e0 (already before its main)
+dedefine 0x0057e0e0_CStaticAnimationTemplate_CStaticAnimationTemplate.obj ??1CStaticScreenPieceTemplate@@UAE@XZ ??1CStaticAnimationTemplate@@UAE@XZ
+rename 0x0057df20_CStaticScreenPieceTemplate_CStaticScreenPieceTemplate.obj ??1CStaticScreenPieceTemplate@@UAE@XZ ??1CStaticAnimationTemplate@@UAE@XZ
+# (b2) 0x0057e0b0 ??_G group: keeper ??_GCStaticScreenPieceTemplate@@UAEPAXI@Z from 0x0057df20 (alias form)
+alias 0x0057df20_CStaticScreenPieceTemplate_CStaticScreenPieceTemplate.obj ??_GCStaticScreenPieceTemplate@@UAEPAXI@Z ??_GCStaticAnimationTemplate@@UAEPAXI@Z
+alias 0x0057df20_CStaticScreenPieceTemplate_CStaticScreenPieceTemplate.obj ??_GCStaticScreenPieceTemplate@@UAEPAXI@Z ??_GCStaticTextTemplate@@UAEPAXI@Z
+alias 0x0057df20_CStaticScreenPieceTemplate_CStaticScreenPieceTemplate.obj ??_GCStaticScreenPieceTemplate@@UAEPAXI@Z ??_GCStaticFrameTemplate@@UAEPAXI@Z
+dedefine 0x0057e0e0_CStaticAnimationTemplate_CStaticAnimationTemplate.obj ??_GCStaticAnimationTemplate@@UAEPAXI@Z ??_GCStaticAnimationTemplate@@UAEPAXI@Z
+dedefine 0x0057e280_CStaticTextTemplate_CStaticTextTemplate.obj ??_GCStaticTextTemplate@@UAEPAXI@Z ??_GCStaticTextTemplate@@UAEPAXI@Z
+dedefine 0x0057e4d0_CStaticFrameTemplate_CStaticFrameTemplate.obj ??_GCStaticFrameTemplate@@UAEPAXI@Z ??_GCStaticFrameTemplate@@UAEPAXI@Z
+# (x) 0x00589370 Blk2 group: keeper the twin ?key@dtor_Blk2_key from 0x00589360
+dedefine 0x005826a0_CStmlWnd_ParseSTML.obj ??1Blk2@@QAE@XZ ?key@dtor_Blk2_key@@QAEXXZ
+dedefine 0x005826a0_CStmlWnd_ParseSTML.obj ??1BlkF@@QAE@XZ ?key@dtor_Blk2_key@@QAEXXZ
+# libcpmt xlock.obj's first .text 1 -> 16, so std::_Lockit::_Lockit lands at eqgame 0x005d7f90
+align libcpmt__xlock.obj ??0_Lockit@std@@QAE@XZ 16
+
+# ---- rows for (the 24 EH funclets that call another copy than eqgame's)
+# funclet-only references to the global ::operator delete; eqgame's funclets call ??3CXMLSOMNode 0x00591c40 (16 sites, 13 objects)
+rename 0x0058bed0_CXMLSOMDocumentBase_CursorFind.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x00590030_CXMLSOMDocumentBase_ValidateSchemaDefinition.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005b2ca0_CParamTextureInfo_ReadFromXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005b2fe0_CParamTextureInfo_WriteToXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005b4940_CParamUi2DAnimation_WriteToXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005b7280_CParamWindowDrawTemplate_ReadFromXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005b8160_CParamSliderDrawTemplate_ReadFromXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005b8ae0_CParamScreenPiece_ReadFromXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005b91e0_CParamScreenPiece_WriteToXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005ba610_CParamStaticHeader_ReadFromXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005bbae0_CParamListbox_WriteToXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005bdc30_CParamSpellGem_ReadFromXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+rename 0x005bdeb0_CParamSpellGem_WriteToXMLSOM.obj ??3@YAXPAX@Z ??3CXMLSOMNode@@SAXPAX@Z
+# ~CSidlManager's funclet for its base: eqgame ~CXMLParamManager 0x00596c10 (ours ~CXMLDataManager 0x00596d80)
+dedefine 0x00596f60_CSidlManager_~CSidlManager.obj ??1CXMLDataManager@@UAE@XZ ??1CXMLParamManager@@UAE@XZ
+# ~CSpellGemWnd's funclet: eqgame 0x00570af0 (the ?Empty@CXStr copy; ours ??1CXStr 0x00402247)
+dedefine 0x005a5cc0_CSpellGemWnd_~CSpellGemWnd.obj ??1CXStr@@QAE@XZ ?Empty@CXStr@@QAEXXZ
+# source form in 0x005985f0 (member +0x20 = CParamButtonDrawTemplate); its new pick-any copy yields to 0x00597ad0's (0x00597c70)
+dedefine 0x005985f0_CParamSliderDrawTemplate_~CParamSliderDrawTemplate.obj ??1CParamButtonDrawTemplate@@UAE@XZ ??1CParamButtonDrawTemplate@@UAE@XZ
+# (E2) the ??0CXMLSOMCursor / ??0CKeyCXStrValueInt32 fold group at eqgame 0x005922c0: a fold-survivor coin that (E) flipped to 0x005adfd0; keeper 0x00592130's copy
+dedefine 0x005adfd0_ArrayClass2_CKeyCXStrValueInt32_Assure.obj ??0CKeyCXStrValueInt32@@QAE@XZ ??0CXMLSOMCursor@@QAE@XZ
+dedefine 0x005b3640_CParamFrame_ReadFromXMLSOM.obj ??0CXMLSOMCursor@@QAE@XZ ??0CXMLSOMCursor@@QAE@XZ
+dedefine 0x005b3d10_CParamFrame_WriteToXMLSOM.obj ??0CXMLSOMCursor@@QAE@XZ ??0CXMLSOMCursor@@QAE@XZ
+dedefine 0x005bb7c0_CParamListbox_ReadFromXMLSOM.obj ??0CXMLSOMCursor@@QAE@XZ ??0CXMLSOMCursor@@QAE@XZ
+# source form in 0x005569ad / 0x00556e0c / 0x00556e94 (the Collection locals are a member-less derived type): its dtor copy, referenced only by the funclets, yields to 0x00556a8f
+dedefine 0x005569ad_processCollectionDifferences.obj ??1tu_context_005569ad_1@@QAE@XZ ?cleanupRefCountedObject@Collection@@QAEXXZ
+dedefine 0x00556e0c_performBitwiseXorOperation.obj ??1tu_context_00556e0c_1@@QAE@XZ ?cleanupRefCountedObject@Collection@@QAEXXZ
+dedefine 0x00556e94_processCollectionAndCopyReference.obj ??1tu_context_00556e94_1@@QAE@XZ ?cleanupRefCountedObject@Collection@@QAEXXZ
+# source form in 0x005658f0, signature unchanged: the SP locals and argument temporaries are tu_context_005658f0_1 (steering); this object's ??1SP copy (the parameter's funclet only) goes to the 0x004d577b copy, the steering type's to ??1SP (0x00567c90)
+dedefine 0x005658f0_CreatePackFileSystem.obj ??1SP@@QAE@XZ ??1SharedString@@QAE@XZ
+dedefine 0x005658f0_CreatePackFileSystem.obj ??1tu_context_005658f0_1@@QAE@XZ ??1SP@@QAE@XZ
+# pin the `ret 0Ch` fold group at eqgame 0x0054f16d on 0x0054f119's copy (without it the survivor is 0x0054f753's)
+alias 0x0054f119_SampleSound_GuaranteeStopped.obj ?Move@SampleSound@@UAEXMMM@Z ?OnCrcReject@UdpConnectionHandler@UdpLibrary@@UAEXPAVUdpConnection@2@PBEH@Z
+alias 0x0054f119_SampleSound_GuaranteeStopped.obj ?Move@SampleSound@@UAEXMMM@Z ?Move@MidiHandler@@UAEXMMM@Z
+dedefine 0x005511c6_UdpConnectionHandler_OnUserSuppliedEncrypt.obj ?OnCrcReject@UdpConnectionHandler@UdpLibrary@@UAEXPAVUdpConnection@2@PBEH@Z ?OnCrcReject@UdpConnectionHandler@UdpLibrary@@UAEXPAVUdpConnection@2@PBEH@Z
+dedefine 0x0054f753_MidiHandler_GetType.obj ?Move@MidiHandler@@UAEXMMM@Z ?Move@MidiHandler@@UAEXMMM@Z
+# 0x005a1ed0 CEditWnd's ctor on the real CXWnd / CEditBaseWnd / CEditWnd (cosmetic): its tables pull these inline copies in; the keepers stay
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ??1?$ArrayClass2@H@@QAE@XZ ??1?$ArrayClass2@H@@QAE@XZ
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?AboutToDeleteWnd@CXWnd@@UAEHPAV1@@Z ?AboutToDeleteWnd@CXWnd@@UAEHPAV1@@Z
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?DrawChildItem@CXWnd@@UBEHPBV1@PAX@Z ?DrawChildItem@CXWnd@@UBEHPBV1@PAX@Z
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?OnActivate@CXWnd@@UAEHPAV1@@Z ?OnActivate@CXWnd@@UAEHPAV1@@Z
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?OnReloadSidl@CXWnd@@UAEXXZ ?OnReloadSidl@CXWnd@@UAEXXZ
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?OnResize@CXWnd@@UAEHHH@Z ?OnResize@CXWnd@@UAEHHH@Z
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?OnSetFocus@CXWnd@@UAEHPAV1@@Z ?OnSetFocus@CXWnd@@UAEHPAV1@@Z
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?OnShow@CXWnd@@UAEHXZ ?OnShow@CXWnd@@UAEHXZ
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?OnTile@CXWnd@@UAEHXZ ?OnTile@CXWnd@@UAEHXZ
+dedefine 0x005a1ed0_CEditWnd_CEditWnd.obj ?PostDraw@CXWnd@@UAEHXZ ?PostDraw@CXWnd@@UAEHXZ
+# (CXWnd_support check 3): CScrollbarTemplate::operator= 0x004a5eba (the stand-in DispProp::CopyFrom, was g_0x004a5eba); CreateDrawTemplateFromParamWindowDrawTemplate (0x0059a5a0) keeps its inline wrapper's call
+rename 0x0059a5a0_CSidlManager_CreateDrawTemplateFromParamWindowDrawTemplate.obj ?CopyFrom@DispProp@@QAEPAU1@PAU1@@Z ??4CScrollbarTemplate@@QAEAAV0@ABV0@@Z
+# ChannelServerApi::GetChannelCount 0x0049cdab is the same 4-byte body as EQ_Overlay::IsActive; a second
+# copy of it moved the build to 0 of 4, so ChannelServerApi.h declares it with no body and its two calls go to IsActive's copy by name
+rename 0x0041179c_CChatManager_InitContextMenu.obj ?GetChannelCount@ChannelServerApi@@QAEHXZ ?IsActive@EQ_Overlay@@QAEHXZ
+rename 0x00412f9b_CChatManager_UpdateContextMenus.obj ?GetChannelCount@ChannelServerApi@@QAEHXZ ?IsActive@EQ_Overlay@@QAEHXZ
+# 0x004042d6 is STextureAnimationFrame's default ctor; these files construct their arrays as the stand-in TextureCell (new TextureCell[n]), so their reference is renamed to the real name
+rename 0x00404155_ArrayClass_STextureAnimationFrame_AssureExact.obj ??0TextureCell@@QAE@XZ ??0STextureAnimationFrame@@QAE@XZ
+rename 0x00599910_CSidlManager_CreateTextureAnimationFromSidlAnimation.obj ??0TextureCell@@QAE@XZ ??0STextureAnimationFrame@@QAE@XZ
+rename 0x005965d0_ArrayClass_STextureAnimationFrame_Assure.obj ??0TextureCell@@QAE@XZ ??0STextureAnimationFrame@@QAE@XZ
+# 0x004042d6 STextureAnimationFrame() builds Piece through CUITexturePiece's default ctor 0x004042ed, whose definer stays on its stand-in (measured: on the real class it is 0xF bytes longer)
+rename 0x004042d6_STextureAnimationFrame_STextureAnimationFrame.obj ??0CUITexturePiece@@QAE@XZ ?initializeArrayElementHeader@stub_004042ed@@QAEPAXXZ
+# CInvSlot::HandleLButtonDown(CXPoint) (Mac, MMOBUGS EQClasses.h:2448) is 0x004d0c0e's empty ret-8 body; a copy of it in
+# 0x004d0c0e's file moved the 0x00570af0 fold group's keeper (measured), so CInvSlot.h declares it with no body and
+# CInvSlotWnd::HandleLButtonDown 0x005a7bc0's call goes to the 0x004d0c0e copy by name, as ~CRaid 0x0043777e's does
+rename 0x005a7bc0_CInvSlotWnd_HandleLButtonDown.obj ?HandleLButtonDown@CInvSlot@@QAEXUCXPoint@@@Z ?CheckSkillImprove@EQ_PC@@QAEXFM@Z

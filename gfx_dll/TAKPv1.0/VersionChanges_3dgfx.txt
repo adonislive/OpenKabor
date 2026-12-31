@@ -1,0 +1,120 @@
+TAKPv1.0 -- what changed in eqgfx_dx8.dll from TAKPv0.1 (= Secrets v1.1 = EQMule 2.1)
+=====================================================================================
+
+This file is about eqgfx_dx8.dll, the 3D graphics DLL. For eqgame.exe see
+TAKPv1.0/VersionChanges.txt.
+
+TAKPv1.0 is two clients here. They share one eqgame.exe, but each ships a different eqgfx_dx8.dll:
+  EQMule 2.2    1,134,592 bytes, md5 f7292bb51b540c0b77ac49c2694f2526    layer 1
+  TAKPv1.0      1,134,592 bytes, md5 886b9dc550d779844033b290fb930202    layer 2, on top of layer 1
+EQMule 2.1 has the same eqgame.exe too, but its eqgfx_dx8.dll is TAKPv0.1's, so it is in the TAKPv0.1 folder.
+
+Before: TAKPv0.1 (= Secrets v1.1 = EQMule 2.1)    1,134,592 bytes, md5 1a7aaf2c5451119a482b15af0883a737
+After:  TAKPv1.0                                  1,134,592 bytes, md5 886b9dc550d779844033b290fb930202
+Patches: 8, 20 bytes changed (layer 1: 3 patches, 14 bytes; layer 2: 5 patches, 6 bytes).
+Records, in TAKPv1.0/:
+  layer 1: TAKPvEQMuleEdition2.2/TAKPvEQMuleEdition2.2_layer.json
+  layer 2: TAKPv1.0/TAKPv1.0_layer.json
+build.py does not build eqgfx_dx8.dll. Checked: the two records applied in order to TAKPv0.1's DLL give
+the EQMule 2.2 and TAKPv1.0 files byte for byte.
+
+In plain words
+--------------
+
+The patches do two jobs: layer 1 works around a graphics glitch on Nvidia cards, and layer 2 changes how the game
+recovers when it loses the graphics device, for example when you alt-tab out of full screen.
+
+Layer 1, EQMule 2.2 (3 patches):
+  - Turns off hardware TnL (the card doing the 3D geometry math). Every card is treated as not supporting it, so the
+    CPU does that work instead. UseTnL in eqclient.ini no longer has any effect. (E22-3)
+  - Still sets the camera and world position with TnL off. The original code skipped that step. (E22-2)
+  - Still draws the flora (grass and plants) with TnL off. The original code skipped that too. (E22-1)
+The first one is the workaround itself. The other two bring back things the game would otherwise stop doing with
+TnL off.
+
+Layer 2, TAKPv1.0 (5 patches, 3 changes):
+  - Waits until the device is ready before resetting it. The original tried to reset while the device was still
+    lost, which Direct3D normally refuses. (L10-1 and L10-2, the same change in two functions)
+  - Tries each reset only once. The original retried with fallback settings; now it logs the failure and gives up on
+    that attempt. (L10-3)
+  - Always resets when asked to set a video mode. The original did nothing if the requested mode was already the
+    current one. (L10-4 and L10-5, which work together)
+
+EQMule's note does not say what the glitch looked like. Layer 2 has no note at all, so its alt-tab purpose is
+inferred from the code.
+
+In technical terms
+------------------
+
+In short, layer 1 (EQMule 2.2's fix for "a gfx glitch when using nvidia cards"):
+  1. Hardware TnL is always off -- t3dEnumDevices marks every card as having none, so the DLL uses software vertex
+     processing and "UseTnL" in eqclient.ini no longer matters.
+  2. With TnL off, the view and world matrices are still set.
+  3. With TnL off, the flora is still drawn.
+In short, layer 2 (TAKP's changes to the Direct3D device reset):
+  4. After a frame is presented, the device is reset when it is ready for it (D3DERR_DEVICENOTRESET), no longer
+     while it is still lost (D3DERR_DEVICELOST).
+  5. A reset is tried once; the fallback retries are no longer reached.
+  6. t3dSetMode always resets the device, even when the mode asked for is the current one.
+The file size and the PE header do not change.
+
+Where this comes from: layer 1's three offsets and bytes are in EQMule 2.2's "Standalone PC-Client for the eqmac
+server Technical Info.txt" (reported by Abacab, solution by sodquester2). No note in the client folders describes
+layer 2. What each change does is read from the code; it was not tested in game.
+
+Every change, in the order it is applied
+----------------------------------------
+
+Layer 1: EQMule 2.2
+
+E22-1  flora draw (0x10041250, "renderLightSources" in TAKP-Client-Underthehood's list) +0x10
+    file offset 0x041260, address 0x10041260, 6 bytes, 6 of them change
+    what: je 0x10041420 -> 6 NOPs: no early return when TnL is off
+    from: 0f84ba010000
+    to:   909090909090
+
+E22-2  camera matrices (0x10064880, "setupCameraTransformations" in TAKP-Client-Underthehood's list) +0x87
+    file offset 0x064907, address 0x10064907, 6 bytes, 6 of them change
+    what: je 0x10064b1b -> 6 NOPs: the view and world matrices are set even when TnL is off
+    from: 0f840e020000
+    to:   909090909090
+
+E22-3  t3dEnumDevices (0x1006f580) +0x3a7
+    file offset 0x06f927, address 0x1006f927, 2 bytes, 2 of them change
+    what: jne 0x1006f944 -> 2 NOPs after the D3DDEVCAPS_HWTRANSFORMANDLIGHT test: every card counts as having no TnL
+    from: 751b
+    to:   9090
+
+Layer 2: TAKPv1.0
+
+L10-1  t3dUpdateDisplay (0x1006bca0) +0x68
+    file offset 0x06bd08, address 0x1006bd08, 1 bytes, 1 of them change
+    what: after Present, cmp eax, D3DERR_DEVICELOST (0x88760868) -> D3DERR_DEVICENOTRESET (0x88760869)
+    from: 68
+    to:   69
+
+L10-2  t3dClearDisplayBuffers (0x1006c540) +0xf0
+    file offset 0x06c630, address 0x1006c630, 1 bytes, 1 of them change
+    what: the same change as L10-1
+    from: 68
+    to:   69
+
+L10-3  t3dSwitchD3DVideoMode (0x1006ebe0) +0x220
+    file offset 0x06ee00, address 0x1006ee00, 1 bytes, 1 of them change
+    what: jne 0x1006ee35 -> je: when the first Reset fails, log "Reset failed" and return -1 instead of retrying
+    from: 75
+    to:   74
+
+L10-4  t3dSetMode (0x1006f4e0) +0x12
+    file offset 0x06f4f2, address 0x1006f4f2, 2 bytes, 2 of them change
+    what: cmp eax, ecx -> 2 NOPs: the width comparison is removed (goes with L10-5)
+    from: 3bc1
+    to:   9090
+
+L10-5  t3dSetMode (0x1006f4e0) +0x18
+    file offset 0x06f4f8, address 0x1006f4f8, 1 bytes, 1 of them change
+    what: jne 0x1006f512 -> jmp: the "mode unchanged, do nothing" exit is skipped
+    from: 75
+    to:   eb
+
+Note: no other byte differs between the files

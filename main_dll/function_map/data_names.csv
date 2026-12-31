@@ -1,0 +1,404 @@
+address,symbol,name,size,note
+0x1004f2c8,__imp__SmackBlitSetPalette@12,SmackBlitSetPalette,4,smackw32's import slot: the DLL's import table names it _SmackBlitSetPalette@12; IntroVideo calls through it
+0x1004f2cc,__imp__SmackDoFrame@4,SmackDoFrame,4,smackw32's import slot: the DLL's import table names it _SmackDoFrame@4; IntroVideo calls through it
+0x1004f2d0,__imp__SmackToBufferRect@8,SmackToBufferRect,4,smackw32's import slot: the DLL's import table names it _SmackToBufferRect@8; IntroVideo calls through it
+0x1004f2d4,__imp__SmackBlit@44,SmackBlit,4,smackw32's import slot: the DLL's import table names it _SmackBlit@44; IntroVideo calls through it
+0x1004f2d8,__imp__SmackNextFrame@4,SmackNextFrame,4,smackw32's import slot: the DLL's import table names it _SmackNextFrame@4; IntroVideo calls through it
+0x1004f2dc,__imp__SmackUseMMX@4,SmackUseMMX,4,smackw32's import slot: the DLL's import table names it _SmackUseMMX@4; IntroVideo calls through it
+0x1004f2e0,__imp__SmackSoundUseDirectSound@4,SmackSoundUseDirectSound,4,smackw32's import slot: the DLL's import table names it _SmackSoundUseDirectSound@4; IntroVideo calls through it
+0x1004f2e4,__imp__SmackOpen@12,SmackOpen,4,smackw32's import slot: the DLL's import table names it _SmackOpen@12; IntroVideo calls through it
+0x1004f2e8,__imp__SmackClose@4,SmackClose,4,smackw32's import slot: the DLL's import table names it _SmackClose@4; IntroVideo calls through it
+0x1004f2ec,__imp__SmackToBuffer@28,SmackToBuffer,4,smackw32's import slot: the DLL's import table names it _SmackToBuffer@28; IntroVideo calls through it
+0x1004f2f0,__imp__SmackBlitOpen@4,SmackBlitOpen,4,smackw32's import slot: the DLL's import table names it _SmackBlitOpen@4; IntroVideo calls through it
+0x1004f2f4,__imp__SmackWait@4,SmackWait,4,smackw32's import slot: the DLL's import table names it _SmackWait@4; IntroVideo calls through it
+0x1004f2f8,__imp__SmackBlitClose@4,SmackBlitClose,4,smackw32's import slot: the DLL's import table names it _SmackBlitClose@4; IntroVideo calls through it
+0x1004f300,_CLSID_DirectDraw,CLSID_DirectDraw,16,"UI_guids.cpp: the first of its 262 GUIDs, 4192 bytes together (D7B70EE0-4340-11CF-B063-0020AFC2CD35, read from the DLL)"
+0x1004f340,_IID_IDirectDraw2,IID_IDirectDraw2,16,16 bytes read from the DLL equal the DEFINE_GUID in src\include\ddraw.h; used by 0x10005080
+0x1004f360,_IID_IDirectDraw7,IID_IDirectDraw7,16,16 bytes read from the DLL equal the DEFINE_GUID in src\include\ddraw.h; used by 0x10005080
+0x1004f390,_IID_IDirectDrawSurface3,IID_IDirectDrawSurface3,16,16 bytes read from the DLL equal the DEFINE_GUID in src\include\ddraw.h; used by 0x10005080
+0x1004f3a0,_IID_IDirectDrawSurface4,IID_IDirectDrawSurface4,16,16 bytes read from the DLL equal the DEFINE_GUID in src\include\ddraw.h; used by 0x10005080
+0x1004f4b0,_IID_IDirectInput8W,IID_IDirectInput8W,16,16 bytes read from the DLL equal DEFINE_GUID(IID_IDirectInput8W) in the DX 8.1 SDK dinput.h:73; used by 0x10033ec0
+0x1004f610,_GUID_SysKeyboard,GUID_SysKeyboard,16,16 bytes read from the DLL equal DEFINE_GUID(GUID_SysKeyboard) in the DX 8.1 SDK dinput.h:112; used by 0x10033ec0
+0x1004fa70,_CLSID_DirectMusic,CLSID_DirectMusic,16,16 bytes read from the DLL equal DEFINE_GUID(CLSID_DirectMusic) in the DX 8.1 SDK's dmusicc.h:665 (dx81sdk_include); used by 0x10005080
+0x1004faa0,_IID_IDirectMusic,IID_IDirectMusic,16,16 bytes read from the DLL equal DEFINE_GUID(IID_IDirectMusic) in the DX 8.1 SDK's dmusicc.h:669 (dx81sdk_include); used by 0x10005080
+0x10050370,_deflate_copyright,deflate_copyright,53,zlib 1.1.2 deflate.c; the DLL holds ' deflate 1.1.2 Copyright 1995-1998 Jean-loup Gailly ' here; its object section is 176 bytes with configuration_table at +56
+0x1005046c,_?mark@?3??inflateSync@@9@9,mark (inflateSync),4,"zlib 1.1.2 inflate.c, static const Byte mark[4] = {0,0,0xff,0xff} (the DLL's bytes)"
+0x10050470,_inflate_copyright,inflate_copyright,47,zlib 1.1.2 inftrees.c; the DLL holds ' inflate 1.1.2 Copyright 1995-1998 Mark Adler ' here
+0x10050ccc,__dist_code,_dist_code,512,"zlib 1.1.2's _dist_code (trees.c), used by the zlib functions"
+0x10050ecc,__length_code,_length_code,256,"zlib 1.1.2's _length_code (trees.c), used by the zlib functions"
+0x100510b8,_crc_table,crc_table,1024,"zlib 1.1.2's crc32.c: local const uLongf crc_table[256] (static, so the symbol is the object's own); nothing calls its functions, but the table stays in .rdata"
+0x10051524,_s_sync_cookie,s_sync_cookie,18,"the Mac client's name, the same contents there"
+0x10051538,_odd_parity,odd_parity,256,libdes 3.23's odd_parity (podd.h): static const unsigned char[256]
+0x10051638,_des_skb,des_skb,2048,libdes 3.23's des_skb (sk.h): static const DES_LONG[8][64]
+0x10051e38,_des_SPtrans,des_SPtrans,2048,libdes 3.23's des_SPtrans (spr.h): static const DES_LONG[8][64]
+0x10052824,_c_dfDIKeyboard,c_dfDIKeyboard,24,"dinput8.lib's keyboard data format (a DIDATAFORMAT, 24 bytes, pointing at its object table); 0x10033ec0 uses it"
+0x10052874,??_7type_info@@6B@,type_info::`vftable',4,"libcmt's typinfo.obj: type_info's class table, one entry 0x10040012 (the deleting destructor; it calls ??1type_info@@UAE@XZ 0x1003ffe9); the word before it is 0x100532f0; every type descriptor starts with this address (13 in the DLL)"
+0x100550e8,?standardButtons@@3PAUUIButtonImages@@A,standardButtons,60,"our name: the pictures of the ready-made buttons, by button_create_standard's last argument"
+0x10055df4,?g_0x10055df4@@3HA,g_0x10055df4,4,UI_data3.cpp: the first variable of the file
+0x10055df8,?keyRepeatDelay@@3IA,keyRepeatDelay,4,"our name: milliseconds until a held key repeats"
+0x10055dfc,?keyRepeatInterval@@3IA,keyRepeatInterval,4,"our name: milliseconds between two repeats"
+0x10055e00,?scrollRepeatDelay@@3IA,scrollRepeatDelay,4,"our name: milliseconds until a held scroll button repeats"
+0x10055e04,?scrollSecondDelay@@3IA,scrollSecondDelay,4,"our name: milliseconds, for scrollSecondTime, which nothing reads"
+0x10055e0c,?scrollRepeatInterval@@3IA,scrollRepeatInterval,4,"our name: milliseconds between two steps of a held scroll button"
+0x10055f08,?cachedImages@@3PAUUICachedImage@@A,cachedImages,208,our name: the pictures that stay loaded
+0x100562b0,_?my_version@?1??deflateInit2_@@9@9,my_version (deflateInit2_),4,"zlib 1.1.2 deflate.c, static const char* my_version = ZLIB_VERSION, points to '1.1.2' at 0x100562a8"
+0x100575d0,_inflate_mask,inflate_mask,68,"zlib 1.1.2's inflate_mask (infutil.c), used by the zlib functions"
+0x10057618,_static_l_desc,static_l_desc,20,"zlib 1.1.2 trees.c, {static_ltree 0x100507d4, extra_lbits 0x10050688, 257, 286, 15} (the DLL's values); its object section is 68 bytes"
+0x1005765c,_z_errmsg,z_errmsg,40,"zlib 1.1.2 zutil.c, ten pointers to zlib's messages (need dictionary .. incompatible version, two empty)"
+0x100576f4,?_crcTable@CRC32Generator@@2PAIA,_crcTable,1024,"the Mac client's name: the CRC-32 table for polynomial 0x04c11db7, highest bit first"
+0x10057af4,?_initCS@@3DA,_initCS,1,"the Mac client's name: 1 until PackFS::PackFS has run"
+0x10057bfc,?dayNames@@3PAY09DA,dayNames,70,our name: the days of the week
+0x10057c44,?monthNames@@3PAY09DA,monthNames,120,our name: the months
+0x10057fc4,?g_0x10057fc4@@3HA,g_0x10057fc4,4,Chat_data2.cpp: the first variable of the file
+0x10057fc8,?shownReplyName@@3FA,shownReplyName,2,"our name: the place in replyNames of the name that Tab shows next, -1 none"
+0x10057fca,?scrollToCurrentRoom@@3_NA,scrollToCurrentRoom,1,"our name: the list of rooms has to show the room we are in"
+0x100585d8,?creditsLinesLeft@@3FA,creditsLinesLeft,2,"our name: credits: empty lines still to scroll after the last one, -1 before that"
+0x10058650,?loginScreen@@3HA,loginScreen,4,"our name: the login screen that is open: SCREEN_LOGIN, SCREEN_PIN_CHANGE or SCREEN_NEXT_CODE, else -1"
+0x10058778,?g_0x10058778@@3HA,g_0x10058778,4,DllMain_data2.cpp: the first variable of the file
+0x1005877c,?screenAfterLogin@@3FA,screenAfterLogin,2,"our name: the screen to go to after signing in, SCREEN_..."
+0x1005877e,?returnScreen@@3FA,returnScreen,2,"our name: the screen that help, news, vote and the expansions go back to, SCREEN_..."
+0x10058784,?useOwnWindow@@3_NA,useOwnWindow,1,our name: make a window for the DLL at the start and destroy it at the end; nothing changes it
+0x10058930,?introDoubleSize@@3_NA,introDoubleSize,1,"our name: probably: twice as large; it chooses 2, not 1, for SmackBlitOpen"
+0x100589c8,?voteAnswer@@3HA,voteAnswer,4,"our name: the answer to the vote in voteText, counted from 0; -1 none"
+0x100589cc,?serverSort@@3FA,serverSort,2,"our name: how the servers are sorted: 0 by name, 1 by number of players; kept in ss.opt"
+0x100589d0,?kunarkStoreText@@3PAGA,kunarkStoreText,600,our name: an offer to buy The Ruins of Kunark in an online store; nothing shows it
+0x10059084,?g_0x10059084@@3HA,g_0x10059084,4,Utf8_data2.cpp: the first variable of the file
+0x10059088,?UTF8_charSizeArray@@3PADA,UTF8_charSizeArray,16,"the Mac client's name"
+0x100595fc,?cpuMakerText@@3PAGA,cpuMakerText,4,"our name: L'INTEL'; for an AMD processor the next one is copied over it. Nothing reads it"
+0x10059600,?cpuMakerTextAMD@@3PAGA,cpuMakerTextAMD,4,"our name: L' AMD '"
+0x10059778,?processor_cycles@@3PAIA,processor_cycles,48,"Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), c-plusplus.net thread 39024: how many cycles one bsf takes, by the processor's family"
+0x100597a8,?g_0x100597a8@@3PADA,g_0x100597a8,4,LocalizedText_data.cpp: the first variable of the file
+0x10059a08,?mKeymapArray@@3PADA,mKeymapArray,256,"MMOBUGS's name for the same table in eqgame.exe (CDIMap): the character of each key"
+0x10059b08,?mKeymapShiftArray@@3PADA,mKeymapShiftArray,256,"MMOBUGS's name for the same table in eqgame.exe (CDIMap): the character of each key with Shift"
+0x10059c1c,?g_0x10059c1c@@3HA,g_0x10059c1c,4,DelayedMessage_data2.cpp: the first variable of the file
+0x10059c60,?g_next_local_port@@3HA,g_next_local_port,4,"the Mac client's name, the same value there"
+0x10059e84,?rdp_crc_table@@3PAIA,rdp_crc_table,1024,"the Mac client's name, the same contents there"
+0x1005a284,?SP1@@3PAIA,SP1,256,"the Mac client's name, the same contents there"
+0x1005a384,?SP2@@3PAIA,SP2,256,"the Mac client's name, the same contents there"
+0x1005a484,?SP3@@3PAIA,SP3,256,"the Mac client's name, the same contents there"
+0x1005a584,?SP4@@3PAIA,SP4,256,"the Mac client's name, the same contents there"
+0x1005a684,?SP5@@3PAIA,SP5,256,"the Mac client's name, the same contents there"
+0x1005a784,?SP6@@3PAIA,SP6,256,"the Mac client's name, the same contents there"
+0x1005a884,?SP7@@3PAIA,SP7,256,"the Mac client's name, the same contents there"
+0x1005a984,?SP8@@3PAIA,SP8,256,"the Mac client's name, the same contents there"
+0x1005aa84,?decode@@3PADA,decode,36,"the Mac client's name, the same contents there"
+0x1005aaa8,?encode@@3PADA,encode,36,"the Mac client's name, the same contents there"
+0x1005aacc,?g_rdp_stat@@3PAUrdp_stat@@A,g_rdp_stat,4,"the Mac client's name"
+0x1005aad0,_discardLogTimeFormat,discardLogTimeFormat,36,"our name: the time in front of a line of discard.log"
+0x1005aaf4,_discardLogFileName,discardLogFileName,12,"our name: the text discard.log"
+0x1005ade4,_g_0x1005ade4,g_0x1005ade4,4,"rdplib_data10.c: a value of -1 that no code uses, behind net_strerror's texts (""WSAEINTR"" 0x1005add8) and in front of libdes's weak_keys (0x1005ade8); eqgame.exe has the same -1 behind the same texts (0x006278e8)"
+0x1005ade8,_weak_keys,weak_keys,128,libdes 3.23's weak_keys (set_key.c): static des_cblock[16]
+0x1005ae68,_shifts2,shifts2,64,libdes 3.23's shifts2 (set_key.c): static int[16]
+0x1005aea8,_libdes_version,libdes_version,4,"libdes 3.24's ecb_enc.c, char* to 'libdes v 3.24 - 20-Apr-1996 - eay' at 0x1005aed8; ecb_enc.c's .data starts here"
+0x1005aeac,_DES_version,DES_version,4,"libdes 3.24's ecb_enc.c, char* to 'DES part of SSLeay 0.6.3 06-Aug-1996' at 0x1005aeb0"
+0x1005df10,?bannerLines@@3PAY0IA@GA,bannerLines,256,"our name: the banner's texts; room for one, with more banner_read writes on behind it"
+0x1005e010,?bannerWidthShown@@3HA,bannerWidthShown,4,"our name: how much of the banner's text is on the screen, in pixels"
+0x1005e014,?bannerX@@3HA,bannerX,4,"our name: the left end of the banner's text"
+0x1005e018,?bannerSize@@3UtagSIZE@@A,bannerSize,8,"our name: the size of the banner's text"
+0x1005e020,?bannerText@@3PBGB,bannerText,4,"our name: the banner's text from the first character that is still shown"
+0x1005e024,?bannerImage@@3PAUUISurface@@A,bannerImage,4,"our name: the banner's picture"
+0x1005e028,?bannerOverlay@@3PAUUISurface@@A,bannerOverlay,4,"our name: the picture drawn over it, in the player's language"
+0x1005e02c,?bannerTextBackground@@3PAUUISurface@@A,bannerTextBackground,4,"our name: the part of the picture under the text"
+0x1005e030,?bannerSavedScreen@@3PAUUISurface@@A,bannerSavedScreen,4,"our name: what the screen showed under the banner"
+0x1005e034,?bannerLineCount@@3IA,bannerLineCount,4,"our name: how many texts the server sent; 0 for no banner"
+0x1005e038,?bannerRunning@@3_NA,bannerRunning,1,"our name: the banner's text is moving"
+0x1005e03c,?hotButton@@3PAUUIButton@@A,hotButton,4,"our name: the button drawn in its UIBUTTON_HOT state"
+0x1005e040,?savedScreens@@3PAPAUUISurface@@A,savedScreens,16,"our name: for each open dialog, what the screen showed before"
+0x1005e050,?savedHotButtons@@3PAPAUUIButton@@A,savedHotButtons,16,"our name: for each open dialog, hotButton before it"
+0x1005e060,?savedFocusedFields@@3PAPAUUIInputField@@A,savedFocusedFields,16,"our name: for each open dialog, focusedField before it"
+0x1005e070,?savedPressedElements@@3PAPAUUIElement@@A,savedPressedElements,16,"our name: for each open dialog, pressedElement before it"
+0x1005e080,?enteredRoomName@@3PAGA,enteredRoomName,90,"our name: the name entered for a new chat room or guild; it goes on to newRoomName"
+0x1005e0dc,?waitText@@3PAUUITextBox@@A,waitText,4,"our name: the text of the dialog that showWaitDialog opens"
+0x1005e0e0,?privateRoomCheckbox@@3PAUUICheckbox@@A,privateRoomCheckbox,4,"our name: the checkbox ""Private Channel""; 0 for a guild"
+0x1005e0e8,?savedElements@@3PAULinkedList@@A,savedElements,48,"our name: for each open dialog, the screen's elements before it"
+0x1005e118,?roomNameField@@3PAUUIInputField@@A,roomNameField,4,"our name: the field for enteredRoomName"
+0x1005e11c,?openDialogs@@3HA,openDialogs,4,"our name: how many dialogs are open, at most 3"
+0x1005e120,?passwordFieldImage@@3PAUUISurface@@A,passwordFieldImage,4,"our name: password.bmp"
+0x1005e124,?passwordFieldBackground@@3PAUUISurface@@A,passwordFieldBackground,4,"our name: the dialog without the password field"
+0x1005e128,?roomPasswordField@@3PAUUIInputField@@A,roomPasswordField,4,"our name: the field for roomPassword; 0 while it is hidden"
+0x1005e12c,?emptyWideText@@3PAGA,emptyWideText,4,"our name: the empty text L"""" (wchar_t); not a buffer, nothing writes to it"
+0x1005e130,_emptyText,emptyText,8,"our name: the empty text """" (char), zlib's and rdplib's too; not a buffer, nothing writes to it"
+0x1005e138,?scrollSecondTime@@3IA,scrollSecondTime,4,"our name: one second after a scroll button was pressed; nothing reads it"
+0x1005e13c,?scrollRepeatTime@@3IA,scrollRepeatTime,4,"our name: when a held scroll button acts again"
+0x1005e140,?previousRow@@3HA,previousRow,4,"our name: the list's selected row before the last click; nothing reads it"
+0x1005e148,?mousePosition@@3UtagPOINT@@A,mousePosition,8,"our name: the mouse"
+0x1005e150,?keyRepeatTime@@3IA,keyRepeatTime,4,"our name: when the held key repeats"
+0x1005e154,?heldKey@@3UUIKeyEvent@@A,heldKey,2,"our name: the key that is held down"
+0x1005e158,?waitingEvents@@3ULinkedList@@A,waitingEvents,12,"our name: the UIEvents that event_get has not given out yet"
+0x1005e164,?pressedElement@@3PAUUIElement@@A,pressedElement,4,"our name: the button, list or rollout that the left button was pressed on"
+0x1005e168,?elementUnderMouse@@3PAUUIElement@@A,elementUnderMouse,4,"our name: the button, checkbox or rollout under the mouse"
+0x1005e16c,?uiWindow@@3PAXA,uiWindow,4,"our name: DllMain's frontendWindow; nothing reads it"
+0x1005e170,?uiDirectDraw@@3PAUIDirectDraw@@A,uiDirectDraw,4,"our name: DllMain's directDraw; makes all surfaces"
+0x1005e174,?cursorVisible@@3_NA,cursorVisible,1,"our name: the mouse cursor is drawn"
+0x1005e178,?keyIsHeld@@3HA,keyIsHeld,4,"our name: heldKey counts"
+0x1005e17c,?pressedScrollbar@@3PAUUIScrollbar@@A,pressedScrollbar,4,"our name: the scrollbar that the left button was pressed on"
+0x1005e180,?cursorBackground@@3PAUUISurface@@A,cursorBackground,4,"our name: what the screen shows under the mouse cursor"
+0x1005e188,?surfaces@@3ULinkedList@@A,surfaces,12,"our name: all surfaces; the screen is the last one"
+0x1005e194,?cursorImage@@3PAUUISurface@@A,cursorImage,4,"our name: cursor.bmp"
+0x1005e198,?pixelFormat@@3HA,pixelFormat,4,"our name: the screen's pixels: 0 5-5-5, 1 5-6-5, 2 anything else"
+0x1005e1a0,?colorFormat@@3UUIColorFormat@@A,colorFormat,12,"our name: how the screen's pixels hold a color"
+0x1005e1ac,?uiPrimarySurface@@3PAUIDirectDrawSurface@@A,uiPrimarySurface,4,"our name: DllMain's primarySurface: what the monitor shows; screenSurface is the back buffer behind it"
+0x1005e1b0,?screenSurface@@3PAUUISurface@@A,screenSurface,4,"our name: 640 by 480; everything is drawn here"
+0x1005e1b4,?surfaceBytes@@3HA,surfaceBytes,4,"our name: the size of all surfaces together, in bytes; nothing uses it"
+0x1005e1b8,?fontManager@@3PAVFontManager@@A,fontManager,4,"our name: the fonts by size and language"
+0x1005e1bc,?focusedField@@3PAUUIInputField@@A,focusedField,4,"our name: the input field that gets the keys"
+0x1005e1c0,?normalFont@@3PAUHFONT__@@A,normalFont,4,"our name: 14 pixels high; these five are the set of the client's language"
+0x1005e1c4,?smallFont@@3PAUHFONT__@@A,smallFont,4,"our name: 12"
+0x1005e1c8,?largeFont@@3PAUHFONT__@@A,largeFont,4,"our name: 25"
+0x1005e1cc,?boldFont@@3PAUHFONT__@@A,boldFont,4,"our name: 20, bold"
+0x1005e1d0,?smallBoldFont@@3PAUHFONT__@@A,smallBoldFont,4,"our name: 16, bold"
+0x1005e1d4,?normalFontWestern@@3PAUHFONT__@@A,normalFontWestern,4,"our name: Arial, 14 pixels high; for every language but the next two"
+0x1005e1d8,?smallFontWestern@@3PAUHFONT__@@A,smallFontWestern,4,"our name: 12"
+0x1005e1dc,?largeFontWestern@@3PAUHFONT__@@A,largeFontWestern,4,"our name: 25"
+0x1005e1e0,?boldFontWestern@@3PAUHFONT__@@A,boldFontWestern,4,"our name: 20, bold"
+0x1005e1e4,?smallBoldFontWestern@@3PAUHFONT__@@A,smallBoldFontWestern,4,"our name: 16, bold"
+0x1005e1e8,?normalFontJapanese@@3PAUHFONT__@@A,normalFontJapanese,4,"our name: MS Mincho, 10 pixels high; for language 8"
+0x1005e1ec,?smallFontJapanese@@3PAUHFONT__@@A,smallFontJapanese,4,"our name: 8"
+0x1005e1f0,?largeFontJapanese@@3PAUHFONT__@@A,largeFontJapanese,4,"our name: 21"
+0x1005e1f4,?boldFontJapanese@@3PAUHFONT__@@A,boldFontJapanese,4,"our name: 16, bold"
+0x1005e1f8,?smallBoldFontJapanese@@3PAUHFONT__@@A,smallBoldFontJapanese,4,"our name: 12, bold"
+0x1005e1fc,?normalFontKorean@@3PAUHFONT__@@A,normalFontKorean,4,"our name: Batang, 14 pixels high; for language 0x10"
+0x1005e200,?smallFontKorean@@3PAUHFONT__@@A,smallFontKorean,4,"our name: 12"
+0x1005e204,?largeFontKorean@@3PAUHFONT__@@A,largeFontKorean,4,"our name: 25"
+0x1005e208,?boldFontKorean@@3PAUHFONT__@@A,boldFontKorean,4,"our name: 20, bold"
+0x1005e20c,?smallBoldFontKorean@@3PAUHFONT__@@A,smallBoldFontKorean,4,"our name: 16, bold"
+0x1005e210,?_packfsCS@@3U_RTL_CRITICAL_SECTION@@A,_packfsCS,24,"the Mac client's name: the critical section of the pack files"
+0x1005e228,__pfsMap,_pfsMap,16,"the Mac client's name: the open packs, by the CRC-32 of their paths; static in four files"
+0x1005e238,?_fourCC@@3HA,_fourCC,4,"the Mac client's name: the mark of a pack file"
+0x1005e23c,__pfsList,_pfsList,4,"the Mac client's name: the pack opened last; static in three files"
+0x1005e250,?paymentCount@@3FA,paymentCount,2,our name: number of ways to pay
+0x1005e254,?chosenPlanCheckbox@@3PAUUICheckbox@@A,chosenPlanCheckbox,4,our name: the chosen plan's checkbox
+0x1005e258,?shownPlanCount@@3FA,shownPlanCount,2,our name: number of plans shown
+0x1005e25c,?historyScrollbar@@3PAUUIScrollbar@@A,historyScrollbar,4,our name: the account history's scrollbar
+0x1005e260,?stateBackground@@3PAUUISurface@@A,stateBackground,4,our name: what was on the screen under the control for the state or province
+0x1005e264,?stateX@@3HA,stateX,4,our name: that control's place: x
+0x1005e268,?stateY@@3HA,stateY,4,our name: that control's place: y
+0x1005e26c,?planCheckboxes@@3PAPAUUICheckbox@@A,planCheckboxes,40,our name: the plans' checkboxes
+0x1005e294,?accountState@@3HA,accountState,4,"our name: the server's number for the account's state; the billing pages open with 1, 2, 3 and 5"
+0x1005e298,?dateText@@3PADA,dateText,32,our name: formatDate's text
+0x1005e2b8,?historyList@@3PAUUIScrollableList@@A,historyList,4,our name: the account history's list
+0x1005e2bc,?accountStateText@@3PAGA,accountStateText,1024,our name: the server's text about the account's state
+0x1005e6bc,?chosenPaymentName@@3PAGA,chosenPaymentName,128,our name: the chosen way to pay: its text in s989reg.txt from the '-' on
+0x1005e73c,?paymentBackground@@3PAUUISurface@@A,paymentBackground,4,our name: what was on the screen under the ways to pay
+0x1005e740,?couponField@@3PAUUIInputField@@A,couponField,4,our name: the game card's number is typed here
+0x1005e744,?stationPasswordAgain@@3PADA,stationPasswordAgain,20,"our name: the station password typed a second time, to compare"
+0x1005e758,?planBackground@@3PAUUISurface@@A,planBackground,4,our name: what was on the screen under the plan's text
+0x1005e75c,?stateControl@@3HA,stateControl,4,"our name: the control for the state or province: 0 Canada's rollout, 1 the USA's, 2 an input field"
+0x1005e760,?paymentCheckboxes@@3PAPAUUICheckbox@@A,paymentCheckboxes,40,our name: the ways to pay
+0x1005e788,?billingFields@@3PAPAUUIInputField@@A,billingFields,40,"our name: the billing form's input fields; 1, 4, 7 and 9 stay empty"
+0x1005e7b0,?chosenPaymentCheckbox@@3PAUUICheckbox@@A,chosenPaymentCheckbox,4,our name: the chosen way to pay
+0x1005e7b4,?waitDialogOpen@@3_NA,waitDialogOpen,1,our name: the dialog of showWaitDialog is open
+0x1005e7b8,?stateRollout@@3PAUUIRollout@@A,stateRollout,4,"our name: the state or province, when it is a rollout"
+0x1005e7bc,?countryRollout@@3PAUUIRollout@@A,countryRollout,4,our name: the country
+0x1005e7c0,?cardExpiresRollout@@3PAUUIRollout@@A,cardExpiresRollout,4,our name: the card's last month
+0x1005e7c4,?stateField@@3PAUUIInputField@@A,stateField,4,"our name: the state or province, when it is an input field"
+0x1005e7c8,?labelNumber@@3HA,labelNumber,4,our name: the number in s989reg.txt of the text to show next
+0x1005e7cc,?historyFirst@@3HA,historyFirst,4,our name: the first line of the account history to ask for
+0x1005e7d4,?historyCount@@3IA,historyCount,4,our name: number of lines in the account history's message
+0x1005e7d8,?roomScrollbar@@3PAUUIScrollbar@@A,roomScrollbar,4,"our name: the scrollbar of roomList"
+0x1005e7dc,?sortPlaces@@3PAFA,sortPlaces,200,"our name: for sorting the people: their places in chatPeople"
+0x1005e8a4,?sortNames@@3PAY0EA@GA,sortNames,12800,"our name: for sorting the people: their names"
+0x10061aa4,?roomPassword@@3PAGA,roomPassword,36,"our name: the password of a private chat room"
+0x10061ac8,?replyNames@@3PAY0BE@GA,replyNames,400,"our name: who sent us private messages, the last ten"
+0x10061c58,?chatTextScrollbar@@3PAUUIScrollbar@@A,chatTextScrollbar,4,"our name: the scrollbar of chatTextBox"
+0x10061c5c,?typedLines@@3PAY0PO@GA,typedLines,5080,"our name: the lines typed, the last ten"
+0x10063034,?peopleScrollbar@@3PAUUIScrollbar@@A,peopleScrollbar,4,"our name: the scrollbar of peopleList"
+0x10063038,?replyLine@@3PAGA,replyLine,508,"our name: a #reply line while its name is put in"
+0x10063234,?chatTextBox@@3PAUUITextBox@@A,chatTextBox,4,"our name: the chat's text"
+0x10063238,?peopleList@@3PAUUIScrollableList@@A,peopleList,4,"our name: the people in the room, on the screen"
+0x1006323c,?roomList@@3PAUUIScrollableList@@A,roomList,4,"our name: the chat rooms, on the screen"
+0x10063240,?sortNumbers@@3PAHA,sortNumbers,400,"our name: for sorting the people: their numbers"
+0x100633d0,?typedLineCount@@3FA,typedLineCount,2,"our name: number of lines in typedLines"
+0x100633d2,?shownTypedLine@@3FA,shownTypedLine,2,"our name: the place in typedLines of the line that Up and Down show"
+0x100633d4,?replyNameCount@@3FA,replyNameCount,2,"our name: number of names in replyNames"
+0x100633d6,?lastReplyName@@3FA,lastReplyName,2,"our name: the place of the last name in replyNames"
+0x100633d8,?chatLogFile@@3PAU_iobuf@@A,chatLogFile,4,"our name: chat.txt, while the chat is written to it"
+0x100633dc,?journalFile@@3PAU_iobuf@@A,journalFile,4,"our name: journal.txt, while a line is written to it"
+0x100633e0,?onChatServer@@3_NA,onChatServer,1,"our name: the connection is the chat server's"
+0x100633e4,?languageScrollbar@@3PAUUIScrollbar@@A,languageScrollbar,4,"our name: the language list's scrollbar"
+0x100633e8,?adapterDescriptionTexts@@3PAY0BAA@GA,adapterDescriptionTexts,16384,"our name: the room for the texts of adapterDescriptions"
+0x100673e8,?adapterScrollbar@@3PAUUIScrollbar@@A,adapterScrollbar,4,"our name: the adapter list's scrollbar"
+0x100673ec,?modelMemory@@3PAHA,modelMemory,116,"our name: the memory each new model needs, in KB; [HUM] to [KEF] in luclindefaults.txt"
+0x10067460,?languageNameTexts@@3PAY0CA@GA,languageNameTexts,320,"our name: the room for the texts of languageNames"
+0x100675a0,?modelAnimationMemory@@3PAHA,modelAnimationMemory,116,"our name: what each model needs more with social animations, in KB; [HUMA] to [KEFA]"
+0x10067614,?languageNames@@3PAPBGA,languageNames,20,"our name: the languages' names, by the number that GetLanguageFromNumber takes"
+0x10067628,?languageList@@3PAUUIScrollableList@@A,languageList,4,"our name: the list in the language dialog"
+0x1006762c,?gameOptions@@3PAHA,gameOptions,160,"our name: the options of eqclient.ini, by the OPTION_ words"
+0x100676cc,?raceName@@3PADA,raceName,24,"our name: the name that GetIniRaceName gives"
+0x100676e4,?adapterList@@3PAUUIScrollableList@@A,adapterList,4,"our name: the list in the display adapter dialog"
+0x100676e8,?savedAdapter@@3PAGA,savedAdapter,512,"our name: the adapter's description in eqdevice.txt"
+0x100678e8,?adapterDescriptions@@3PAPBGA,adapterDescriptions,128,"our name: the display adapters' descriptions"
+0x10067968,?chosenAdapter@@3HA,chosenAdapter,4,"our name: the number of the chosen display adapter"
+0x1006796c,?adapterCount@@3FA,adapterCount,2,"our name: how many display adapters there are, at most 6"
+0x10067970,?neededMemory@@3HA,neededMemory,4,"our name: the memory the chosen options need, in MB"
+0x10067974,?soundMemory@@3HA,soundMemory,4,"our name: the memory for sound, in KB; [SOUND] in luclindefaults.txt"
+0x10067978,?mipMapMemory@@3HA,mipMapMemory,4,"our name: the memory for mip mapping, in KB; [MIPMAP]"
+0x1006797c,?baseMemory@@3HA,baseMemory,4,"our name: the memory for everything else, in KB; [BASE]"
+0x10067980,?guildStatusNames@@3PAY0EA@GA,guildStatusNames,768,our name: the guild list's words for GuildPageRow.status -1 to 4
+0x10067c80,?guildName@@3PAGA,guildName,128,our name: the guild form: the guild's name
+0x10067d00,?guildStatusRollout@@3PAUUIRollout@@A,guildStatusRollout,4,"our name: the guild form: the rollout with the status, only for a GM"
+0x10067d04,?guildComments@@3PAGA,guildComments,600,our name: the guild form: the GM's comments
+0x10067f5c,?guildNameBefore@@3PAGA,guildNameBefore,128,"our name: the guild form: the name as it came; it is sent back too, so the server finds the guild"
+0x10067fdc,?guildSummary@@3PAGA,guildSummary,8000,our name: the guild form: the summary of the guild's charter
+0x10069f1c,?guildFormRights@@3HA,guildFormRights,4,"our name: the guild form: with 2 the status can also be set to ""Lead Confirms!"""
+0x10069f20,?guildFormNumber@@3HA,guildFormNumber,4,"our name: the guild form: 0 a new guild, 1 the player's own, else the GM's form, which shows it"
+0x10069f28,?guildRows@@3PAUGuildPageRow@@A,guildRows,88000,our name: the guild list
+0x1007f6e8,?guildFields@@3PAPAUUIInputField@@A,guildFields,12,"our name: the guild form's input fields: name, summary, comments"
+0x1007f6f4,?guildStatusChoices@@3PBGB,guildStatusChoices,4,"our name: the guild form: the texts of the status rollout, with '~' between"
+0x1007f710,?guildStatus@@3HA,guildStatus,4,"our name: the guild form: the status, -1 to 4 as in GuildPageRow.status"
+0x1007f714,?guildCount@@3HA,guildCount,4,our name: number of guilds in guildRows
+0x1007f718,?creditsLine@@3PADA,creditsLine,1024,our name: credits: the line being drawn
+0x1007fb18,?creditsLineImage@@3PAUUISurface@@A,creditsLineImage,4,our name: credits: that line as a picture
+0x1007fb1c,?creditsText@@3PADA,creditsText,4,our name: credits: the text of credits.txt
+0x1007fb20,?creditsNext@@3PADA,creditsNext,4,our name: credits: the next line in creditsText
+0x1007fb24,?statusBackground@@3PAUUISurface@@A,statusBackground,4,our name: what was on the screen under the line that says what is going on
+0x1007fb28,?sisa_station_id@@3PAGA,sisa_station_id,68,"the Mac client's name"
+0x1007fb6c,?eqLogin@@3PAU_EQLogin@@A,eqLogin,4,our name: the record eqgame.exe handed over
+0x1007fb70,?directXResult@@3JA,directXResult,4,our name: what DirectInput or DirectDraw answered last
+0x1007fc00,?windowClass@@3UtagWNDCLASSA@@A,windowClass,40,"our name: the class of the DLL's own window, ""gifeclass"""
+0x1007fc28,?eq_server_selected@@3PAGA,eq_server_selected,256,"the Mac client's name"
+0x1007fd28,?exeName@@3PAGA,exeName,128,"our name: the name of eqgame.exe's file, as it handed it over; with ""test"" in it: the test server"
+0x1007fda8,?primarySurfaceDesc@@3U_DDSURFACEDESC@@A,primarySurfaceDesc,108,our name: what the screen's surface is made from
+0x1007fe14,?sessionId@@3PADA,sessionId,68,our name: the session that eqgame.exe handed over (/ticket: on its command line)
+0x1007fe58,?keyboard@@3UUIKeyboard@@A,keyboard,264,"our name: the keys pressed"
+0x1007ff60,?eqText@@3VLocalizedText@@A,eqText,1050172,"our name: the texts of eqtext.txt"
+0x101805a0,?pcDelay@@3VDelayedMessage@@A,pcDelay,262156,"the Mac client's name"
+0x101c06ac,?directDraw@@3PAUIDirectDraw@@A,directDraw,4,our name: DirectDraw
+0x101c06b0,?primarySurface@@3PAUIDirectDrawSurface@@A,primarySurface,4,our name: the screen
+0x101c06b4,?frontendWindow@@3PAUHWND__@@A,frontendWindow,4,our name: the DLL's own window
+0x101c06b8,?gameWindow@@3PAUHWND__@@A,gameWindow,4,our name: eqgame.exe's window
+0x101c06bc,?editingRegistration@@3_NA,editingRegistration,1,our name: an account that exists is being changed (EDIT REGISTRATION): the forms' checks are left out
+0x101c06c0,?eqfeart1Pack@@3PAVPackFS@@A,eqfeart1Pack,4,our name: eqfeart1.pak
+0x101c06c4,?eqfeart2Pack@@3PAVPackFS@@A,eqfeart2Pack,4,our name: eqfeart2.pak
+0x101c06c8,?eqfeart3Pack@@3PAVPackFS@@A,eqfeart3Pack,4,our name: eqfeart3.pak
+0x101c06cc,?eqfeart4Pack@@3PAVPackFS@@A,eqfeart4Pack,4,our name: eqfeart4.pak
+0x101c06d0,?eqfeart5Pack@@3PAVPackFS@@A,eqfeart5Pack,4,our name: eqfeart5.pak
+0x101c06d4,?eqfeart6Pack@@3PAVPackFS@@A,eqfeart6Pack,4,our name: eqfeart6.pak
+0x101c06d8,?eqfeart7Pack@@3PAVPackFS@@A,eqfeart7Pack,4,our name: eqfeart7.pak
+0x101c06dc,?eqfeart8Pack@@3PAVPackFS@@A,eqfeart8Pack,4,our name: eqfeart8.pak
+0x101c06e0,?eqfeart9Pack@@3PAVPackFS@@A,eqfeart9Pack,4,our name: eqfeart9.pak
+0x101c06e4,?eqfeart10Pack@@3PAVPackFS@@A,eqfeart10Pack,4,our name: eqfeart10.pak
+0x101c06e8,?eqfeart11Pack@@3PAVPackFS@@A,eqfeart11Pack,4,"our name: eqfeart11.pak; closed at the end, but nothing opens it"
+0x101c06ec,?eqfeartFrenchPack@@3PAVPackFS@@A,eqfeartFrenchPack,4,our name: eqfeart_french.pak
+0x101c06f0,?eqfeartGermanPack@@3PAVPackFS@@A,eqfeartGermanPack,4,our name: eqfeart_german.pak
+0x101c06f4,?eqfeartJapanesePack@@3PAVPackFS@@A,eqfeartJapanesePack,4,our name: eqfeart_japanese.pak
+0x101c06f8,?eqfeartKoreanPack@@3PAVPackFS@@A,eqfeartKoreanPack,4,our name: eqfeart_korean.pak
+0x101c06fc,?eqfeartFrench2Pack@@3PAVPackFS@@A,eqfeartFrench2Pack,4,our name: eqfeart_french2.pak
+0x101c0700,?eqfeartGerman2Pack@@3PAVPackFS@@A,eqfeartGerman2Pack,4,our name: eqfeart_german2.pak
+0x101c0704,?eqfeartJapanese2Pack@@3PAVPackFS@@A,eqfeartJapanese2Pack,4,our name: eqfeart_japanese2.pak
+0x101c0708,?eqfeartKorean2Pack@@3PAVPackFS@@A,eqfeartKorean2Pack,4,our name: eqfeart_korean2.pak
+0x101c070c,?displayAdapterGuid@@3PAU_GUID@@A,displayAdapterGuid,4,"our name: the display adapter for DirectDraw; nothing sets it, so it is always the default one"
+0x101c0710,?fatalErrorText@@3PAGA,fatalErrorText,1024,"our name: why the DLL must stop; cleanupGameResources shows it"
+0x101c0b10,?dllModule@@3HA,dllModule,4,"our name: the DLL's own module handle, from eqgame.exe"
+0x101c0b14,?noScreens@@3_NA,noScreens,1,our name: started with a session and a server but no name and password: no window and no screen is made
+0x101c0b15,?startedWithSession@@3_NA,startedWithSession,1,our name: started with a session
+0x101c0b18,?introPath@@3PADA,introPath,512,our name: the video's path on the CD
+0x101c0d18,?introVideo@@3PAUSmack@@A,introVideo,4,our name: the open video
+0x101c0d1c,?introBlitter@@3PAUSmackBlitter@@A,introBlitter,4,our name: the Smacker library's object that draws it
+0x101de208,?serverPlayersList@@3PAUUIScrollableList@@A,serverPlayersList,4,"our name: the list with the number of players, next to serverNameList"
+0x101de20c,?chatServerAddress@@3PAGA,chatServerAddress,256,"our name: the chat server's address, from SISAMSG_LIST_EQSERVERS; empty: no CHAT button"
+0x101de40c,?expansionCountText@@3PAGA,expansionCountText,516,"our name: ""2 Expansions Enabled"", for an account with more than one"
+0x101de610,?serverList@@3PAUServerInfo@@A,serverList,34560,our name: the servers
+0x101e6d10,?serverMessageLine@@3PAUUIButton@@A,serverMessageLine,4,our name: the line under the servers for messages
+0x101e6d14,?serverScrollbar@@3PAUUIScrollbar@@A,serverScrollbar,4,our name: the scrollbar of the two lists
+0x101e6d18,?serverNameList@@3PAUUIScrollableList@@A,serverNameList,4,our name: the list with the servers' names
+0x101e6d1c,?requestedServer@@3PAGA,requestedServer,256,our name: the address of the server that the player wants to play on
+0x101e6e1c,?serverMessageBackground@@3PAUUISurface@@A,serverMessageBackground,4,our name: what was on the screen under serverMessageLine
+0x101e6e20,?accountExpansions@@3HA,accountExpansions,4,"our name: the account's expansions, EXPANSION_..."
+0x101e6e24,?voteAnswerCount@@3HA,voteAnswerCount,4,"our name: number of answers to the vote in voteText, 0 when there is none"
+0x101e6e28,?voteText@@3PAGA,voteText,6000,"our name: the vote of SISAMSG_VOTE: the question on the first line, then one answer a line"
+0x101e8598,?testServer@@3_NA,testServer,1,"our name: eqgame.exe's name has ""test"" in it: this is the test server's client"
+0x101e859b,?serverListOpen@@3_NA,serverListOpen,1,our name: the screen with the servers is open; else 0x10028b50 takes no list
+0x101e859c,?transferScreenOpen@@3_NA,transferScreenOpen,1,our name: the screen that moves characters is open; else 0x100289a0 takes no list
+0x101e859d,?preferredNoteShown@@3_NA,preferredNoteShown,1,our name: the text about preferred servers was shown
+0x101e859e,?serverCount@@3FA,serverCount,2,our name: number of servers
+0x101e85a0,?showPlayerCounts@@3HA,showPlayerCounts,4,"our name: the list shows numbers of players; else only ""up"""
+0x101e85a4,?redrawServers@@3_NA,redrawServers,1,our name: the lists have to be drawn again
+0x101e85a8,?showAdminButton@@3HA,showAdminButton,4,our name: the account gets the ADMIN button
+0x101e85ac,?expansionsKnown@@3HA,expansionsKnown,4,"our name: accountExpansions has come, so REGISTER EXPANSION can be shown"
+0x101e85b0,?chosenServer@@3PAGA,chosenServer,856,our name: the name of the server chosen in the list; kept in ss.opt
+0x101e8908,?expansionKeyField@@3PAUUIInputField@@A,expansionKeyField,4,our name: the key of an expansion is typed here
+0x101e8934,?configFile@@3PAVConfigFile@@A,configFile,4,"our name: the reader of eqfecfg.cfg"
+0x101e8938,?pageEntries@@3PAY09UPageEntry@@A,pageEntries,10400,"our name: the five lists of SISAMSG_PAGES; nothing reads them"
+0x101eb1d8,?provider@@3HA,provider,4,"the Mac client's name: the fourth item of SISAMSG_LOGIN_OEM; nothing reads it"
+0x101eb1dc,?tracertFirstText@@3PADA,tracertFirstText,20,"our name: who asked for the tracert; goes back with the answer"
+0x101eb1f0,?host@@3VHostList@@A,host,540,"the Mac client's name"
+0x101eb40c,?newRoomKind@@3HA,newRoomKind,4,"our name: the chat room to create: 0 open, 1 private (with a password), 2 a guild's"
+0x101eb510,?sisa_version_string@@3PAGA,sisa_version_string,128,"the Mac client's name"
+0x101eb590,?sisaScratchBuffer@@3PAGA,sisaScratchBuffer,262144,"the Mac client's name"
+0x1022b590,?sisa_account_key@@3PAGA,sisa_account_key,52,"the Mac client's name"
+0x1022b5c4,?newRoomName@@3PAGA,newRoomName,132,"our name: the name of the chat room to create"
+0x1022b648,?passwordRoomName@@3PAGA,passwordRoomName,128,"our name: the private room that asks for its password"
+0x1022b6c8,?passwordRoomCreator@@3PAGA,passwordRoomCreator,40,"our name: who created that room"
+0x1022b6f0,?passwordRoomText3@@3PAGA,passwordRoomText3,36,"our name: the third text of SISAMSG_ASK_ROOM_PASSWORD; nothing reads it"
+0x1022b714,?sisa_current_handle@@3PAGA,sisa_current_handle,40,"the Mac client's name"
+0x1022b73c,?sisa_eqpassword@@3PAGA,sisa_eqpassword,36,"the Mac client's name"
+0x1022b760,?localizedImageName@@3PAGA,localizedImageName,64,our name: getLocalizedImageName's text: a picture's name with the language in front
+0x1022b7c4,?roomToEnter@@3PAGA,roomToEnter,4224,"our name: the chat room to go to, or the one entered last"
+0x1022c844,?tracertText@@3PADA,tracertText,128,"our name: the third text of the tracert request; goes back with the answer"
+0x1022c8c8,?currentRoom@@3PAGA,currentRoom,128,"our name: the chat room we are in"
+0x1022c948,?sisa_rdp@@3PAUrdp_t@@A,sisa_rdp,4,"the Mac client's name"
+0x1022c94c,?localizedFileName@@3PADA,localizedFileName,32,our name: getLocalizedFileName's text: a file's name with the language in front
+0x1022c96c,?accountPassword@@3PAGA,accountPassword,36,"our name: the account's password"
+0x1022c990,?in_buffer@@3PAGA,in_buffer,262144,"the Mac client's name"
+0x1026cc38,?tracertServer@@3PADA,tracertServer,128,"our name: where tracert goes to; goes back with the answer"
+0x1026ccb8,?out_buffer@@3PADA,out_buffer,131072,"the Mac client's name"
+0x1028ccb8,?sisa_rdp_alive@@3_NA,sisa_rdp_alive,1,"the Mac client's name"
+0x1028ccbc,?sisa_server@@3PAUconnection_t@@A,sisa_server,4,"the Mac client's name"
+0x1028ccc0,?sisa_logged_into_server@@3_NA,sisa_logged_into_server,1,"the Mac client's name"
+0x1028ccc4,?sisa_address@@3PAGA,sisa_address,160,"the Mac client's name"
+0x1028cd64,?sisa_port@@3HA,sisa_port,4,"the Mac client's name"
+0x1028cd68,?delay@@3HA,delay,4,"the Mac client's name"
+0x1028cd6c,?chatRooms@@3PAVChatList@@A,chatRooms,4,"our name: the chat rooms"
+0x1028cd70,?chatPeople@@3PAVChatList@@A,chatPeople,4,"our name: the people in the room"
+0x1028cd78,?sisa_comms_open@@3_NA,sisa_comms_open,1,"the Mac client's name"
+0x1028cd79,?successful_login@@3_NA,successful_login,1,"the Mac client's name"
+0x1028cd7c,?pageEntryCounts@@3PAHA,pageEntryCounts,20,"our name: number of entries in each list of pageEntries"
+0x1028cd90,?lastServer@@3HA,lastServer,4,"the Mac client's name"
+0x1028cd94,?tracertProcessInfo@@3PAU_PROCESS_INFORMATION@@A,tracertProcessInfo,4,"our name: tracert's process, while it is started"
+0x1028cd98,?tracertStartup@@3PAU_STARTUPINFOA@@A,tracertStartup,4,"our name: how tracert is started; its output goes to tracert.txt"
+0x1028cd9c,?tracertHandle@@3PAXA,tracertHandle,4,"our name: the handle of tracert's process while it runs, else 0"
+0x1028cda0,?pollShown@@3_NA,pollShown,1,"our name: a poll was shown: SisaServerMsgLoop shows no second one"
+0x1028cda4,?cpuMaker@@3HA,cpuMaker,4,"our name: the processor's maker, a CPUMAKER_ word"
+0x1028cda8,?bMMX@@3HA,bMMX,4,"our name, as in our source of eqgfx_dx8.dll (Cpuid.h): 1 with MMX (feature bit 23); nothing reads it"
+0x1028cdac,?bIntel@@3HA,bIntel,4,"our name, as in our source of eqgfx_dx8.dll (Cpuid.h): 1 for an Intel processor; nothing reads it"
+0x1028cdb0,?bCMOV@@3HA,bCMOV,4,"our name: 1 with conditional moves (feature bit 15); nothing reads it"
+0x1028cdb4,?bAMDK3D@@3HA,bAMDK3D,4,"our name, as in our source of eqgfx_dx8.dll (Cpuid.h): 1 for an AMD processor with 3DNow!; nothing reads it"
+0x1028cdb8,?hasCpuid@@3HA,hasCpuid,4,"our name, as in our source of eqgfx_dx8.dll (Cpuid.h): not 0 when the processor has cpuid"
+0x1028cdbc,?cpuSpeed@@3HA,cpuSpeed,4,"our name: the processor's speed in MHz"
+0x1028cdc0,?clone_flag@@3HA,clone_flag,4,"Intel's CPU sample code (1995) in Bill Oatman's CpuId.cpp (1998), c-plusplus.net thread 39024: 1 when the processor isn't Intel's"
+0x1028cdc4,?graphicsCardZero@@3HA,graphicsCardZero,4,"our name: always 0; goes into the report for each display adapter"
+0x1028cdc8,?graphicsCardCount@@3HA,graphicsCardCount,4,"our name: how many display adapters there are"
+0x1028cdcc,?config_fp@@3PAU_iobuf@@A,config_fp,4,"the Mac client's name"
+0x1028cdd0,?config_mem@@3PADA,config_mem,4,"the Mac client's name"
+0x1028cde0,?pack_data@@3PADA,pack_data,8192,"the Mac client's name"
+0x1028ede0,?unpackedString@@3PADA,unpackedString,8192,"our name: the text that unpack_string gives; in the Mac client it is that function's own, s"
+0x10290de0,?uncompressedString@@3PADA,uncompressedString,8192,"our name: the text of 0x100309e0"
+0x10292de0,?unpack_data@@3PADA,unpack_data,4,"the Mac client's name"
+0x10292de4,?pack_offset@@3HA,pack_offset,4,"the Mac client's name"
+0x10292de8,?unpack_offset@@3HA,unpack_offset,4,"the Mac client's name"
+0x10292df0,?shownPlanNames@@3PAPBGA,shownPlanNames,40,our name: the plans' names shown
+0x10292e18,?accountRegistration@@3UAccountRegistration@@A,accountRegistration,1656,our name: what was typed in the registration forms
+0x10293490,?planCount@@3FA,planCount,2,our name: number of plans
+0x10293494,?legendsPlanPrices@@3PAY0EA@GA,legendsPlanPrices,1280,our name: the Legends plans' prices
+0x10293994,?planPrices@@3PAY0EA@GA,planPrices,1280,our name: the plans' prices
+0x10293e98,?accountBilling@@3UAccountBilling@@A,accountBilling,716,our name: what was typed in the billing form
+0x10294168,?premiumInfo@@3UPremiumInfo@@A,premiumInfo,12,"our name: the account's standing for Legends, from SISAMSG_REQUEST_PREMIUM_INFO"
+0x10294174,?legendsPlanNames@@3PAY0IA@GA,legendsPlanNames,2560,our name: the Legends plans' names
+0x10294b74,?planNames@@3PAY0IA@GA,planNames,2560,our name: the plans' names
+0x10295578,?shownPlanPrices@@3PAPBGA,shownPlanPrices,40,our name: the plans' prices shown
+0x102955a0,?legendsPlanCount@@3FA,legendsPlanCount,2,"our name: number of Legends plans, always 1"
+0x102955a8,?regStrings@@3PAVRegStrings@@A,regStrings,4,our name: the texts and choices of s989reg.txt
+0x10295ab0,?fontManagerInstance@@3PAVFontManager@@A,fontManagerInstance,4,"our name: the only font manager"
+0x10295ab4,?directInput@@3PAUIDirectInput8W@@A,directInput,4,"our name: DirectInput itself"
+0x10295ab8,?mKeymapAltArray@@3PADA,mKeymapAltArray,256,"MMOBUGS's name for the same table in eqgame.exe (CDIMap): the character of each key with the right Alt key"
+0x102a5bdc,?versionText@@3PADA,versionText,256,"our name: the version that 0x10034750 gives"
+0x102a5cdc,_g_fast_malloc_ready,g_fast_malloc_ready,4,"the Mac client's name"
+0x102a5ce0,?s_discard_log@@3PAU_iobuf@@A,s_discard_log,4,"the Mac client's name"
+0x102a5ce4,_s_last_retire,s_last_retire,4,"eqgame's name"
+0x102a5ce8,_net_error_string,net_error_string,128,"the Mac client's name"
+0x102a5d68,_encryption_key,encryption_key,8,"the Mac client's name: its SetEcryptionKey has the same body"
+0x102a5d70,_des_check_key,des_check_key,4,libdes 3.23's des_check_key (set_key.c): int
+0x102a61a0,_rdp_stat_struct,rdp_stat_struct,2176,"the Mac client's name"
+0x102a6a20,_g_fast_malloc_pool,g_fast_malloc_pool,240,"the Mac client's name"
+0x102a6b20,_g_malloc_memory,g_malloc_memory,24,"the Mac client's name"

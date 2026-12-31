@@ -1,0 +1,114 @@
+{
+ "layer": "TAKPv0.1 -> TAKPv1.0",
+ "base": {
+  "name": "TAKPv0.1 (= Secrets v1.1)",
+  "md5": "407c65c30fa4e1791d8fbebb8422d5f3",
+  "size": 2297856
+ },
+ "result": {
+  "name": "TAKPv1.0 (= EQMule 2.1 / 2.2)",
+  "md5": "3b44c6cd42313cb80c323647bcb296ef",
+  "size": 2297856
+ },
+ "rule": "apply only to a file whose md5 equals base.md5; each patch entry: the bytes at file_offset must equal from_hex, then write to_hex; the result must have result.md5",
+ "decided": "edition change record",
+ "entries": [
+  {
+   "id": "L10-1",
+   "kind": "patch",
+   "file_offset": "0x006102",
+   "va": "0x00406102",
+   "length": 1,
+   "bytes_changed": 1,
+   "from_hex": "08",
+   "to_hex": "06",
+   "what": "EQMule Bazaar Search fix: mov ax,[esi+8] -> [esi+6] (in CBazaarSearchWnd_HandleBazaarMsg)",
+   "evidence": "measured"
+  },
+  {
+   "id": "L10-2",
+   "kind": "patch",
+   "file_offset": "0x00613b",
+   "va": "0x0040613b",
+   "length": 5,
+   "bytes_changed": 2,
+   "from_hex": "1450ff76f8",
+   "to_hex": "0c50ff76fc",
+   "what": "EQMule Bazaar Search fix: add esi,0x14 -> 0xc; push [esi-8] -> [esi-4]",
+   "evidence": "measured"
+  },
+  {
+   "id": "L10-3",
+   "kind": "patch",
+   "file_offset": "0x1383c1",
+   "va": "0x005383c1",
+   "length": 1,
+   "bytes_changed": 1,
+   "from_hex": "74",
+   "to_hex": "eb",
+   "what": "EQMule %-in-chat fix: je -> jmp (in DoPercentConvert)",
+   "evidence": "measured"
+  },
+  {
+   "id": "L10-4",
+   "kind": "patch",
+   "file_offset": "0x14ca92",
+   "va": "0x0054ca92",
+   "length": 1,
+   "bytes_changed": 1,
+   "from_hex": "30",
+   "to_hex": "2c",
+   "what": "EQMule packet 0x1858 196 -> 200 bytes: lea [ebp-0xd0] -> [ebp-0xd4] (in WorldAuthenticate)",
+   "evidence": "measured"
+  },
+  {
+   "id": "L10-5",
+   "kind": "patch",
+   "file_offset": "0x14cab0",
+   "va": "0x0054cab0",
+   "length": 6,
+   "bytes_changed": 2,
+   "from_hex": "ea66c745f0c2",
+   "to_hex": "e866c745f0c3",
+   "what": "EQMule packet 0x1858: byte field [ebp-0x16] -> [ebp-0x18]; version word 0xc2 -> 0xc3",
+   "evidence": "measured"
+  },
+  {
+   "id": "L10-6",
+   "kind": "patch",
+   "file_offset": "0x14cac8",
+   "va": "0x0054cac8",
+   "length": 6,
+   "bytes_changed": 2,
+   "from_hex": "30ffffff68c4",
+   "to_hex": "2cffffff68c8",
+   "what": "EQMule packet 0x1858: lea [ebp-0xd0] -> [ebp-0xd4]; push 0xc4 -> 0xc8 (send size)",
+   "evidence": "measured"
+  },
+  {
+   "id": "L10-7",
+   "kind": "patch",
+   "file_offset": "0x158f2c",
+   "va": "0x00558f2c",
+   "length": 6,
+   "bytes_changed": 6,
+   "from_hex": "5668105c6200",
+   "to_hex": "e9a794080090",
+   "what": "EQMule hook: jmp 0x5e23d8 over 6 bytes (calls the code cave below)",
+   "evidence": "measured"
+  },
+  {
+   "id": "L10-8",
+   "kind": "patch",
+   "file_offset": "0x1e23cc",
+   "va": "0x005e23cc",
+   "length": 34,
+   "bytes_changed": 29,
+   "from_hex": "00000000000000000000000000000000000000000000000000000000000000000000",
+   "to_hex": "657167616d652e646c6c000068cc235e00ff1520315e005668105c6200e9446bf7ff",
+   "what": "EQMule code cave past .text end: \"eqgame.dll\" + LoadLibraryA + the two overwritten instructions + jmp back",
+   "evidence": "measured"
+  }
+ ],
+ "total_bytes_changed": 44
+}

@@ -1,0 +1,26 @@
+// eqmain.dll's resources: one icon and two dialogs, values read from the DLL.
+// The icon first: the data stands in the order of this file (0x102a8120 icon, 0x102a8408 its group, 0x102a8420 and 0x102a8520 the dialogs).
+LANGUAGE 9, 1
+
+101 ICON "eqmain_icon1.ico"
+
+102 DIALOG 0, 0, 308, 280
+STYLE 0x90c008d6
+CAPTION "EverQuest User Agreement and Software License"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL "", 1002, "Edit", 0x50a00804, 7, 7, 294, 241
+    CONTROL "Decline", 1003, "Button", 0x50010001, 187, 253, 50, 14
+    CONTROL "I Accept", 1004, "Button", 0x50010000, 70, 253, 50, 14
+END
+
+103 DIALOG 0, 0, 336, 278
+STYLE 0x90c008d6
+CAPTION "EverQuest Amendment to User Agreement and Software License"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL "", 1005, "Edit", 0x50a00804, 7, 41, 322, 210
+    CONTROL "Decline", 1003, "Button", 0x50010001, 67, 257, 50, 14
+    CONTROL "I Accept", 1004, "Button", 0x50010000, 187, 257, 50, 14
+    CONTROL "", 1006, "Edit", 0x50800804, 7, 7, 322, 30
+END

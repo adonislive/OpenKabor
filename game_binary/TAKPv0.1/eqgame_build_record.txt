@@ -1,0 +1,30 @@
+# eqgame's build record (TAKPv0.1 = Secrets v1.1): the build metadata that link 8447 cannot produce for our object set.
+# Read by tools/post_link_manifest.py (manifest entry kind "build_record"). It computes the bytes from these values; no eqgame
+# bytes are read.
+#
+# timestamp: FileHeader.TimeDateStamp, seconds since 1970-01-01 UTC.
+timestamp 0x3dee5e79   # 19:58:49 UTC
+#
+# pe_header: the PE header's file offset (e_lfanew): the Rich block (0x80..0x120 for 17 entries) + a 16-byte zero gap.
+pe_header 0x130
+#
+# rich <product id> <build> <count>: the Rich header's entries in eqgame's order (one per compiler / linker stamp, with the
+# number of input objects carrying it). The tool computes the XOR key with the linker's checksum over our link's own DOS
+# header + stub (e_lfanew masked) and these entries. The counts of the game entries are eqgame's (one function per TU gives others).
+rich 12 7291 10     # ALIASOBJ      <- OLDNAMES.LIB / libcmt
+rich 11 8047 15     # c1xx C++      <- libcpmt.lib / libcmt SP5
+rich 10 8047 180    # c1 C          <- libcmt.lib SP5
+rich 14 7299 43     # MASM          <- libcmt.lib .asm members
+rich 29 9178 1      # Utc13 C++     <- dinput8.lib
+rich 28 9178 2      # Utc13 C       <- dinput8.lib
+rich 25 9210 2      # Import VC7    <- dinput8.lib
+rich 48 9044 1      # Utc12_2 C PP  <- Miles cleanup.obj (built from Miles 6.5c's source)
+rich 4 8447 60      # Linker        <- link.exe 8447 (objects without @comp.id)
+rich 10 8168 12     # c1 C          <- libcmt_RTM8168.lib
+rich 11 8168 4      # c1xx C++      <- libcmt_RTM8168.lib
+rich 10 8966 30     # c1 C          <- the game code (our compiler)
+rich 0 0 2          # pad           <- import-library thunk members
+rich 1 0 219        # Import old    <- import-library short-import thunks
+rich 19 8034 19     # Linker 5.12   <- the import libraries' header objects
+rich 11 8966 216    # c1xx C++      <- the game code (our compiler)
+rich 6 1735 1       # CVTRES        <- cvtres.exe

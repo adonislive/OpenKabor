@@ -1,0 +1,277 @@
+address,symbol,object,evidence
+0x1008aa0f,??0D3DXCOLOR@@QAE@XZ,d3dx8tex.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bda1,?init_D3DXVec2Normalize@@YGPAUD3DXVECTOR2@@PAU1@PBU1@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008bdae,?init_D3DXVec2Hermite@@YGPAUD3DXVECTOR2@@PAU1@PBU1@111M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008be66,?init_D3DXVec2CatmullRom@@YGPAUD3DXVECTOR2@@PAU1@PBU1@111M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bf3f,?init_D3DXVec2BaryCentric@@YGPAUD3DXVECTOR2@@PAU1@PBU1@11MM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bfb1,?init_D3DXVec2Transform@@YGPAUD3DXVECTOR4@@PAU1@PBUD3DXVECTOR2@@PBUD3DXMATRIX@@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bfbe,?init_D3DXVec2TransformCoord@@YGPAUD3DXVECTOR2@@PAU1@PBU1@PBUD3DXMATRIX@@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bfcb,?init_D3DXVec2TransformNormal@@YGPAUD3DXVECTOR2@@PAU1@PBU1@PBUD3DXMATRIX@@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bfd8,?init_D3DXVec3Normalize@@YGPAUD3DXVECTOR3@@PAU1@PBU1@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bfe5,_D3DXVec3Normalize@8,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008bfeb,?init_D3DXVec3Hermite@@YGPAUD3DXVECTOR3@@PAU1@PBU1@111M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c0c3,?init_D3DXVec3CatmullRom@@YGPAUD3DXVECTOR3@@PAU1@PBU1@111M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c1be,?init_D3DXVec3BaryCentric@@YGPAUD3DXVECTOR3@@PAU1@PBU1@11MM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c24a,?init_D3DXVec3Transform@@YGPAUD3DXVECTOR4@@PAU1@PBUD3DXVECTOR3@@PBUD3DXMATRIX@@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c2e2,?init_D3DXVec3TransformCoord@@YGPAUD3DXVECTOR3@@PAU1@PBU1@PBUD3DXMATRIX@@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c2ef,_D3DXVec3TransformCoord@12,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c2f5,?init_D3DXVec3TransformNormal@@YGPAUD3DXVECTOR3@@PAU1@PBU1@PBUD3DXMATRIX@@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008c368,?init_D3DXVec3Project@@YGPAUD3DXVECTOR3@@PAU1@PBU1@PBU_D3DVIEWPORT8@@PBUD3DXMATRIX@@33@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c379,?init_D3DXVec3Unproject@@YGPAUD3DXVECTOR3@@PAU1@PBU1@PBU_D3DVIEWPORT8@@PBUD3DXMATRIX@@33@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008c38a,?init_D3DXVec4Cross@@YGPAUD3DXVECTOR4@@PAU1@PBU1@11@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008c487,?init_D3DXVec4Normalize@@YGPAUD3DXVECTOR4@@PAU1@PBU1@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008c494,?init_D3DXVec4Hermite@@YGPAUD3DXVECTOR4@@PAU1@PBU1@111M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c58f,?init_D3DXVec4CatmullRom@@YGPAUD3DXVECTOR4@@PAU1@PBU1@111M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c6ac,?init_D3DXVec4BaryCentric@@YGPAUD3DXVECTOR4@@PAU1@PBU1@11MM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c752,?init_D3DXVec4Transform@@YGPAUD3DXVECTOR4@@PAU1@PBU1@PBUD3DXMATRIX@@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008c7fe,?init_D3DXMatrixfDeterminant@@YGMPBUD3DXMATRIX@@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008c8d5,?init_D3DXMatrixMultiply@@YGPAUD3DXMATRIX@@PAU1@PBU1@1@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008c8e2,_D3DXMatrixMultiply@12,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008cb1e,?init_D3DXMatrixTranspose@@YGPAUD3DXMATRIX@@PAU1@PBU1@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008cb2b,_D3DXMatrixTranspose@8,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008cb9e,?init_D3DXMatrixMultiplyTranspose@@YGPAUD3DXMATRIX@@PAU1@PBU1@1@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008cde1,?init_D3DXMatrixInverse@@YGPAUD3DXMATRIX@@PAU1@PAMPBU1@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008cdee,_D3DXMatrixInverse@12,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d181,?init_D3DXMatrixScaling@@YGPAUD3DXMATRIX@@PAU1@MMM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d1af,_D3DXMatrixScaling@16,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d211,?init_D3DXMatrixTranslation@@YGPAUD3DXMATRIX@@PAU1@MMM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d23f,_D3DXMatrixTranslation@16,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d2a1,?init_D3DXMatrixRotationX@@YGPAUD3DXMATRIX@@PAU1@M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d2bd,_D3DXMatrixRotationX@8,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d33d,?init_D3DXMatrixRotationY@@YGPAUD3DXMATRIX@@PAU1@M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d359,_D3DXMatrixRotationY@8,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d3da,?init_D3DXMatrixRotationZ@@YGPAUD3DXMATRIX@@PAU1@M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d3f6,_D3DXMatrixRotationZ@8,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d478,?init_D3DXMatrixRotationAxis@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXVECTOR3@@M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d59a,?init_D3DXMatrixRotationQuaternion@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXQUATERNION@@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d5a7,_D3DXMatrixRotationQuaternion@8,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d68f,?init_D3DXMatrixRotationYawPitchRoll@@YGPAUD3DXMATRIX@@PAU1@MMM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d6bd,?init_D3DXMatrixTransformation@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXVECTOR3@@PBUD3DXQUATERNION@@1121@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008d847,?init_D3DXMatrixShadow@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXVECTOR4@@PBUD3DXPLANE@@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d854,?init_D3DXMatrixReflect@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXPLANE@@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d861,?init_D3DXQuaternionToAxisAngle@@YGXPBUD3DXQUATERNION@@PAUD3DXVECTOR3@@PAM@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008d90b,?init_D3DXQuaternionRotationMatrix@@YGPAUD3DXQUATERNION@@PAU1@PBUD3DXMATRIX@@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008da4c,?init_D3DXQuaternionRotationAxis@@YGPAUD3DXQUATERNION@@PAU1@PBUD3DXVECTOR3@@M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008dac8,?init_D3DXQuaternionRotationYawPitchRoll@@YGPAUD3DXQUATERNION@@PAU1@MMM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008daf6,_D3DXQuaternionRotationYawPitchRoll@16,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008dbd5,?init_D3DXQuaternionMultiply@@YGPAUD3DXQUATERNION@@PAU1@PBU1@1@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008dbe2,_D3DXQuaternionMultiply@12,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008dc7e,?init_D3DXQuaternionNormalize@@YGPAUD3DXQUATERNION@@PAU1@PBU1@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008dc8b,?c_D3DXQuaternionNormalize@@YGPAUD3DXQUATERNION@@PAU1@PBU1@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008dd44,?init_D3DXQuaternionInverse@@YGPAUD3DXQUATERNION@@PAU1@PBU1@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008dd51,_D3DXQuaternionInverse@8,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008de0b,_D3DXQuaternionLn@8,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008de8f,_D3DXQuaternionExp@8,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008df54,_D3DXQuaternionSlerp@16,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008e03d,?init_D3DXQuaternionSquad@@YGPAUD3DXQUATERNION@@PAU1@PBU1@111M@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008e0be,?init_D3DXQuaternionSquadSetup@@YGXPAUD3DXQUATERNION@@00PBU1@111@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008e0cf,?init_D3DXQuaternionBaryCentric@@YGPAUD3DXQUATERNION@@PAU1@PBU1@11MM@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008e189,?init_D3DXPlaneNormalize@@YGPAUD3DXPLANE@@PAU1@PBU1@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008e196,_D3DXPlaneNormalize@8,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008e240,?init_D3DXPlaneIntersectLine@@YGPAUD3DXVECTOR3@@PAU1@PBUD3DXPLANE@@PBU1@2@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008e2ef,?init_D3DXPlaneFromPointNormal@@YGPAUD3DXPLANE@@PAU1@PBUD3DXVECTOR3@@1@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008e334,?init_D3DXPlaneFromPoints@@YGPAUD3DXPLANE@@PAU1@PBUD3DXVECTOR3@@11@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008e3e3,?init_D3DXPlaneTransform@@YGPAUD3DXPLANE@@PAU1@PBU1@PBUD3DXMATRIX@@@Z,d3dxmath.obj,it stands where the other functions of its object put it
+0x1008ead5,?c_D3DXVec4Normalize@@YGPAUD3DXVECTOR4@@PAU1@PBU1@@Z,d3dxmath.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1008f4f0,??_GCD3DXImage@@QAEPAXI@Z,cd3dximage.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10090028,?d3dx_jpeg_term_source@@YAXPAUjpeg_decompress_struct@D3DX@@@Z,cd3dximage.obj,"one ret, shared by five functions; it stands behind skip_input_data, as this one does in the object"
+0x10090a09,?d3dx_png_error_fn@@YAXPAUpng_struct_def@D3DX@@PBD@Z,cd3dximage.obj,it stands where the other functions of its object put it
+0x10091a62,??0CD3DXBlt@@QAE@XZ,cd3dxblt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10091a8a,??0TF_Row@@QAE@XZ,cd3dxblt.obj,it stands where the other functions of its object put it
+0x10091a97,??1TF_Row@@QAE@XZ,cd3dxblt.obj,it stands where the other functions of its object put it
+0x100924d1,?BltBox2D_A8R8G8B8@CD3DXBlt@@IAEJXZ,cd3dxblt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10092700,?init_BoxFilter2D_A8R8G8B8@@YAJPAI0IIII@Z,cd3dxblt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10092738,?init_BoxFilter2D_X8R8G8B8@@YAJPAI0IIII@Z,cd3dxblt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10092767,?BltBox2D_X8R8G8B8@CD3DXBlt@@IAEJXZ,cd3dxblt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10095337,??0CD3DXLockSurface@@QAE@XZ,cd3dxlock.obj,the matched functions that call it or point to it lead to this one of those with the same bytes (twin: CD3DXDwStack's)
+0x100953b0,??0CD3DXLockVolume@@QAE@XZ,cd3dxlock.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100953cc,??1CD3DXLockSurface@@QAE@XZ,cd3dxlock.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100957e4,??1CD3DXLockVolume@@QAE@XZ,cd3dxlock.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10095b44,??1CD3DXCodec@@UAE@XZ,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10095b57,?Decode@CD3DXCodec@@UAEXIIPAUD3DXCOLOR@@@Z,cd3dxcodec.obj,it stands where the other functions of its object put it
+0x10095e51,?QuantizeColorKey@CD3DXCodecYUV@@MAEXXZ,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100962ec,?F2IBegin@@YAXXZ,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009655b,??_GCD3DXCodec@@UAEPAXI@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10097ff6,?Encode@CD3DXCodec_D16_LOCKABLE@@UAEXIIPAUD3DXCOLOR@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100980bd,?Encode@CD3DXCodec_D3DX_L16@@UAEXIIPAUD3DXCOLOR@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099752,??0CD3DXCodec_A8R8G8B8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009976e,??0CD3DXCodec_X8R8G8B8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009978a,??0CD3DXCodec_R5G6B5@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099992,??0CD3DXCodec_X1R5G5B5@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100999ae,??0CD3DXCodec_A1R5G5B5@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099c9b,??0CD3DXCodec_A4R4G4B4@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099cb7,??0CD3DXCodec_R3G3B2@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099cd3,??0CD3DXCodec_A8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099cef,??0CD3DXCodec_A8R3G3B2@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099d0b,??0CD3DXCodec_X4R4G4B4@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099db4,??0CD3DXCodec_A2B10G10R10@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x10099e3f,??0CD3DXCodec_G16R16@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a04d,??0CD3DXCodec_A8P8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a069,??0CD3DXCodec_P8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a085,??0CD3DXCodec_L8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a0a1,??0CD3DXCodec_A8L8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a0bd,??_GCD3DXCodecDXT@@UAEPAXI@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a0d9,??0CD3DXCodec_A4L4@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a1f6,??0CD3DXCodec_V8U8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a212,??1CD3DXCodec_A1R5G5B5@@UAE@XZ,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a217,??0CD3DXCodec_L6V5U5@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a233,??0CD3DXCodec_X8L8V8U8@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a26b,??_GCD3DXCodec_A1R5G5B5@@UAEPAXI@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a287,??0CD3DXCodec_V16U16@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a2a3,??0CD3DXCodec_W11V11U10@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a2bf,??0CD3DXCodec_A2W10V10U10@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a2db,??0CD3DXCodec_D16_LOCKABLE@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a2f7,??0CD3DXCodec_D3DX_L16@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a5bc,??0CD3DXCodec_D3DX_A16L16@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a610,??0CD3DXCodec_DXT1@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a628,??1CD3DXCodec_DXT1@@UAE@XZ,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a62d,??0CD3DXCodec_DXT2@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a645,??0CD3DXCodec_DXT3@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a65d,??0CD3DXCodec_DXT4@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a675,??0CD3DXCodec_DXT5@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a68d,??_GCD3DXCodec_DXT1@@UAEPAXI@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a6f2,??0CD3DXCodec_UYVY@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009a70a,??0CD3DXCodec_YUY2@@QAE@PAUD3DX_BLT@@@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009ae7e,??_GCD3DXCodecYUV@@UAEPAXI@Z,cd3dxcodec.obj,it stands where the other functions of its object put it
+0x1009ae9a,??_GCD3DXCodec_UYVY@@UAEPAXI@Z,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009aeb6,??1CD3DXCodec_UYVY@@UAE@XZ,cd3dxcodec.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009b0e8,??1CD3DXFile@@QAE@XZ,cd3dxfile.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009b27f,,,not a function: a piece inside ?IsIntelSSEProcessor@@YAKXZ
+0x1009b28b,,,not a function: a piece inside ?IsIntelSSEProcessor@@YAKXZ
+0x1009b53b,?jpeg_destroy_decompress@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z,jdapimin.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009d340,?png_chunk_error@D3DX@@YAXPAUpng_struct_def@1@PBD@Z,pngerror.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009d365,?png_chunk_warning@D3DX@@YAXPAUpng_struct_def@1@PBD@Z,pngerror.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009ddbd,?png_set_bgr@D3DX@@YAXPAUpng_struct_def@1@@Z,pngtrans.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009df79,?png_set_gray_1_2_4_to_8@D3DX@@YAXPAUpng_struct_def@1@@Z,pngrtran.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009f777,?png_zfree@D3DX@@YAXPAX0@Z,png.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009f7d3,?png_info_destroy@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@@Z,png.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x1009f901,?F2IBegin@@YAXXZ,dxtn.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a130d,?D3DXDecodeDXT2@@YAJPAUD3DXCOLOR@@PBE@Z,dxtn.obj,it stands where the other functions of its object put it
+0x100a1330,?D3DXDecodeDXT4@@YAJPAUD3DXCOLOR@@PBE@Z,dxtn.obj,it stands where the other functions of its object put it
+0x100a1353,?D3DXEncodeDXT2@@YAJPAEPBUD3DXCOLOR@@@Z,dxtn.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a1387,?D3DXEncodeDXT4@@YAJPAEPBUD3DXCOLOR@@@Z,dxtn.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a14d0,?sse2_D3DXInitFastTable@@YAXPAUD3DXFASTTABLE@@@Z,ssefasttable2.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a1d37,?x86_D3DXInitFastTable@@YAXPAUD3DXFASTTABLE@@@Z,d3dxmathx86.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a3924,?png_destroy_struct@D3DX@@YAXPAX@Z,pngmem.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a5360,?sse_D3DXVec3Normalize@@YGPAUD3DXVECTOR3@@PAU1@PBU1@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a536e,?sse_D3DXVec3Normalize$$1@@YGPAUD3DXVECTOR3@@PAU1@PBU1@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a5430,?sse_D3DXPlaneNormalize@@YGPAUD3DXPLANE@@PAU1@PBU1@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a543e,?sse_D3DXPlaneNormalize$$1@@YGPAUD3DXPLANE@@PAU1@PBU1@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a5670,?sse_D3DXVec4Cross@@YGPAUD3DXVECTOR4@@PAU1@PBU1@11@Z,d3dxmathsse.obj,"the matched functions that call it or point to it lead to this one of those with the same bytes (twin: sse2_, 0x100a68e0)"
+0x100a567e,?sse_D3DXVec4Cross$$1@@YGPAUD3DXVECTOR4@@PAU1@PBU1@11@Z,d3dxmathsse.obj,"behind its first part (twin: sse2_, 0x100a68ee)"
+0x100a5d80,?sse_D3DXPlaneFromPoints@@YGPAUD3DXPLANE@@PAU1@PBUD3DXVECTOR3@@11@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a5d8e,?sse_D3DXPlaneFromPoints$$1@@YGPAUD3DXPLANE@@PAU1@PBUD3DXVECTOR3@@11@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a5e70,?sse_D3DXMatrixShadow@@YGPAU_D3DMATRIX@@PAU1@PBUD3DXVECTOR4@@PBUD3DXPLANE@@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a5e7e,?sse_D3DXMatrixShadow$$1@@YGPAU_D3DMATRIX@@PAU1@PBUD3DXVECTOR4@@PBUD3DXPLANE@@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a6000,?sse_D3DXMatrixReflect@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXPLANE@@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a600e,?sse_D3DXMatrixReflect$$1@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXPLANE@@@Z,d3dxmathsse.obj,it stands where the other functions of its object put it
+0x100a6280,?sse_D3DXQuaternionRotationMatrix@@YGPAUD3DXQUATERNION@@PAU1@PBUD3DXMATRIX@@@Z,d3dxquatsse.obj,it stands where the other functions of its object put it
+0x100a63a0,?sse_D3DXQuaternionRotationYawPitchRoll@@YGPAUD3DXQUATERNION@@PAU1@MMM@Z,d3dxquatsse.obj,it stands where the other functions of its object put it
+0x100a63ae,?sse_D3DXQuaternionRotationYawPitchRoll$$1@@YGPAUD3DXQUATERNION@@PAU1@MMM@Z,d3dxquatsse.obj,it stands where the other functions of its object put it
+0x100a6470,?sse2_D3DXVec3Normalize@@YGPAUD3DXVECTOR3@@PAU1@PBU1@@Z,d3dxmathsse2.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a647e,?sse2_D3DXVec3Normalize$$1@@YGPAUD3DXVECTOR3@@PAU1@PBU1@@Z,d3dxmathsse2.obj,behind its first part
+0x100a6540,?sse2_D3DXPlaneNormalize@@YGPAUD3DXPLANE@@PAU1@PBU1@@Z,d3dxmathsse2.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100a654e,?sse2_D3DXPlaneNormalize$$1@@YGPAUD3DXPLANE@@PAU1@PBU1@@Z,d3dxmathsse2.obj,behind its first part
+0x100a68e0,?sse2_D3DXVec4Cross@@YGPAUD3DXVECTOR4@@PAU1@PBU1@11@Z,d3dxmathsse2.obj,"the matched functions that call it or point to it lead to this one of those with the same bytes (twin: sse_, 0x100a5670)"
+0x100a68ee,?sse2_D3DXVec4Cross$$1@@YGPAUD3DXVECTOR4@@PAU1@PBU1@11@Z,d3dxmathsse2.obj,"behind its first part (twin: sse_, 0x100a567e)"
+0x100a6990,?sse2_D3DXMatrixRotationX@@YGPAUD3DXMATRIX@@PAU1@M@Z,d3dxmathsse2.obj,the matched functions that call it or point to it lead to this one of those with the same bytes (twin: sse_)
+0x100a699e,?sse2_D3DXMatrixRotationX$$1@@YGPAUD3DXMATRIX@@PAU1@M@Z,d3dxmathsse2.obj,behind its first part (twin: sse_)
+0x100a6a10,?sse2_D3DXMatrixRotationY@@YGPAUD3DXMATRIX@@PAU1@M@Z,d3dxmathsse2.obj,the matched functions that call it or point to it lead to this one of those with the same bytes (twin: sse_)
+0x100a6a1e,?sse2_D3DXMatrixRotationY$$1@@YGPAUD3DXMATRIX@@PAU1@M@Z,d3dxmathsse2.obj,behind its first part (twin: sse_)
+0x100a6b70,?sse2_D3DXPlaneFromPoints@@YGPAUD3DXPLANE@@PAU1@PBUD3DXVECTOR3@@11@Z,d3dxmathsse2.obj,it stands where the other functions of its object put it
+0x100a6b7e,?sse2_D3DXPlaneFromPoints$$1@@YGPAUD3DXPLANE@@PAU1@PBUD3DXVECTOR3@@11@Z,d3dxmathsse2.obj,it stands where the other functions of its object put it
+0x100a6c60,?sse2_D3DXMatrixShadow@@YGPAU_D3DMATRIX@@PAU1@PBUD3DXVECTOR4@@PBUD3DXPLANE@@@Z,d3dxmathsse2.obj,it stands where the other functions of its object put it
+0x100a6c6e,?sse2_D3DXMatrixShadow$$1@@YGPAU_D3DMATRIX@@PAU1@PBUD3DXVECTOR4@@PBUD3DXPLANE@@@Z,d3dxmathsse2.obj,it stands where the other functions of its object put it
+0x100a6df0,?sse2_D3DXMatrixReflect@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXPLANE@@@Z,d3dxmathsse2.obj,it stands where the other functions of its object put it
+0x100a6dfe,?sse2_D3DXMatrixReflect$$1@@YGPAUD3DXMATRIX@@PAU1@PBUD3DXPLANE@@@Z,d3dxmathsse2.obj,it stands where the other functions of its object put it
+0x100a6ed0,?sse2_D3DXQuaternionRotationMatrix@@YGPAUD3DXQUATERNION@@PAU1@PBUD3DXMATRIX@@@Z,d3dxquatsse2.obj,it stands where the other functions of its object put it
+0x100a6ff0,?sse2_D3DXQuaternionRotationYawPitchRoll@@YGPAUD3DXQUATERNION@@PAU1@MMM@Z,d3dxquatsse2.obj,it stands where the other functions of its object put it
+0x100a6ffe,?sse2_D3DXQuaternionRotationYawPitchRoll$$1@@YGPAUD3DXQUATERNION@@PAU1@MMM@Z,d3dxquatsse2.obj,it stands where the other functions of its object put it
+0x100ac992,?x3d_D3DXVec3TransformCoord@@YGPAUD3DXVECTOR3@@PAU1@PBU1@PBUD3DXMATRIX@@@Z,x3d_vec3.obj,it stands where the other functions of its object put it
+0x100ad84a,?jpeg_get_large@D3DX@@YAPAXPAUjpeg_common_struct@1@I@Z,jmemnobs.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100ad855,?jpeg_free_large@D3DX@@YAXPAUjpeg_common_struct@1@PAXI@Z,jmemnobs.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100ad860,?jpeg_mem_available@D3DX@@YAJPAUjpeg_common_struct@1@JJJ@Z,jmemnobs.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100ad879,?jpeg_mem_init@D3DX@@YAJPAUjpeg_common_struct@1@@Z,jmemnobs.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100ae0b6,?dummy_consume_data@D3DX@@YAHPAUjpeg_decompress_struct@1@@Z,jdcoefct.obj,it stands where the other functions of its object put it
+0x100b058d,?fullsize_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z,jdsample.obj,it stands where the other functions of its object put it
+0x100b0598,?noop_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z,jdsample.obj,it stands where the other functions of its object put it
+0x100b25d3,?new_color_map_2_quant@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z,jquant2.obj,it stands where the other functions of its object put it
+0x100b8114,__fpmath,fpinit.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b812b,__cfltcvt_init,fpinit.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b81e0,_memmove,memmove.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b857f,,,not a function: a piece inside _free
+0x100b85d7,,,not a function: a piece inside _free
+0x100b895b,_atoi,atox.obj,it stands where the other functions of its object put it
+0x100b8a25,_fread,fread.obj,it stands where the other functions of its object put it
+0x100b9328,__flushall,fflush.obj,it stands where the other functions of its object put it
+0x100b9411,_ctime,ctime.obj,"no other library function linked has these bytes; too short, or in the DLL twice, for the tool's own matching"
+0x100b975d,??3@YAXPAX@Z,delete.obj,"calls _free; stands in front of new.obj's operator new, among libcmt's objects"
+0x100b9768,??2@YAPAXI@Z,new.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b97aa,?_CallMemberFunction0@@YGXPAX0@Z,trnsctrl.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b97b1,?_CallMemberFunction2@@YGXPAX00H@Z,trnsctrl.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b9b4a,__purecall,purevirt.obj,it stands where the other functions of its object put it
+0x100b9cd1,___endstdio,_file.obj,it stands where the other functions of its object put it
+0x100b9ce5,__lock_file,_file.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b9d14,__lock_file2,_file.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b9d37,__unlock_file,_file.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b9d66,__unlock_file2,_file.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100b9e2a,_fwrite,fwrite.obj,it stands where the other functions of its object put it
+0x100b9f63,_malloc,malloc.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100ba008,,,not a function: a piece inside __heap_alloc
+0x100ba067,,,not a function: a piece inside __heap_alloc
+0x100ba512,,,not a function: a piece inside _pow
+0x100ba6e5,,,not a function: a piece inside _pow
+0x100ba79d,___onexitinit,onexit.obj,it stands where the other functions of its object put it
+0x100ba836,,,not a function: a piece inside ??_L@YGXPAXIHP6EX0@Z1@Z
+0x100ba8b6,,,not a function: a piece inside ??_M@YGXPAXIHP6EX0@Z@Z
+0x100ba98d,,,not a function: a piece inside _asin
+0x100bab14,__unlink,unlink.obj,it stands where the other functions of its object put it
+0x100bab1f,__cinit,crt0dat.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bab6e,__cexit,crt0dat.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bac22,__lockexit,crt0dat.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bac2b,__unlockexit,crt0dat.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bace7,,,not a function: a piece inside _calloc
+0x100bad70,,,not a function: a piece inside _calloc
+0x100baf16,,,not a function: a piece inside _realloc
+0x100bb064,,,not a function: a piece inside _realloc
+0x100bb274,__read,read.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bb592,__lseek,lseek.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bb979,??_Gtype_info@@UAEPAXI@Z,typinfo.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bbbbd,,,not a function: a piece inside _acos
+0x100bbe7f,__strdup,strdup.obj,the matched functions that call it or point to it lead to this one of those with the same bytes (twin: __mbsdup)
+0x100bcc40,_get_int_arg,output.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bcc5d,_get_short_arg,output.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100be0f9,__mtinitlocks,mlock.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100be5a0,_memcpy,memcpy.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100be948,__errno,dosmap.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100be951,___doserrno,dosmap.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bf376,__write,write.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100bfdc0,,,not a function: a piece inside ?CallCatchBlock@@YAPAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PBU_s_FuncInfo@@PAXHK@Z
+0x100c0f29,__statfp,fpctrl.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c0f37,__clrfp,fpctrl.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c178b,,,not a function: a piece inside __msize
+0x100c1806,,,not a function: a piece inside __msize
+0x100c22a0,_strcpy,strcat.obj,the matched functions that call it or point to it lead to this one of those with the same bytes (twin: __mbscpy)
+0x100c22b0,_strcat,strcat.obj,the matched functions that call it or point to it lead to this one of those with the same bytes (twin: __mbscat)
+0x100c26e6,__FillZeroMan,intrncvt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c2906,__ld12tod,intrncvt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c291c,__ld12tof,intrncvt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c2932,__atodbl,intrncvt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c295f,__atoflt,intrncvt.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c2b15,__fptrap,crt0fp.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c34e8,_setSBCS,mbctype.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c3696,___initmbctable,mbctype.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c36b2,___tzset,tzset.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c3967,__isindst,tzset.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c3eff,?__CxxSetUnhandledExceptionFilter@@YAXXZ,unhandld.obj,it stands where the other functions of its object put it
+0x100c3f10,?__CxxRestoreUnhandledExceptionFilter@@YAXXZ,unhandld.obj,it stands where the other functions of its object put it
+0x100c3f1d,?_ValidateRead@@YAHPBXI@Z,validate.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c3f39,?_ValidateWrite@@YAHPAXI@Z,validate.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c3f6d,_abort,abort.obj,the matched functions that call it or point to it lead to this one of those with the same bytes
+0x100c60de,?_CleanUp@std@@YAXXZ,xlock.obj,"behind the constructor of _Lockit, as in the object; the constructor hands it to atexit"
+0x100c60fc,??1_Lockit@std@@QAE@XZ,xlock.obj,it stands where the other functions of its object put it
+0x1008aebd,??_H@YGXPAXIHP6EPAX0@Z@Z,d3dx8tex.obj,it stands among this object's functions and a trial link takes this copy; cd3dxsprite.obj has the same bytes
+0x100b9c19,_putc,fputc.obj,"it calls _fputc, the function before it in this object; _is_wctype has the same bytes and calls another function"
+0x100baaea,_remove,unlink.obj,the function after it is this object's __unlink; rmdir.obj has the same bytes
+0x100bb263,__tell,tell.obj,our PackFS functions call it and a trial link puts it in this place; gzio.obj of d3dx8.lib has the same bytes
+0x100bcc4d,_get_int64_arg,output.obj,it stands among this object's functions; cprintf.obj has the same bytes

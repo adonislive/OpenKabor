@@ -1,0 +1,15 @@
+# Names changed in a copy of an object before the link (build_gfx.py). No code or data is changed.
+# public OBJECT NAME: a static function the compiler made (start-up code of the two lists and of gCXStrAccess); an order file cannot name a static one.
+public CachedFont_data _$E6
+public CachedFont_data _$E4
+public CachedFont_data _$E11
+public CachedFont_data _$E9
+public CXStr_data _$E5
+public CXStr_data _$E3
+# shared OBJECT NAME: one static variable of the original's file, which we have in three; S3ddups_data defines it. The function files
+# need "static" for the same code (tested: with an outside name 0x1001ff10 and 0x10020070 come out differently).
+shared 0x1001fe30_s3dEnableActorDupRemoval _pDupSet
+shared 0x1001ff10_s3dDisableActorDupRemoval _pDupSet
+shared 0x1001ff10_s3dDisableActorDupRemoval _DupCount
+shared 0x10020070_s3dActorIsDup _pDupSet
+shared 0x10020070_s3dActorIsDup _DupCount
